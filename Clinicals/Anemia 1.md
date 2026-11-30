@@ -155,7 +155,7 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 
 > [!abstract] **Mentor Correction & Reference Standard**
 > 
-> **IMPORTANT**: While older bedside manuals cite cut-offs of <6 g/dL or <7 g/dL, **Harrison's Principles of Internal Medicine (21st Edition)** explicitly states that **palmar crease pallor on hyperextension corresponds to a hemoglobin level <8 g/dL**. Harrison is the definitive clinical benchmark.
+> **IMPORTANT**: While older bedside manuals cite cut-offs of <6 g/dL or <7 g/dL, **Harrison's Principles of Internal Medicine (21st Edition)** explicitly states that **palmar crease pallor on hyperextension corresponds to a hemoglobin level ==<8 g/dL==**. Harrison is the definitive clinical benchmark.
 
 ---
 
@@ -171,8 +171,8 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 
 > [!abstract] **Mentor Pathophysiological Breakdown**
 > 
-> - **First Priority**: **Infective Endocarditis** must always be considered first in any patient with organic valvular heart disease presenting with fever and rigors.
-> - **Why Endocarditis is UNLIKELY in Pure Mitral Stenosis (MS)**: Endocarditis formation requires a **high-velocity turbulent pressure jet** that causes endothelial injury, exposing subendothelial collagen to attract fibrin, platelets, and circulating bacteria. In pure MS, blood flow from the left atrium to the left ventricle occurs across a low-pressure gradient at relatively low velocity. Therefore, pure MS rarely develops endocarditis compared to regurgitant lesions (MR, AR) or high-velocity shunts (VSD).
+> - **First Priority**: **Infective Endocarditis** must always be considered first in any patient with organic valvular heart disease presenting with ==fever and rigors.==
+> - **Why Endocarditis is UNLIKELY in Pure Mitral Stenosis (MS)**: Endocarditis formation requires a **==high-velocity turbulent== pressure jet** that causes endothelial injury, exposing subendothelial collagen to attract fibrin, platelets, and circulating bacteria. In pure MS, blood flow from the left atrium to the left ventricle occurs across a low-pressure gradient at relatively low velocity. Therefore, pure MS rarely develops endocarditis compared to regurgitant lesions (==MR, AR==) or high-velocity shunts (==VSD==).
 > - **Confirmation in Index Case**: Blood cultures were negative (aerobic and anaerobic × 2) and Echocardiography confirmed MS with **NO vegetations**.
 
 ---
@@ -206,13 +206,13 @@ Left-Sided Mid-Diastolic Murmurs                               Right-Sided Mid-D
 >     - **Ventricular Septal Defect (VSD)**: Left-to-right ventricular shunt increases blood volume returning to the left atrium, causing an increased diastolic flow volume across the normal mitral valve.
 >     - **Mitral Regurgitation (MR)**: Massive regurgitant volume in the LA returns to the LV during diastole.
 >     - **Patent Ductus Aerosus (PDA)**: Increased pulmonary venous return to the left heart.
-> 2. **Austin Flint Murmur**: Heard in **Severe Aortic Regurgitation (AR)**. The regurgitant jet impinging on the anterior mitral leaflet causes partial occlusion/fluttering of the mitral orifice during diastole.
-> 3. **Rytand's Murmur**: Mid-diastolic murmur heard in **Complete Heart Block**.
+> 2. **==Austin Flint Murmur==**: Heard in **Severe Aortic Regurgitation (AR)**. The regurgitant jet impinging on the anterior mitral leaflet causes partial occlusion/fluttering of the mitral orifice during diastole.
+> 3. **==Rytand's Murmur==**: Mid-diastolic murmur heard in **Complete Heart Block**.
 > 4. **Carey Coombs Murmur vs. Organic Mitral Stenosis**:
->     - _Etiology_: Carey Coombs murmur is caused by **acute valvulitis and mitral valve edema** during acute rheumatic carditis.
->     - _Differentiating Features_: Carey Coombs murmur is **softer**, **higher-pitched**, has **NO loud S1** (S1 is soft), **NO opening snap**, **NO presystolic accentuation**, and **disappears** once acute carditis resolves.
+>     - _Etiology_: Carey Coombs murmur is caused by **acute ==valvulitis== and mitral ==valve edema==** during ==acute rheumatic carditis.==
+>     - _Differentiating Features_: Carey Coombs murmur is **==softer**, **higher-pitched**, has **NO loud S1** (S1 is soft), **NO opening snap**, **NO presystolic accentuation**, and **disappears**== once acute carditis resolves.
 > 5. **Right-Sided Mid-Diastolic Murmurs & JVP Dynamics**:
->     - **Tricuspid Stenosis (TS)**: Associated with a **prominent / large 'a' wave** in the JVP due to forceful atrial contraction against a stenosed valve.
+>     - **Tricuspid Stenosis (TS)**: Associated with a **==prominent / large 'a' wave==** in the JVP due to forceful atrial contraction against a stenosed valve.
 
 ---
 
@@ -227,8 +227,8 @@ Left-Sided Mid-Diastolic Murmurs                               Right-Sided Mid-D
 > [!abstract] **Mentor JVP Waveform Mechanics**
 > 
 > - **Large 'a' Wave**: Occurs when the right atrium contracts against increased resistance (e.g., Tricuspid Stenosis, Pulmonary Hypertension, Right Ventricular Hypertrophy).
-> - **Irregular Cannon 'a' Wave**: Pathognomonic of **Complete Heart Block (Third-Degree AV Block)**, **AV Dissociation**, or **Ventricular Tachycardia (VT)**. Occurs randomly whenever the right atrium (contracting at SA node rate ~80/min) and right ventricle (contracting at idioventricular rate ~40/min) happen to contract simultaneously against a closed tricuspid valve.
-> - **Regular Cannon 'a' Wave**: Pathognomonic of **Junctional / Nodal Rhythm** or **Nodal Tachycardia**. Because the AV node acts as the pacemaker, retrograde atrial activation and anterograde ventricular activation occur simultaneously on _every single beat_.
+> - **Irregular Cannon 'a' Wave**: Pathognomonic of **==Complete Heart Block== (Third-Degree AV Block)**, **==AV Dissociation==**, or **==Ventricular Tachycardia (VT)==**. Occurs randomly whenever the right atrium (contracting at SA node rate ~80/min) and right ventricle (contracting at idioventricular rate ~40/min) happen to contract simultaneously against a closed tricuspid valve.
+> - **Regular Cannon 'a' Wave**: Pathognomonic of **==Junctional / Nodal Rhythm==** or **==Nodal Tachycardia==**. Because the AV node acts as the pacemaker, retrograde atrial activation and anterograde ventricular activation occur simultaneously on _every single beat_.
 
 ---
 
@@ -244,17 +244,35 @@ Left-Sided Mid-Diastolic Murmurs                               Right-Sided Mid-D
 
 > [!abstract] **Mentor Detailed Complications Breakdown**
 > 
-> 1. **Sudden Death via Mycotic Aneurysms**: A patient treated and fully cured of endocarditis can present months or 1–2 years later with sudden catastrophe (fatal intracranial subarachnoid hemorrhage or torrential GI hematemesis/melena) due to the rupture of an unhealed **Mycotic Aneurysm** in cerebral or visceral arteries.
+> 1. **Sudden Death via Mycotic Aneurysms**: A patient treated and fully cured of endocarditis can present months or 1–2 years later with sudden catastrophe (fatal ==intracranial subarachnoid hemorrhage== or torrential ==GI hematemesis/melena==) due to the rupture of an unhealed **==Mycotic Aneurysm==** in cerebral or visceral arteries.
 >     
-> 2. **Neurological Complications (Spinal Epidural Abscess)**: Septic emboli can seed the epidural space, presenting initially as radicular root pain (burning paresthesias, radiating abdominal wall pain aggravated by coughing/sneezing) that progresses to paraparesis/paraplegia.
+> 2. **Neurological Complications (Spinal Epidural Abscess)**: Septic emboli can seed the epidural space, presenting initially as ==radicular root pain== (==burning== ==paresthesias==, radiating abdominal wall pain aggravated by ==coughing/sneezing==) that progresses to paraparesis/paraplegia.
 >     
 > 3. **Pulmonary Septic Emboli & Lemierre's Disease**:
 >     
->     - Right-sided endocarditis produces recurrent sequential lobar pneumonias and lung abscesses in multiple lobes.
->     - **Lemierre's Disease (Post-Anginal Sepsis)**: Suppurative **internal jugular vein thrombophlebitis** following a throat/peritonsillar infection (often caused by anaerobic organisms like _Fusobacterium necrophorum_). It sheds continuous septic emboli into the pulmonary circulation, causing bilateral multifocal lung abscesses. Diagnosis is confirmed via neck Doppler ultrasound showing jugular vein thrombosis.
-> 4. **Renal Complications**: Immune complex-mediated **Glomerulonephritis** (low C3, low C4, elevated creatinine).
+>     - Right-sided endocarditis produces ==recurrent sequential lobar pneumonias== and ==lung abscesses== in multiple lobes.
+>     - **Lemierre's Disease (Post-Anginal Sepsis)**: Suppurative **==internal jugular vein thrombophlebitis==** following a throat/peritonsillar infection (often caused by anaerobic organisms like _Fusobacterium necrophorum_). It sheds continuous septic emboli into the pulmonary circulation, causing ==bilateral multifocal lung abscesses==. Diagnosis is confirmed via neck Doppler ultrasound showing jugular vein thrombosis.
+> 4. **Renal Complications**: Immune complex-mediated **==Glomerulonephritis==** (low C3, low C4, elevated creatinine).
 >     
->     - _Urinary Microscopy Findings_: **Dysmorphic RBCs**, **Mickey Mouse RBCs** (RBCs squeezed through damaged glomerular basement membrane developing ear-like membrane blebs), **Urinary Acanthocytes / Echinocytes**, and RBC casts.
+>     - _Urinary Microscopy Findings_: **==Dysmorphic== RBCs**, **==Mickey Mouse RBCs==** (RBCs squeezed through damaged glomerular basement membrane developing ear-like membrane blebs), **Urinary ==Acanthocytes / Echinocytes==**, and RBC ==casts==.
+
+---
+## **Chronological Viva Q&A: Endocarditis Signs & Clinical Features**
+
+> [!question] **Tutor / Mentor**
+
+> What are the classical peripheral stigmata of Infective Endocarditis, and how do you clinically differentiate Osler's Nodes from Janeway Lesions?[5]
+
+> [!note] **Student**
+
+> Osler's nodes, Janeway lesions, Roth's spots, splinter hemorrhages, and petechiae are seen[5]. Osler's nodes are on fingers and Janeway on palms.
+
+> [!abstract] **Mentor Critical Analysis & Correction [IMPORTANT]**
+
+> **IMPORTANT**: The fundamental clinical distinction between Osler's nodes and Janeway lesions is **PAIN**[5]!
+
+- **Osler's Nodes**: Multiple pea-sized, tender, pink-colored nodular lesions located on the **pulps or sides of the fingers**[5]. They are **PAINFUL**; patients present complaining of sudden, intense spontaneous pain in their fingertips[5].
+- **Janeway Lesions**: Erythematous or hemorrhagic macules located on the **palms and soles**[5]. They are **PAINLESS** (non-tender) because they represent septic micro-emboli rather than dermal immunological vasculitis[5].
 
 ---
 
@@ -304,15 +322,15 @@ Hypo-proliferative Anemia (RPI < 2.0)                           Hyper-proliferat
 > - Observed Reticulocyte Count = **30%**
 > 
 > **Step 2: Correction 1 (Hemoglobin / Hematocrit Correction)**: \[\text{Corrected Retic Count} = \text{Observed Retic %} \times \left(\frac{\text{Patient PCV}}{\text{Normal PCV}}\right)\] \[\text{Corrected Retic Count} = 30 \times \left(\frac{15}{45}\right) = \mathbf{10%}\]
-> 
+> ![[Pasted image 20261126084152.png]]
 > **Step 3: Correction 2 (Maturation Time / Shift Correction Factor)**:
 > 
 > - As anemia worsens, premature reticulocytes ("shift reticulocytes") are released from the marrow into circulation, remaining in peripheral blood longer before maturing into erythrocytes. To account for this prolonged peripheral survival, a shift correction factor is applied based on the patient's PCV:
 > 
 > | Patient PCV (%) | Shift Correction Factor | | --- | --- | | **45%** | **1.0** | | **35%** | **1.5** | | **25%** | **2.0** | | **15%** | **2.5** |
-> 
+> ![[Pasted image 20261126084328.png]]
 > \[\text{RPI} = \frac{\text{Corrected Reticulocyte Count}}{\text{Shift Correction Factor}} = \frac{10%}{2.5} = \mathbf{4.0}\]
-> 
+> ![[Pasted image 20261126084402.png]]
 > - **RPI Interpretation**:
 >     - **RPI < 2.0** (or Absolute Retic Count `<75,000/μL`): Indicates **Hypo-proliferative Anemia**(impaired marrow production).
 >     - **RPI > 2.5** (or Absolute Retic Count `>100,000/μL`): Indicates **Hyper-proliferative Anemia**(exuberant marrow response).
@@ -336,14 +354,15 @@ Hypo-proliferative Anemia (RPI < 2.0)                           Hyper-proliferat
 >     
 >     - **A**: **Aplasia** / Pure Red Cell Aplasia (PRCA) (Diamond-Blackfan syndrome; acquired PRCA associated with thymoma, Parvovirus B19, SLE, CLL, anti-erythropoietin antibodies).
 >     - **B**: **Bone Marrow Replacement / Failure** (Leukemia, Lymphoma, Myelofibrosis, Myelodysplastic Syndromes - MDS).
->     - **C**: **Chronic Disease** (Anemia of Chronic Disease - ACD, Chronic Renal Failure - CRF), **Congenital Dyserythropoietic Anemia (CDA)** (e.g., Blackfan-Diamond syndrome).
->     - **D**: **Drugs & Toxins** (e.g., **Lead Poisoning**).
+>     - **C**: **Chronic Disease** (Anemia of Chronic Disease - ACD, Chronic Renal Failure - CRF), **Congenital Dyserythropoietic Anemia (CDA)** (e.g., ==Blackfan-Diamond syndrome==).
+>     - **D**: **Drugs & Toxins** (e.g., **Lead Poisoning** mainly in DM).
+>     - E: Endocrine (hypopituitary ,hypogonadism, hypothyroidism)
 >     - **F**: **Folate, B12, and Iron Deficiencies** (Maturation abnormalities; Sideroblastic anemia).
 > - **Lead Poisoning Vignette**: A diabetic patient taking indigenous/Ayurvedic medication presenting with hypochromic microcytic anemia, high serum LDH, and lead level >90 μg/dL. Treated successfully with **Succimer (Dimercaptosuccinic acid - DMSA)** 250 mg.
 >     
 
 ---
-
+![[Pasted image 20261126090214.png]]
 ### Step IX: Clinical Exceptions — Absent Reticulocytosis in Active Hemolysis
 
 > [!question] **Tutor / Mentor**
@@ -360,8 +379,8 @@ Hypo-proliferative Anemia (RPI < 2.0)                           Hyper-proliferat
 > 
 > 1. **Hyperacute Hemolysis**: During the first 12 to 24 hours of acute hemolysis, the bone marrow has not had sufficient time to mount an erythroid response.
 > 2. **Autoimmune Hemolytic Anemia (AIHA)**: Autoantibodies targeting mature RBCs may simultaneously target surface antigens on reticulocytes and erythroid precursors in the marrow, destroying them prematurely.
-> 3. **Co-existing Parvovirus B19 Infection**: Parvovirus B19 infects and lyses erythroid progenitor cells, causing an acute aplastic crisis / acquired pure red cell aplasia.
-> 4. **Superadded Folate Deficiency**: Chronic hemolysis dramatically accelerates one-carbon metabolism and RBC turnover. Body folate stores (normally lasting only a few months) become rapidly depleted, producing superadded megaloblastic arrest. (Note: B12 deficiency does not occur rapidly because hepatic B12 stores last 7 to 12 years).
+> 3. **Co-existing Parvovirus B19 Infection**: Parvovirus B19 infects and lyses erythroid progenitor cells, causing an acute aplastic crisis / ==acquired pure red cell aplasia.==
+> 4. **Superadded Folate Deficiency**: Chronic hemolysis dramatically accelerates one-carbon metabolism and RBC turnover. Body folate stores (normally lasting only a few months) become rapidly depleted, producing superadded megaloblastic arrest. (Note: B12 deficiency does ==not== occur rapidly because hepatic B12 stores last 7 to 12 years).
 > 5. **Co-existing Primary Marrow Pathology**: Autoimmune disease (SLE) or MDS co-existing with hemolysis.
 
 ---
@@ -404,14 +423,14 @@ Hypo-proliferative Anemia (RPI < 2.0)                           Hyper-proliferat
 
 > [!note] **Student**
 > 
-> Do stool occult blood test for 3 days. Avoid meat, iron, aspirin, and vitamin C.
+> Do stool occult blood test for ==3 days==. Avoid ==meat, iron, aspirin, and vitamin C.==
 
 > [!abstract] **Mentor Protocol & Chemical Principle**
 > 
 > - **Testing Protocol**: Stool occult blood testing should be performed on **3 consecutive days** (NCI / Internal Medicine standard).
-> - **Chemical Principle**: Based on the **pseudo-peroxidase activity of the heme moiety**. Heme acts as a pseudo-peroxidase, cleaving oxygen from hydrogen peroxide (\(H_2O_2\)) to oxidize gum guaiac, benzidine, or orthotolidine into a blue-colored compound.
+> - **Chemical Principle**: Based on the **==pseudo-peroxidase== activity of the heme moiety**. Heme acts as a pseudo-peroxidase, cleaving oxygen from hydrogen peroxide (\(H_2O_2\)) to oxidize gum guaiac, benzidine, or orthotolidine into a blue-colored compound.
 > - **Mandatory Patient Precautions Prior to Testing**:
->     1. **Avoid Non-Vegetarian Food / Meat for 3–4 Days**: Meat contains **myoglobin**, which also possesses pseudo-peroxidase activity and produces a **FALSE POSITIVE** result.
+>     1. **Avoid Non-Vegetarian Food / Meat for 3–4 Days**: Meat contains **==myoglobin==**, which also possesses pseudo-peroxidase activity and produces a **FALSE POSITIVE** result.
 >     2. **Avoid Oral Iron Tablets & Aspirin**: Induce minor gastric mucosal irritation or chemical interference, producing **FALSE POSITIVE** results.
 >     3. **Avoid Vitamin C / Ascorbic Acid**: Ascorbic acid is a potent **reducing agent** that scavenges oxygen radicals generated by \(H_2O_2\), preventing color oxidation and causing a **FALSE NEGATIVE** result even in the presence of active bleeding.
 > - **Index Patient Status**: Stool occult blood was negative × 3 days → **Hemorrhage RULED OUT**.
@@ -443,17 +462,17 @@ APTT Prolonged Alone                 PT Prolonged Alone                   Normal
 > [!abstract] **Mentor Coagulation Cascade Analysis**
 > 
 > 1. **APTT Prolonged Alone**: Intrinsic pathway defect (Factors 12, 11, 9, 8).
->     - Note: Factor 12 and Factor 11 deficiencies do NOT cause clinical bleeding. Factors 8 and 9 deficiencies cause **Hemophilia A** and **Hemophilia B**.
-> 2. **PT Prolonged Alone**: Extrinsic pathway defect (Factor 7).
+>     - Note: Factor 12 and Factor 11 deficiencies do ==NOT== cause clinical bleeding. Factors 8 and 9 deficiencies cause **Hemophilia A** and **Hemophilia B**.
+> 2. **PT Prolonged Alone**: Extrinsic pathway defect (Factor 7).antibody 7
 > 3. **Both PT and APTT Prolonged**: Common pathway defect (Factors 10, 5, 2, 1).
-> 4. **Factor 13 (Fibrin Stabilizing Factor) Deficiency**:
+> 4. **Factor 13 (==Fibrin Stabilizing Factor==) Deficiency**:
 >     - Neither PT nor APTT measures Factor 13 activity because a fibrin clot forms without cross-linking.
 >     - Presenting with severe childhood bleeds with normal PT/APTT, the diagnosis is **Factor 13 Deficiency**.
->     - **Screening Test**: **5 Molar Urea Solubility Test** (un-crosslinked fibrin clot rapidly lyses/dissolves when suspended in 5M urea).
+>     - **Screening Test**: **==5 Molar Urea Solubility Test==** (un-crosslinked fibrin clot rapidly lyses/dissolves when suspended in 5M urea).
 > 5. **Mixing Studies (Deficiency vs. Inhibitor/Antibody)**:
 >     - Mix equal parts patient plasma + normal plasma:
->     - If prolonged PT/APTT **corrects to normal** → **Factor Deficiency**.
->     - If prolonged PT/APTT **remains prolonged (uncorrected)** → **Factor Inhibitor / Neutralizing Antibody**.
+>     - If prolonged PT/APTT **corrects to ==normal==** → **==Factor Deficiency==**.
+>     - If prolonged PT/APTT **remains prolonged (==uncorrected==)** → **Factor Inhibitor / ==Neutralizing== ==Antibody==**.
 
 ---
 

@@ -43,7 +43,7 @@
 ### B. Precipitating Triggers in Young Adults
 
 1. **Dietary Factors:** Tyramine-rich foods (aged cheese, red wine, chocolate, processed meats), caffeine withdrawal, artificial sweeteners, and prolonged fasting / missed meals [Kdt 1 p. 192].
-2. **Hormonal Fluctuations:** Estrogen withdrawal during early stages of menstruation (**menstrual migraine**) or initiation of oral contraceptive pills (OCPs) [Kdt 1 p. 192].
+2. **Hormonal Fluctuations:** Estrogen withdrawal during early stages of menstruation (**==menstrual migraine==**) or initiation of oral contraceptive pills (OCPs) [Kdt 1 p. 192].
 3. **Psychological & Lifestyle Factors:** Emotional stress, anxiety, sleep deprivation or oversleeping (weekend migraine), physical exhaustion, and dehydration [Kdt 1 p. 192].
 4. **Environmental Factors:** Bright flashing lights, loud noise, strong perfumes/odors, weather changes, and prolonged screen time [Kdt 1 p. 192].
 
