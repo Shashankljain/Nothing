@@ -48,9 +48,23 @@
               "icon": "lucide-file",
               "title": "Gout"
             }
+          },
+          {
+            "id": "08c5a0e08c0d02bd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Haemophilic Arthropathy.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Haemophilic Arthropathy"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -146,7 +160,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Arthritis and Related Diseases/Gout.md",
+            "file": "Haemophilic Arthropathy.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -200,10 +214,11 @@
       "bases:Create new base": false
     }
   },
-  "active": "17c4e2b79624d6b5",
+  "active": "08c5a0e08c0d02bd",
   "lastOpenFiles": [
-    "Arthritis and Related Diseases/C34-Arthritis and Related Diseases.md",
+    "Haemophilic Arthropathy.md",
     "Arthritis and Related Diseases/Gout.md",
+    "Arthritis and Related Diseases/C34-Arthritis and Related Diseases.md",
     "Chapters.md",
     "Arthritis and Related Diseases",
     "IMAGING MODALITIES IN ORTHOPEDICS/Bone Scan.md",
@@ -234,7 +249,6 @@
     "Congenital Dislocation of the Hip/Barlow's Test.md",
     "Congenital Dislocation of the Hip/C26-Congenital Dislocation of the Hip.md",
     "Congenital Dislocation of the Hip",
-    "Prolapsed Intervertebral Disc/C-29 Prolapsed Intervertebral Disc.md",
     "POLIOMYELITIS",
     "Prolapsed Intervertebral Disc",
     "Bone tumors"
