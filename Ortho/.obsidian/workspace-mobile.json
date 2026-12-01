@@ -83,12 +83,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Fracture in children/C9-Fracture in children.md",
+                "file": "Chapters.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "C9-Fracture in children"
+              "title": "Chapters"
             }
           }
         ],
@@ -244,9 +244,10 @@
   },
   "active": "0c185278981d49fb",
   "lastOpenFiles": [
+    "Fracture in children/C9-Fracture in children.md",
+    "Untitled",
     "Fracture in children/Salter-Harris Classification.md",
     "Chapters.md",
-    "Fracture in children/C9-Fracture in children.md",
     "Fracture in children",
     "AFFECTIONS OF THE SOFT TISSUES/Meralgia Paresthetica.md",
     "AFFECTIONS OF THE SOFT TISSUES/Dorsal Ganglion of Wrist.md",
@@ -273,7 +274,6 @@
     "Bone tumors/Osteosarcoma of Distal Femur or Proximal Tibia.md",
     "Bone tumors/Osteoid Osteoma.md",
     "Bone tumors/Osteochondroma.md",
-    "Bone tumors/OS Radiodiagnosis.md",
     "Prolapsed Intervertebral Disc",
     "Bone tumors",
     "CTEV"
