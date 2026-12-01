@@ -57,8 +57,8 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 > **IMPORTANT**: The patient is a **known case of Chronic Liver Disease (CLD)** diagnosed 6 months ago and has been on active diuretic therapy ever since [5–7]. He was NOT normal or asymptomatic 1 month ago.
 > 
 > - **Duration Rule**: A disease duration of 6 months or more establishes that the condition is **CHRONIC**. Presenting it as a 1-month illness misleads the examiner into thinking it is an acute or subacute liver failure, which carries a drastically different, rapidly downhill prognosis [6–7].
-> - **Correct Diagnostic Framing**: Right from the first sentence of the HPI, state clearly: _"The patient is a known case of Chronic Liver Disease diagnosed 6 months ago, now presenting with acute worsening of abdominal distension over 1 month..."_ [6–7].
-> - **Clinical Entity**: This presentation represents **Acute-on-Chronic Liver Disease (ACLD) / Acute Decompensation of CLD**, NOT a fresh acute liver disease [7–8].
+> - **Correct Diagnostic Framing**: Right from the first sentence of the HPI, state clearly: _"==The patient is a known case of Chronic Liver Disease diagnosed 6 months ago, now presenting with acute worsening of abdominal distension over 1 month==..."_ [6–7].
+> - **Clinical Entity**: This presentation represents **Acute-on-Chronic Liver Disease (==ACLD==) / ==Acute Decompensation== of CLD**, NOT a fresh acute liver disease [7–8].
 
 ---
 
@@ -74,8 +74,8 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 
 > [!abstract] **Mentor Differentiating Breakdown**
 > 
-> - **Generalized vs. Localized Distension**: **Fluid and Fat** produce generalized abdominal distension, whereas a fatal mass, fetus, or full bladder produces localized distension [10–11].
-> - **Postural Variation**: In fluid distension (ascites), the shape of the abdomen changes with posture (in supine position, fluid bulges into the flanks; when turning to one side, fluid shifts to the dependent side) [10–11].
+> - **Generalized vs. Localized Distension**: **==Fluid and Fat==** produce generalized abdominal distension, whereas a ==fatal mass, fetus, or full bladder== produces localized distension [10–11].
+> - **Postural Variation**: In fluid distension (ascites), the ==shape of the abdomen changes with posture== (in supine position, fluid bulges into the flanks; when turning to one side, fluid shifts to the dependent side) [10–11].
 > - **Paracentesis History**: A documented history of abdominal fluid tapping (paracentesis) is the most definitive history point confirming intra-abdominal fluid.
 
 ---
@@ -90,9 +90,16 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 
 > [!abstract] **Mentor Clinical Breakdown**
 > 
-> - **Rapidly Forming Ascites Etiologies**: Acute Budd-Chiari Syndrome (hepatic vein thrombosis), Acute Pancreatitis, Acute Bacterial Peritonitis, and Traumatic Hemoperitoneum [12–14].
-> - **Painful Ascites Etiologies**: Acute Budd-Chiari Syndrome, Acute Pancreatitis, and Acute Peritonitis. (Note: Uncomplicated acute hepatitis does NOT cause ascites).
-> - **Development of Pain in Chronic Ascites**: If a patient with long-standing painless ascites develops new-onset abdominal pain, suspect **Spontaneous Bacterial Peritonitis (SBP)**.
+> - **Rapidly Forming Ascites Etiologies**:
+>       - Acute Budd-Chiari Syndrome (hepatic vein thrombosis), 
+>       - Acute Pancreatitis, 
+>       - Acute Bacterial Peritonitis, and 
+>       - Traumatic Hemoperitoneum [12–14].
+> - **Painful Ascites Etiologies**: 
+>      - Acute Budd-Chiari Syndrome, 
+>      - Acute Pancreatitis, and 
+>      - Acute Peritonitis. (Note: Uncomplicated acute hepatitis does NOT cause ascites).
+> - **Development of Pain in Chronic Ascites**: If a patient with long-standing painless ascites develops new-onset abdominal pain, suspect **==Spontaneous Bacterial Peritonitis (SBP)==**.
 
 ---
 
@@ -109,7 +116,7 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 > - **Ascites Volume Cut-off**: Moderate ascites does NOT cause orthopnea. Orthopnea occurs ONLY in **Gross / Massive Ascites** due to severe mechanical elevation of the diaphragm.
 > - **Differential Diagnoses of Ascites + Orthopnea + Pedal Edema**:
 >     1. **Chronic Liver Disease (CLD)** with massive ascites elevating the diaphragm.
->     2. **Biventricular Heart Failure / Right Heart Failure** (secondary to left heart failure): Right heart failure causes venous stasis, producing ascites and pedal edema, while left heart failure produces pulmonary edema and orthopnea [16–17].
+>     2. **Biventricular Heart Failure / ==Right Heart Failure==** (secondary to ==left heart failure==): Right heart failure causes venous stasis, producing ascites and pedal edema, while left heart failure produces pulmonary edema and orthopnea [16–17].
 >     3. **Chronic Kidney Disease (CKD) / Nephrotic Syndrome**: Volume overload produces systemic edema, ascites, and orthopnea.
 
 ---
@@ -124,8 +131,8 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 
 > [!abstract] **Mentor Lecture: Ascites Precox & Organ Edema Patterns [IMPORTANT]**
 > 
-> - **Systemic Fluid Mechanism**: Splanchnic arterial vasodilation → reduced effective arterial blood volume → activation of RAAS → **Secondary Hyperaldosteronism**. Because secondary hyperaldosteronism is a systemic process, ascites and pedal edema in typical liver failure start **parallelly / together**.
-> - **Definition of Ascites Precox**: Ascites that occurs **predominantly BEFORE pedal edema**, or ascites without pedal edema, or ascites disproportionate to pedal edema ("coxa" = leg/hip) [21–23].
+> - **Systemic Fluid Mechanism**: Splanchnic arterial vasodilation → reduced effective arterial blood volume → activation of RAAS → **==Secondary Hyperaldosteronism==**. Because secondary hyperaldosteronism is a systemic process, ascites and pedal edema in typical liver failure start **==parallelly / together==**.
+> - **Definition of ==Ascites Precox==**: Ascites that occurs **predominantly ==BEFORE pedal edema==**, or ascites without pedal edema, or ascites disproportionate to pedal edema ("coxa" = leg/hip) [21–23].
 > - **Etiologies of Ascites Precox**:
 >     1. **Constrictive Pericarditis** (Classic cardiac cause: thickened pericardium impairs cardiac filling → back pressure falls directly on hepatic veins/liver → massive ascites precox without classic cardiac leg edema) [22–23].
 >     2. **Peritoneal Tuberculosis (TB Peritonitis)** (primary peritoneal pathology).
@@ -153,24 +160,24 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 > 
 > **IMPORTANT**: Ascites followed by pedal edema is NON-SPECIFIC and does NOT prove liver disease. To localize a case to the liver in history, you MUST elicit:
 > 
-> 1. **Past History of Jaundice**: An episode of jaundice (yellow discoloration of eyes/urine) points to hepatic parenchymal injury [27–28]. (Note: Jaundice can occur with a normal liver in hemolytic disorders).
+> 1. **Past History of ==Jaundice==**: An episode of jaundice (yellow discoloration of eyes/urine) points to hepatic parenchymal injury [27–28]. (Note: Jaundice can occur with a normal liver in hemolytic disorders).
 > 2. **Right Upper Quadrant Abdominal Pain**: Points to capsular stretching of an enlarged liver.
-> 3. **Documented Diagnosis**: Direct history of the patient being diagnosed with liver disease or instructed to stop alcohol by a physician.
+> 3. **Documented Diagnosis**: Direct ==history== of the patient being diagnosed with liver disease or instructed to stop alcohol by a physician.
 
 ---
 
 ### Exhaustive Rationale for Negative History Screening in HPI
 
-|Negative History Parameter|Clinical Purpose & Target Complication / Differential|
-|---|---|
-|**No Abdominal Pain**|Rules out **Spontaneous Bacterial Peritonitis (SBP)**, Acute Pancreatitis (common in alcoholics, causes pancreatic ascites), and Acute Hepatitis [14–15, 29].|
-|**No Fever, Vomiting, Diarrhea**|Rules out infectious SBP; rules out **dehydration** (diarrhea precipitates hepatic encephalopathy; constipation also precipitates it) [29–30].|
-|**No Breathlessness / Wheezing**|Rules out **COPD** (in a chronic smoker) leading to **Cor Pulmonale** (right heart failure causing secondary ascites and pedal edema).|
-|**No Hematemesis / Melena**|Rules out **Variceal Bleeding** secondary to **Portal Hypertension** (or peptic ulcer disease/gastritis).|
-|**No Jaundice / Yellow Urine**|Evaluates acute hepatic decompensation, superadded acute viral hepatitis, or development of **Hepatocellular Carcinoma (HCC)** [32–33]. (Note: Uncomplicated cirrhosis with regenerative nodules may present without prominent jaundice).|
-|**No Irrelevant Talk / Jerky Movements**|Rules out **Hepatic Encephalopathy**. (Early subtle symptoms: reversal of sleep-wake cycle, excessive daytime somnolence, nighttime awakenings) [33–34].|
-|**No Bleeding Tendencies**|Rules out **clotting factor deficiencies** (impaired hepatic synthesis), **thrombocytopenia**(hypersplenism), or dysfibrinogenemia.|
-|**No Decreased Urine Output**|Rules out **Hepatorenal Syndrome (HRS)** or acute kidney injury [34–35].|
+| Negative History Parameter               | Clinical Purpose & Target Complication / Differential                                                                                                                                                                                     |
+| ---------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **No Abdominal Pain**                    | Rules out **Spontaneous Bacterial Peritonitis (SBP)**, Acute Pancreatitis (common in alcoholics, causes pancreatic ascites), and Acute Hepatitis [14–15, 29].                                                                             |
+| **No Fever, Vomiting, Diarrhea**         | Rules out infectious SBP; rules out **==dehydration==** (diarrhea precipitates hepatic encephalopathy; ==constipation== also precipitates it) [29–30].                                                                                    |
+| **No Breathlessness / Wheezing**         | Rules out **==COPD==** (in a chronic smoker) leading to **==Cor Pulmonale==** (right heart failure causing secondary ascites and pedal edema).                                                                                            |
+| **No Hematemesis / Melena**              | Rules out **==Variceal Bleeding==** secondary to **==Portal Hypertension==** (or peptic ulcer disease/gastritis).                                                                                                                         |
+| **No Jaundice / Yellow Urine**           | Evaluates acute hepatic decompensation, superadded acute viral hepatitis, or development of **Hepatocellular Carcinoma (HCC)** [32–33]. (Note: Uncomplicated cirrhosis with regenerative nodules may present without prominent jaundice). |
+| **No Irrelevant Talk / Jerky Movements** | Rules out **Hepatic ==Encephalopathy==**. (Early subtle symptoms: reversal of sleep-wake cycle, excessive ==daytime somnolence==, nighttime awakenings) [33–34].                                                                          |
+| **No Bleeding Tendencies**               | Rules out **==clotting factor deficiencies==** (impaired hepatic synthesis), **==thrombocytopenia==**(hypersplenism), or ==dysfibrinogenemia==.                                                                                           |
+| **No Decreased Urine Output**            | Rules out **==Hepatorenal Syndrome (HRS)==** or acute kidney injury [34–35].                                                                                                                                                              |
 
 ---
 
