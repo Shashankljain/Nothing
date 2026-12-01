@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Orthroscope.md",
+                "file": "Orthroscopy.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Orthroscope"
+              "title": "Orthroscopy"
             }
           }
         ]
@@ -174,7 +174,7 @@
   "active": "e22a291015e42023",
   "lastOpenFiles": [
     "Arthroscopic surgery/C41- Arthroscopic surgery.md",
-    "Orthroscope.md",
+    "Orthroscopy.md",
     "AFFECTIONS OF THE SOFT TISSUES/Dorsal Ganglion of Wrist.md",
     "AFFECTIONS OF THE SOFT TISSUES/Adhesive Capsulitis of Shoulder.md",
     "AFFECTIONS OF THE SOFT TISSUES/CTS.md",
