@@ -139,12 +139,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Neurology/Migraine Headache.md",
+                "file": "Psychiatry/Alzheimer's Disease.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Migraine Headache"
+              "title": "Alzheimer's Disease"
             }
           }
         ],
@@ -302,8 +302,11 @@
   },
   "active": "5639148fd854bdab",
   "lastOpenFiles": [
-    "Hepatology/Hepatitis A Viral Infection — Diagnostic Investigations.md",
+    "Psychiatry/C28-Psychiatry.md",
+    "Psychiatry/Alzheimer's Disease.md",
     "Neurology/Migraine Headache.md",
+    "Psychiatry",
+    "Hepatology/Hepatitis A Viral Infection — Diagnostic Investigations.md",
     "Neurology/Status Epilepticus.md",
     "Neurology/Epilepsy and Seizures.md",
     "Cardiology/Pulsus Paradoxus.md",
@@ -328,8 +331,6 @@
     "Stroke/Stroke — Risk Factors.md",
     "Stroke/C26-Stroke.md",
     "Stroke",
-    "Hepatology/Medical Management of Acute Variceal Bleeding.md",
-    "Hepatology/Acute Viral Hepatitis.md",
     "Hepatology",
     "Cardiology"
   ]
