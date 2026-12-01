@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Clinicals/WA/Medicine/Alcohol and smoking units.md",
+                "file": "Clinicals/WA/Medicine/CLD+ACFL.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Alcohol and smoking units"
+              "title": "CLD+ACFL"
             }
           },
           {
@@ -157,7 +157,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Daily Workout/MBBS/Templates/Daily switcher.md",
+            "file": "Clinicals/WA/Medicine/CLD+ACFL.md",
             "collapseAll": true,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -217,9 +217,9 @@
   },
   "active": "9a09f6506581d156",
   "lastOpenFiles": [
+    "Clinicals/WA/Medicine/Alcohol and smoking units.md",
     "JPEG_20261201_093019_736873182785384224.jpg",
     "Clinicals/WA/Medicine/CLD+ACFL.md",
-    "Clinicals/WA/Medicine/Alcohol and smoking units.md",
     "Question/MCQ To do.md",
     "OBSTETRICS /Medical and surgical illness/Physiological Anemia in Pregnancy.md",
     "OBSTETRICS /Anemia in Pregnancy.md",
@@ -263,7 +263,6 @@
     "Sketchy/Medicine/Cardiology/IMG_20261008_192252248.jpg",
     "Sketchy/Medicine/Ecg.png",
     "Com med/RCH.canvas",
-    "Forensic/image 104.jpg",
     "Forensic/Sign,symptom,feature,tx.canvas",
     "Com med/Untitled.canvas",
     "Untitled.canvas"
