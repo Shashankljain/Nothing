@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Chapters - OBS.md",
+                "file": "LBW Baby/C32-LBW Baby.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Chapters - OBS"
+              "title": "C32-LBW Baby"
             }
           }
         ],
@@ -230,8 +230,10 @@
   },
   "active": "228db8e57c995ae8",
   "lastOpenFiles": [
-    "Anemia in Pregnancy.md",
     "Chapters - OBS.md",
+    "LBW Baby/C32-LBW Baby.md",
+    "LBW Baby",
+    "Anemia in Pregnancy.md",
     "Medical and surgical illness/Physiological Anemia in Pregnancy.md",
     "Complicated labour/Breech presentation.md",
     "Complicated labour/Transverse Lie.md",
@@ -257,14 +259,12 @@
     "Diagnosis of pregnancy/Quickening.md",
     "Diagnosis of pregnancy/Goodell's Sign and Osiander's Sign.md",
     "Immunological Tests for Diagnosis of Pregnancy.md",
-    "Diagnosis of Pregnancy in First Trimester.md",
     "COMPLICATIONS OF TSL",
     "Fetal Skull and Maternal Pelvis",
     "HTN in preg",
     "DISEASES OF THE FETUS AND THE NEWBORN",
     "Term pregnancy",
     "Diagnosis of pregnancy",
-    "Vomiting in preg",
-    "N Labour"
+    "Vomiting in preg"
   ]
 }
