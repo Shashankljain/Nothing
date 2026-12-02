@@ -27,10 +27,10 @@
             "state": {
               "type": "image",
               "state": {
-                "file": "WA/Medicine/Anemiaa.png"
+                "file": "WA/Medicine/Anemia.png"
               },
               "icon": "lucide-image",
-              "title": "Anemiaa"
+              "title": "Anemia"
             }
           }
         ],
@@ -188,8 +188,8 @@
   },
   "active": "ce9de1b89b022073",
   "lastOpenFiles": [
-    "Anemia 1.md",
     "WA/Medicine/Anemiaa.png",
+    "Anemia 1.md",
     "WA/Medicine/Alcohol and smoking units.md",
     "WA/Medicine/CLD+ACFL.md",
     "WA/Medicine/Stroke localization-Theory.md",
