@@ -13,16 +13,27 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Medicine/Cardiology/acute pericarditis.md",
+                "file": "Medicine/Neurology/Neurology.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "acute pericarditis"
+              "title": "Neurology"
+            }
+          },
+          {
+            "id": "ca9411b5e3c54994",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -173,9 +184,11 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "4d04a1e5996f1f8e",
+  "active": "ca9411b5e3c54994",
   "lastOpenFiles": [
-    "Neurology",
+    "Medicine/Neurology/Neurology.md",
+    "Medicine/Cardiology/acute pericarditis.md",
+    "Medicine/Neurology",
     "Medicine/Cardiology/pericarditis,cardiac tamponad,constrictive pericarditis.pdf",
     "Medicine/Cardiology/ACS.pdf",
     "Medicine/Cardiology/Wide complex tachycardia ECG.md",
@@ -203,7 +216,6 @@
     "Medicine/Cardiology/IMG_20261008_192252248.jpg",
     "Medicine/Cardiology/ADHF Mx.pdf",
     "Medicine/Cardiology/Htn emergency.md",
-    "Medicine/Cardiology/HF Mx.pdf",
     "Medicine/Cardiology/HF Mx.md",
     "Medicine/Cardiology/Hypertrophic cardiomyopathy.md",
     "Medicine/Cardiology/Hypertrophic cardiomyopathy.jpg",
@@ -214,7 +226,6 @@
     "Patho/Vascular/DVT.md",
     "Patho/Git/GIT.md",
     "Patho/Vascular/Vascular.md",
-    "Patho/Patho.md",
     "IMG_2420.png",
     "Medicine/Cardiology/IMG_2420.jpeg",
     "Medicine/IMG_2392.jpeg"
