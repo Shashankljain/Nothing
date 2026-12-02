@@ -50,35 +50,21 @@
             }
           },
           {
-            "id": "9d54f47564704ca8",
+            "id": "bb92c76a025f829d",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Complicated labour/Breech presentation.md",
+                "file": "IUGR + 3rd stage Mx.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Breech presentation"
-            }
-          },
-          {
-            "id": "228db8e57c995ae8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "LBW Baby/C32-LBW Baby.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "C32-LBW Baby"
+              "title": "IUGR + 3rd stage Mx"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -228,16 +214,17 @@
       "bases:Create new base": false
     }
   },
-  "active": "228db8e57c995ae8",
+  "active": "bb92c76a025f829d",
   "lastOpenFiles": [
-    "Chapters - OBS.md",
+    "IUGR + 3rd stage Mx.md",
+    "Complicated labour/Face-to-Pubis Delivery.md",
+    "Complicated labour/Breech presentation.md",
     "LBW Baby/C32-LBW Baby.md",
+    "Chapters - OBS.md",
     "LBW Baby",
     "Anemia in Pregnancy.md",
     "Medical and surgical illness/Physiological Anemia in Pregnancy.md",
-    "Complicated labour/Breech presentation.md",
     "Complicated labour/Transverse Lie.md",
-    "Complicated labour/Face-to-Pubis Delivery.md",
     "Complicated labour/Lovset's Maneuver.md",
     "Untitled.base",
     "Complicated labour/Burns-Marshall Method in Breech Presentation.md",
@@ -258,7 +245,6 @@
     "Diagnosis of pregnancy/Naegele's Rule.md",
     "Diagnosis of pregnancy/Quickening.md",
     "Diagnosis of pregnancy/Goodell's Sign and Osiander's Sign.md",
-    "Immunological Tests for Diagnosis of Pregnancy.md",
     "COMPLICATIONS OF TSL",
     "Fetal Skull and Maternal Pelvis",
     "HTN in preg",
