@@ -33,10 +33,10 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 
 ### Chronological HPI Breakdown
 
-- **Onset & Baseline Dyspnea (1 Year Ago)**: Patient was apparently normal 1 year back when he first noticed breathlessness while climbing 1 floor of stairs and walking uphill. It was insidious in onset and relieved with rest.
-- **Progression (3 Months Ago)**: Breathlessness progressed 3 months back to occur with hurrying on level ground, impairing his routine daily activities. He visited the hospital where he received nebulisation therapy.
+- **Onset & Baseline Dyspnea (1 Year Ago)**: Patient was apparently normal 1 year back when he first noticed breathlessness while ==climbing 1 floor of stairs and walking uphill==. It was insidious in onset and relieved with rest.
+- **Progression (3 Months Ago)**: Breathlessness progressed 3 months back to occur with ==hurrying on level ground==, impairing his routine daily activities. He visited the hospital where he received nebulisation therapy.
 - **Home Nebulisation (Past 1 Month)**: Patient has been on regular home nebulisation therapy for the past 1 month.
-- **Acute Exacerbation (3 Days Back)**: Marked worsening occurred 3 days back, causing breathlessness on walking for about 100 metres (mMRC Grade 1 to Grade 3 worsening).
+- **Acute Exacerbation (3 Days Back)**: Marked worsening occurred 3 days back, causing breathlessness on ==walking for about 100 metres== (mMRC Grade 1 to Grade 3 worsening).
 - **Associated Dyspnea Screening**:
     - NO history of wheezing.
     - NO history of awakening at night due to breathlessness (paroxysmal nocturnal dyspnea).
@@ -70,7 +70,7 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 
 > [!abstract] **Mentor Correction & Explanation [Dr. Deepthi]**
 > 
-> **IMPORTANT**: When a fever drops significantly following medication, do NOT use the term "continuous fever", as continuous implies that the temperature remains persistently elevated without baseline reduction. The correct phrasing is: **"Fever since 3 days, present on and off, which reduced with medication"**.
+> **IMPORTANT**: When a fever drops significantly following medication, do ==NOT== use the term "==continuous fever==", as continuous implies that the temperature remains persistently elevated without baseline reduction. The correct phrasing is: **"Fever since 3 days, present on and off, which reduced with medication"**.
 
 ---
 
@@ -94,13 +94,13 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 
 > [!question] **Tutor / Mentor [Dr. Deepthi]**
 > 
-> If a patient presents with a chronic cough (>8 weeks) with NO other respiratory symptoms and a completely NORMAL chest X-ray, what are the top differential diagnoses?
+> If a patient presents with a ==chronic== cough (>8 weeks) with ==NO other respiratory symptoms== and a completely ==NORMAL== ==chest X-ray==, what are the top differential diagnoses?
 
 > [!note] **Student [Dr. Neha]**
 > 
 > 1. Cough-Variant Asthma.
 > 2. Habitual / Psychogenic Cough.
-> 3. Gastroesophageal Reflux Disease (GERD).
+> 3. ==Gastroesophageal Reflux Disease (GERD).==
 > 4. Post-Nasal Drip Syndrome (Upper Airway Cough Syndrome).
 
 > [!abstract] **Mentor High-Yield Rule [Dr. Deepthi]**
@@ -123,12 +123,12 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 > [!abstract] **Mentor Teaching Points [Dr. Mayor & Dr. Deepthi]**
 > 
 > - **Functional Activity Reporting**: Always describe the exact physical activity impaired during history taking. Do NOT mention mMRC or NYHA grades in HPI because you do not yet know if the cause is cardiac or respiratory.
-> - **Airway vs. Parenchymal vs. Interstitial vs. Vascular Localization**:
->     - _Airway Disease_: Associated with wheezing or stridor, rhonchi, and fixed/reversible airflow obstruction.
->     - _Parenchymal Disease_: Large volume productive sputum, consolidation, or focal lung signs.
->     - _Interstitial Lung Disease (ILD)_: Predominantly dry cough, progressive exertional breathlessness, and fine late-inspiratory cellophane crepitations.
->     - _Occupational / Hypersensitivity Pneumonitis (HP)_: Tailors and cleaners exposed to organic textile dusts can develop **Byssinosis** or Hypersensitivity Pneumonitis, presenting with exertional dyspnea and cough.
-> - **Summary Rule**: Do NOT jump to a definitive diagnosis of COPD at the end of history if the onset sequence is atypical (e.g., dyspnea for 1 year, but cough for only 3 months). Keep your mind open to differentials such as ILD, Tuberculosis, Lung Malignancy, and Hypersensitivity Pneumonitis.
+> - **==Airway vs. Parenchymal vs. Interstitial vs. Vascular Localization**==:
+>     - _Airway Disease_: Associated with ==wheezing or stridor, rhonchi, and fixed/reversible airflow obstruction==.
+>     - _Parenchymal Disease_: Large volume productive ==sputum, consolidation, or focal lung signs==.
+>     - _Interstitial Lung Disease (ILD)_: Predominantly ==dry cough==, progressive exertional breathlessness, and fine late-inspiratory cellophane crepitations.
+>     - _Occupational / ==Hypersensitivity Pneumonitis (HP)==_: Tailors and cleaners exposed to organic textile dusts can develop **Byssinosis** or Hypersensitivity Pneumonitis, presenting with exertional dyspnea and cough.
+> - **Summary Rule**: Do NOT jump to a definitive diagnosis of COPD at the end of history if the onset sequence is atypical (e.g., dyspnea for 1 year, but cough for only 3 months). Keep your mind open to differentials such as ==ILD, Tuberculosis, Lung Malignancy, and Hypersensitivity Pneumonitis.==
 
 ---
 
@@ -159,7 +159,7 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
     - **Respiratory Rate**: **20 cycles/min**, regular, thoraco-abdominal type.
     - **Blood Pressure**: **115/80 mmHg**, measured in the right upper arm in sitting position.
     - **Temperature**: Afebrile (**37.6 °C** / 99.6 °F measured in axilla).
-    - **Jugular Venous Pressure (JVP)**: **Not elevated** (no prominent 'a' or 'v' waves).
+    - **==Jugular Venous Pressure (JVP)==**: **Not elevated** (no prominent 'a' or 'v' waves).
 - **Systemic Markers**:
     - **Clubbing**: **GRADE 2 CLUBBING PRESENT** (Obliteration of Lovibond's angle / hyponychial angle).
     - **Pallor, Cyanosis, Edema, Lymphadenopathy**: **ABSENT**.
@@ -179,11 +179,11 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 > [!note] **Student [Dr. Neha]**
 > 
 > - **Clubbing in COPD**: No, digital clubbing is NOT present in uncomplicated COPD.
-> - **Clinical Significance**: If clubbing is present in a chronic smoker, it indicates underlying **Lung Carcinoma**, **Interstitial Lung Disease (ILD)**, or chronic suppurative lung disease (Bronchiectasis).
+> - **Clinical Significance**: If clubbing is present in a chronic smoker, it indicates underlying **==Lung Carcinoma**, **Interstitial Lung Disease (ILD)**, or chronic suppurative lung disease (Bronchiectasis).==
 
 > [!abstract] **Mentor Pathological Breakdown [Dr. Deepthi]**
 > 
-> **Smoking-Associated Interstitial Lung Diseases (IDs)**:
+> **==Smoking==-Associated Interstitial Lung Diseases (IDs)**:
 > 
 > 1. **Respiratory Bronchiolitis-Associated ILD (RB-ILD)**.
 > 2. **Desquamative Interstitial Pneumonia (DIP)**.
@@ -199,10 +199,10 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 
 > [!note] **Student [Dr. Neha]**
 > 
-> - **Type 2 Respiratory Failure (CO₂ Retention)**: Causes a **high-volume pulse**, wide pulse pressure, and fine/flapping tremors (asterixis) due to CO₂-induced peripheral vasodilation.
-> - **Irregular Pulse**: Indicates **Multifocal Atrial Tachycardia (MAT)** (common in severe COPD) or Atrial Fibrillation.
+> - **Type 2 Respiratory Failure (CO₂ Retention)**: Causes a **==high-volume pulse==**, wide pulse pressure, and fine/flapping tremors (asterixis) due to ==CO₂-induced peripheral vasodilation.==
+> - **Irregular Pulse**: Indicates **Multifocal Atrial Tachycardia (==MAT==)** (common in severe COPD) or ==Atrial Fibrillation.==
 > - **Blood Pressure**: Type 1 respiratory failure can cause hypotension.
-> - **Pulsus Paradoxus**: Exaggerated fall in systolic BP (`>10 mmHg`) during inspiration, seen in **Acute Exacerbation of COPD** and **Status Asthmaticus**.
+> - **Pulsus Paradoxus**: Exaggerated fall in systolic BP (`>10 mmHg`) during ==inspiration==, seen in **Acute Exacerbation of ==COPD==** and **==Status Asthmaticus==**.
 
 ---
 
@@ -212,7 +212,7 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 
 > [!note] **Student [Dr. Neha]**
 > 
-> - **External Markers**: Erythema nodosum, uveitis, acanthosis nigricans, matted supraclavicular/cervical lymph nodes, and discharging sinus tracts.
+> - **External Markers**: ==Erythema nodosum, uveitis, acanthosis nigricans, matted supraclavicular/cervical lymph nodes, and discharging sinus tracts==.
 > - **Fine Tremors**: Secondary to systemic **beta-2 agonist bronchodilator therapy** (or inhaled/oral steroids).
 > - **Flapping Tremors (Asterixis)**: Secondary to severe hypercapnia / CO₂ retention in Type 2 respiratory failure.
 > - **Oral Thrush Cause**: Secondary to **inhaled corticosteroid (ICS)** therapy without post-inhalation mouth rinsing, or underlying immunocompromised status.
@@ -259,7 +259,7 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 5. **Anatomical Chest Measurements**:
     - **Transverse Diameter**: 28.5 cm.
     - **Anteroposterior (AP) Diameter**: 26 cm.
-    - **AP to Transverse Ratio**: \[\text{AP : Transverse Ratio} = \frac{26}{28.5} \approx 0.91 \quad (\approx 1:1 \text{ Barrel Chest})\]
+    - **AP to Transverse Ratio**: T to AP = 1.09 (barrel shaped) 
     - **Chest Circumference at Nipple Level (4th ICS)**:
         - _Full Expiration_: 84 cm.
         - _Full Inspiration_: 85 cm.
@@ -279,12 +279,14 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 > [!note] **Student [Dr. Neha]**
 > 
 > - **TVF Reporting**: I reported it as decreased in all areas.
-> - **Apex Beat**: Apex beat is usually unpalpable in emphysema/barrel chest because hyperinflated lung tissue cushions the heart away from the chest wall.
+> - **Apex Beat**: Apex beat is usually ==unpalpable in emphysema/barrel chest== because hyperinflated lung tissue cushions the heart away from the chest wall.
 
 > [!abstract] **Mentor Critical Rules [Dr. Deepthi & Dr. Mayor]**
 > 
-> - **TVF Reporting Rule [IMPORTANT]**: In physical examination, TVF relies on bilateral side-to-side comparison. You cannot interpret TVF as "decreased" without a normal reference. The correct wording is: **"Tactile vocal fremitus is equal on both sides, but reduced when compared to a normal chest"**.
-> - **Apex Beat Palpation in Emphysema**: If an apex beat is easily palpable in a barrel chest, the patient must be severely emaciated.
+> - **TVF Reporting Rule [IMPORTANT]**: In physical examination, TVF relies on bilateral side-to-side comparison. You cannot interpret TVF as "decreased" without a normal reference. The correct wording is: **"==Tactile vocal fremitus is equal on both sides, but reduced when compared to a normal chest=="**.
+> - **Apex Beat Palpation in Emphysema**: If an apex beat is easily palpable in a barrel chest, the patient must be severely emaciated
+> 
+> 
 > - **Causes of Unpalpable Apex Beat in Left 5th ICS**:
 >     1. COPD / Pulmonary Emphysema (Hyperinflated lungs).
 >     2. Obesity / Thick chest wall fat.
@@ -305,7 +307,7 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 
 > [!abstract] **Mentor Standard Measurement Criteria [Dr. Mayor & Dr. Deepthi]**
 > 
-> - **Normal Chest Expansion**: **4 to 6 cm** is standard. `3 to 4 cm` is borderline; `<3 cm` is distinctly diminished. This patient's expansion of **1 cm** indicates severe bilateral restrictive dynamics secondary to hyperinflation.
+> - **Normal Chest Expansion**: **==4 to 6 cm** is standard==. `3 to 4 cm` is borderline; `<3 cm` is distinctly diminished. This patient's expansion of **==1 cm==** indicates severe ==bilateral restrictive dynamics secondary to hyperinflation==.
 > - **Normal AP : Transverse Ratio**: **5:7 (0.70)**. A ratio approaching **1:1 (1.0)** establishes a **Barrel-Shaped Chest**.
 
 ---
@@ -313,7 +315,7 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 ### D. Lower Respiratory Tract — Percussion
 
 1. **Percussion Note**: **HYPERRESONANT percussion note** over all lung areas bilaterally (anterior, lateral, posterior).
-2. **Superficial Cardiac Dullness**: **OBLITERATED** (Hyperinflated emphysematous lung overlaps the precordium).
+2. **Superficial Cardiac Dullness**: **==OBLITERATED==** (Hyperinflated emphysematous lung overlaps the precordium).
 3. **Hepatic Dullness (Upper Border of Liver)**: Percussed at the **6th intercostal space** in the right midclavicular line (downward displacement of liver dullness).
 
 ---
@@ -335,10 +337,10 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 
 > [!note] **Student [Dr. Neha]**
 > 
-> - **Auscultation Technique**: Ask the patient to turn their face to the opposite side and breathe deeply through an open mouth.
+> - **Auscultation Technique**: ==Ask the patient to turn their face to the opposite side and breathe deeply through an open mouth.==
 > - **Hyperinflation Signs**: Obliterated cardiac dullness, increased intercostal spaces, and downward pushing of liver dullness.
 
-> [!abstract] **Mentor Breakdown of 5 Classical Signs of Hyperinflated Chest [Dr. Mayor & Dr. Deepthi]**
+> [!abstract] **Mentor Breakdown of ==5 Classical Signs of Hyperinflated Chest== [Dr. Mayor & Dr. Deepthi]**
 > 
 > 1. **Obliterated Superficial Cardiac Dullness** (Resonant note over 4th–5th left ICS precordium).
 > 2. **Downward Displacement of Upper Border of Liver Dullness** (Pushed down to 6th ICS or lower).
@@ -346,7 +348,7 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 > 4. **Fullness of Supraclavicular Fossae**.
 > 5. **Decreased Cricosternal Distance**: Measured between the cricoid cartilage and the suprasternal notch.
 >     - _Normal Cricosternal Distance_: **2 to 3 fingerbreadths**.
->     - _Hyperinflation_: Distance is reduced to **<2 fingerbreadths** as the sternum elevates toward the larynx.
+>     - _Hyperinflation_: Distance is reduced to **==<2 fingerbreadths==** as the sternum elevates toward the larynx.
 
 ---
 
@@ -361,7 +363,7 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
     - **JVP**: Not elevated.
 2. **Central Nervous System (CNS)**:
     - **Higher Functions**: Conscious, alert, oriented; no altered sensorium.
-    - **Asterixis / Flapping Tremors**: **ABSENT** (rules out acute severe CO₂ narcosis/hypercapnia).
+    - **Asterixis / Flapping Tremors**: **ABSENT** (rules out acute ==severe CO₂ narcosis/hypercapnia==).
     - **Focal Deficits**: No focal neurological deficits.
 3. **Per Abdomen**:
     - **Palpation**: Soft, non-tender; no organomegaly (no hepatomegaly or splenomegaly).
@@ -382,11 +384,11 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 
 > [!abstract] **Mentor 5-Class Clinical Classification of Pulmonary Hypertension [Dr. Deepthi]**
 > 
-> - **Class 1**: Pulmonary Arterial Hypertension (PAH - Idiopathic, Heritable, Connective Tissue Diseases).
-> - **Class 2**: PH Secondary to Left Heart Disease (Systolic/Diastolic dysfunction, Valvular disease).
-> - **Class 3**: **PH Secondary to Lung Diseases / Hypoxia (COPD, ILD, Sleep Apnea)**.
-> - **Class 4**: Chronic Thromboembolic Pulmonary Hypertension (CTEPH).
-> - **Class 5**: PH with Unclear / Multifactorial Mechanisms (Hematological, Systemic disorders).
+> - **Class 1**: Pulmonary ==Arterial== Hypertension (PAH - ==Idiopathic==, Heritable, Connective Tissue Diseases).
+> - **Class 2**: PH Secondary to ==Left Heart Disease== (Systolic/Diastolic dysfunction, Valvular disease).
+> - **Class 3**: **PH Secondary to ==Lung Diseases / Hypoxia== (COPD, ILD, Sleep Apnea)**.
+> - **Class 4**: Chronic Thromboembolic Pulmonary Hypertension (==CTEPH==).
+> - **Class 5**: PH with ==Unclear / Multifactorial Mechanisms== (Hematological, Systemic disorders).
 > - **COPD Mechanism**: In COPD, PH is **Class 3 PH**, driven by hypoxic pulmonary vasoconstriction and capillary bed destruction, rather than primary arterial remodeling (Class 1 PAH).
 
 ---
@@ -401,8 +403,8 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 
 > [!abstract] **Mentor Waveform Breakdown [Dr. Mayor & Dr. Deepthi]**
 > 
-> - **Prominent 'a' Wave**: Produced by forceful right atrial contraction against a non-compliant, hypertrophied right ventricle (Right Ventricular Hypertrophy).
-> - **Giant 'v' Wave**: Produced by functional **Tricuspid Regurgitation (TR)** secondary to right ventricular dilation.
+> - **Prominent 'a' Wave**: Produced by forceful right atrial contraction against a non-compliant, hypertrophied right ventricle (==Right Ventricular Hypertrophy==).
+> - **Giant 'v' Wave**: Produced by functional **==Tricuspid Regurgitation (TR)==** secondary to right ventricular dilation.
 
 ---
 
@@ -441,8 +443,8 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 ```
 
 1. **Spirometry with Bronchodilator Reversibility Testing (Gold Standard)**:
-    - **Diagnostic Criterion**: **Post-bronchodilator FEV1 / FVC ratio <70% (<0.70)** confirms fixed, non-fully reversible airflow obstruction.
-    - **Reversibility Testing**: Differentiates Asthma (significant reversibility: FEV1 increases by `>12%` AND `>200 mL` post-salbutamol) from COPD (fixed or partially reversible obstruction).
+    - **Diagnostic Criterion**: **==Post-bronchodilator FEV1 / FVC ratio <70%== (<0.70)** confirms ==fixed, non-fully reversible airflow obstruction.==
+    - **Reversibility Testing**: Differentiates ==Asthma== (significant reversibility: FEV1 increases by `>12%` AND `>200 mL` post-salbutamol) from ==COPD== (fixed or partially reversible obstruction).
 2. **GOLD Spirometric Severity Grading (Based on Post-Bronchodilator FEV1 % Predicted)**:
     - **GOLD 1 (Mild)**: FEV1 `≥80%` predicted.
     - **GOLD 2 (Moderate)**: `50% ≤ FEV1 <80%` predicted.
@@ -458,8 +460,8 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
     - **Lateral View**: Visualizes bullae located behind the cardiac silhouette or diaphragm.
 5. **High-Resolution Computed Tomography (HRCT Chest)**: Gold standard to differentiate centrilobular/panlobular emphysema, evaluate bullae, detect ILD overlap, and rule out underlying malignancy.
 6. **Diffusing Capacity of the Lung for Carbon Monoxide (DLCO)**:
-    - **Decreased DLCO**: Seen in **Emphysema** (destruction of alveolar-capillary beds) and **ILD**.
-    - **Normal DLCO**: Seen in Chronic Bronchitis and Asthma.
+    - **Decreased DLCO**: Seen in **==Emphysema==** (destruction of alveolar-capillary beds) and **==ILD==**.
+    - **Normal DLCO**: Seen in ==Chronic Bronchitis== and ==Asthma==.
 7. **Specialized Biomarkers & Serology**:
     - **FeNO (Fractional Excretion of Nitric Oxide)**: Evaluates eosinophilic allergic airway inflammation (elevated in Asthma).
     - **Helium Dilution Technique**: Replaces outdated body plethysmography to measure Total Lung Capacity (TLC) and Residual Volume (RV).
