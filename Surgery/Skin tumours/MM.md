@@ -69,7 +69,7 @@ Malignant melanoma is classified into four major clinicopathological types and a
 
 ### Pathophysiology [⭐ High-Yield]
 
-```
+```mermaid 
 flowchart TD
 
 classDef primary fill:#e3f2fd,stroke:#1565c0,stroke-width:2px
