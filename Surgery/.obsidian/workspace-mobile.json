@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Breast/Sentinel Lymph Node Biopsy (SLNB).md",
+                "file": "Chapters.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sentinel Lymph Node Biopsy (SLNB)"
+              "title": "Chapters"
             }
           },
           {
@@ -243,6 +243,7 @@
   },
   "active": "703283a86e81edc2",
   "lastOpenFiles": [
+    "Breast/Sentinel Lymph Node Biopsy (SLNB).md",
     "Breast/Early Breast Cancer.md",
     "Chapters.md",
     "Rectum and anal canal/Hemorrhoids (3rd Degree).md",
@@ -271,7 +272,6 @@
     "Transplantation",
     "Vascular lesion",
     "Rectum and anal canal/Fistula in Ano (Classification & Management).md",
-    "Hemorrhage/Indications for Blood Transfusion.md",
     "Hemorrhage",
     "Rectum and anal canal",
     "Stomach",
