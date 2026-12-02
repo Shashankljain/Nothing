@@ -451,23 +451,24 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
     - **GOLD 3 (Severe)**: `30% ≤ FEV1 <50%` predicted.
     - **GOLD 4 (Very Severe)**: FEV1 `<30%` predicted.
 3. **Sputum Microscopy, Culture & Sensitivity**:
-    - **Sputum Adequacy Criteria**: To confirm a valid lower respiratory tract sample (not saliva), the specimen MUST contain: \[\mathbf{>25 \text{ Neutrophils (PMNs)}} \quad \text{AND} \quad \mathbf{<10 \text{ Epithelial Cells per low-power field (LPF)}}\].
+>     - **Sputum Adequacy Criteria**: To confirm a valid lower respiratory tract sample (==not saliva==), the specimen MUST contain:> 25 neutrophils and <10epithelial cells
 4. **Chest X-Ray Protocols (PA, Expiratory & Lateral Views)**:
     - **PA View Findings**: Hyperinflated lung fields, `>6` anterior ribs or `>10` posterior ribs visible above diaphragm, flattened hemidiaphragms, tubular vertical heart shadow, widened intercostal spaces, increased bronchovascular markings, and bulla shadow [34–36].
-    - **Rib Counting Rule**: In a normal inspiratory CXR, the **6th anterior rib** intersects the midpoint of the right hemidiaphragm. If the **7th or 8th anterior rib** intersects it, hyperinflation is present.
-    - **Objective Measurement of Diaphragmatic Flattening**: Draw a straight line connecting the costophrenic angle to the cardiophrenic angle. Drop a perpendicular line from the midline to the highest apex of the diaphragm. A perpendicular height **<1.5 cm** confirms flattening of the diaphragm.
-    - **Expiratory Chest X-Ray**: **MANDATORY view to detect a small Pneumothorax**, which can be completely missed on an inspiratory film.
-    - **Lateral View**: Visualizes bullae located behind the cardiac silhouette or diaphragm.
+     ![[Pasted image 20261202184135.png]]
+    - **Rib Counting Rule**: In a normal inspiratory CXR, the **6th anterior rib** intersects the midpoint of the right hemidiaphragm. If the **==7th or 8th anterior rib==** intersects it, ==hyperinflation== is present.
+    - **Objective Measurement of Diaphragmatic Flattening**: Draw a straight line connecting the ==costophrenic angle to the cardiophrenic angle==. Drop a perpendicular line from the midline to the highest apex of the diaphragm. A perpendicular height **==<1.5 cm==** confirms flattening of the diaphragm.
+    - **==Expiratory Chest X-Ray==**: **MANDATORY view to detect a small ==Pneumothorax==**, which can be completely missed on an inspiratory film.
+    - **Lateral View**: Visualizes ==bullae== located behind the cardiac silhouette or diaphragm.
 5. **High-Resolution Computed Tomography (HRCT Chest)**: Gold standard to differentiate centrilobular/panlobular emphysema, evaluate bullae, detect ILD overlap, and rule out underlying malignancy.
 6. **Diffusing Capacity of the Lung for Carbon Monoxide (DLCO)**:
     - **Decreased DLCO**: Seen in **==Emphysema==** (destruction of alveolar-capillary beds) and **==ILD==**.
     - **Normal DLCO**: Seen in ==Chronic Bronchitis== and ==Asthma==.
 7. **Specialized Biomarkers & Serology**:
-    - **FeNO (Fractional Excretion of Nitric Oxide)**: Evaluates eosinophilic allergic airway inflammation (elevated in Asthma).
+    - **FeNO (Fractional Excretion of Nitric Oxide)**: Evaluates ==eosinophilic allergic airway inflammation== (elevated in Asthma).
     - **Helium Dilution Technique**: Replaces outdated body plethysmography to measure Total Lung Capacity (TLC) and Residual Volume (RV).
-    - **Serum IgE & Absolute Eosinophil Count (AEC)**.
+    - **==Serum IgE & Absolute Eosinophil Count (AEC)==**.
     - **HIV Serology**: Indicated due to oral thrush and clubbing in an atypical presentation.
-    - **HbA1c & Serial Blood Glucose Monitoring**: Essential to rule out steroid-induced hyperglycemia.
+    - **HbA1c & Serial Blood Glucose Monitoring**: Essential to rule out ==steroid-induced hyperglycemia.==
 
 ---
 
@@ -488,8 +489,8 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 - **Single Most Effective Intervention**: Smoking cessation is the ONLY intervention (alongside Long-Term Oxygen Therapy) that slows the accelerated decline of FEV1 in COPD.
 - **Pharmacotherapy for Smoking Cessation**:
     1. **Nicotine Replacement Therapy (NRT)** (Gums, patches, inhalers).
-    2. **Bupropion** (Atypical antidepressant).
-    3. **Varenicline** (Partial nicotinic acetylcholine receptor agonist).
+    2. **==Bupropion==** (Atypical antidepressant).
+    3. **==Varenicline==** (Partial nicotinic acetylcholine receptor agonist).
 
 ---
 
@@ -517,11 +518,11 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 ### IV. Surgical & Non-Invasive Ventilation (NIV) Interventions
 
 - **Surgical Interventions**:
-    - **Bullectomy**: Surgical excision of a large bulla occupying `>33%` of a hemithorax compressing adjacent healthy lung tissue.
+    - **Bullectomy**: Surgical excision of a ==large bulla occupying `>33%` of a hemithorax== compressing adjacent healthy lung tissue.
     - **Lung Volume Reduction Surgery (LVRS)**: Resection of hyperinflated emphysematous lung zones to improve diaphragmatic mechanics.
 - **Non-Invasive Ventilation (NIV / BiPAP) Protocol**:
-    - **Indications**: Acute exacerbation with hypercapnic respiratory failure (PaCO₂ `>45–55 mmHg`, pH `<7.35`).
-    - **CRITICAL CONTRAINDICATION WARNING**: Exercise extreme caution when initiating positive-pressure invasive or non-invasive ventilation in patients with **large pulmonary bullae**, as high airway pressures can rupture the bulla, causing a **tension pneumothorax**.
+    - **Indications**: Acute exacerbation with ==hypercapnic respiratory failure (PaCO₂ `>45–55 mmHg`, pH `<7.35`)==.
+    - **CRITICAL CONTRAINDICATION WARNING**: Exercise extreme caution when initiating positive-pressure invasive or non-invasive ventilation in patients with **large pulmonary bullae**, as high airway pressures can rupture the bulla, causing a **==tension pneumothorax==**.
 
 ---
 
