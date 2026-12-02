@@ -203,14 +203,14 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 
 > [!abstract] **Mentor Pathophysiological Breakdown**
 > 
-> - **Natural History & Prognosis**: Once a patient with cirrhosis develops portal hypertension and decompensates (ascites/varices), the natural history is a steep downhill course. Without intervention, most patients succumb within **2 years**, primarily due to massive variceal GI hemorrhage.
-> - **Mandatory Upper GI Endoscopy (OGD) History**: Every patient with decompensated CLD MUST be asked whether an upper GI endoscopy was performed. Endoscopy identifies esophageal/gastric varices and allows prophylactic **Endoscopic Variceal Ligation (EVL / banding)** to prevent fatal bleeding.
+> - **Natural History & Prognosis**: Once a patient with cirrhosis develops portal hypertension and decompensates (ascites/varices), the natural history is a steep downhill course. Without intervention, most patients succumb within **==2 years==**, primarily due to massive variceal GI hemorrhage.
+> - **Mandatory Upper GI Endoscopy (OGD) History**: Every patient with decompensated CLD MUST be asked whether an upper GI endoscopy was performed. Endoscopy identifies esophageal/gastric varices and allows prophylactic **==Endoscopic Variceal Ligation (EVL / banding)==** to prevent fatal bleeding.
 > - **Standard Medical Regimen in CLD**:
 >     1. _Diuretics_: **Spironolactone** (aldosterone antagonist) + **Furosemide** (loop diuretic).
 >     2. _Variceal Prophylaxis_: Non-selective Beta-blockers (**Propranolol** or Nadolol).
 >     3. _Vitamin Supplements_: Vitamin B-complex (**Thiamine / B1**, Pyridoxine / B6) for alcoholic deficiency.
->     4. _SBP Prophylaxis_: Oral antibiotics (**Norfloxacin** or Co-trimoxazole) in high-risk ascites.
->     5. _Hepatic Encephalopathy Prophylaxis_: **Lactulose** syrup to prevent constipation and reduce ammonia absorption.
+>     4. _SBP Prophylaxis_: Oral antibiotics (**==Norfloxacin** or Co-trimoxazole==) in high-risk ascites.
+>     5. _Hepatic Encephalopathy Prophylaxis_: **==Lactulose==** syrup to prevent constipation and reduce ammonia absorption.
 >     6. _Intravenous Albumin_: Infused during large-volume paracentesis (>5 liters).
 
 ---
@@ -242,20 +242,20 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 > 
 > - **Significant Alcohol Consumption Threshold**: **>80 g/day of ethanol for >10 years** in males (threshold is lower in females: **>20–40 g/day**).
 > - **Unit Calculation**: 45 mL of 40% spirits contains ~10 g of alcohol (1 unit). Alcohol consumption MUST be calculated and presented in **Units** [42–43].
-> - **Safe Alcohol Limits**: Maximum **2 units/day** (14 units/week) for males; maximum **1 unit/day** (7 units/week) for females [42–43].
-> - **Labeling "Alcoholic" vs. "Alcohol Consumer" [IMPORTANT]**: **Do NOT label every alcohol consumer as an "alcoholic"** [43–44]. A patient is diagnosed as alcohol dependent ("alcoholic") ONLY if they fulfill the **CAGE Questionnaire** criteria:
+> - **Safe Alcohol Limits**: Maximum **==2 units/day==** (14 units/week) for males; maximum **==1 unit/day==** (7 units/week) for females [42–43].
+> - **Labeling "Alcoholic" vs. "Alcohol Consumer" [IMPORTANT]**: **Do NOT label every alcohol consumer as an "alcoholic"** [43–44]. A patient is diagnosed as ==alcohol dependent== ("alcoholic") ONLY if they fulfill the **==CAGE== Questionnaire** criteria:
 >     - **C**: Have you ever felt you should **Cut down** on your drinking?
 >     - **A**: Have people **Annoyed** you by criticizing your drinking?
 >     - **G**: Have you ever felt **Guilty** about your drinking?
 >     - **E**: Have you ever had a drink first thing in the morning (**Eye-opener**) to steady your nerves or get rid of a hangover?
-> - **Smoking Terminology**: Do NOT use terms like "chronic smoker" [44–45]. Record as "Smoker" or "Reformed Smoker" with pack-years [44–45]. Smoking directly accelerates fatty liver disease (MASLD/MASH) progression and increases Hepatocellular Carcinoma (HCC) risk.
+> - **Smoking Terminology**: Do NOT use terms like "chronic smoker" [44–45]. Record as "Smoker" or "Reformed Smoker" with pack-years [44–45]. Smoking directly accelerates ==fatty liver disease (MASLD/MASH)== progression and increases ==Hepatocellular Carcinoma (HCC==) risk.
 > - **Tattooing / IV Drug History**: Elicited specifically to rule out parenterally transmitted **Hepatitis B and Hepatitis C**.
 
 ---
 
 ## 7. Family & Socioeconomic History
 
-- **Family History**: 6 family members, all healthy. No family history of liver disease (rules out hereditary metabolic liver diseases: **Hemochromatosis**, **Wilson's Disease**, and **Alpha-1 Antitrypsin Deficiency**).
+- **Family History**: 6 family members, all healthy. No family history of liver disease (rules out hereditary metabolic liver diseases: **==Hemochromatosis**, **Wilson's Disease**, and **Alpha-1 Antitrypsin Deficiency**==).
 - **Socioeconomic History**: Low socioeconomic status; BPL family according to Modified Scale.
 
 ---
@@ -280,13 +280,13 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 
 > [!abstract] **Mentor Comprehensive Etiological List**
 > 
-> 1. **Non-compliance / Non-adherence to Diuretic Medications** (Most common cause).
-> 2. **Continued or Increased Alcohol Intake** (superadded acute alcoholic hepatitis).
-> 3. **Superadded Infection**: **Spontaneous Bacterial Peritonitis (SBP)**, Urinary Tract Infection (UTI), or Pneumonia.
+> 1. **==Non-compliance== / Non-adherence to Diuretic Medications** (Most common cause).
+> 2. **Continued or ==Increased== Alcohol Intake** (superadded acute alcoholic hepatitis).
+> 3. **Superadded Infection**: **==Spontaneous Bacterial Peritonitis (SBP)==**, Urinary Tract Infection (UTI), or Pneumonia.
 > 4. **Superadded Acute Viral Hepatitis** (Hepatitis A, E, B, or C flare).
-> 5. **Development of Hepatocellular Carcinoma (HCC)** (causes rapid surge in ascites).
-> 6. **Development of Hepatorenal Syndrome (HRS)** / Acute Kidney Injury.
-> 7. **Development of Alcohol-Induced Cardiomyopathy / Heart Failure**.
+> 5. **Development of ==Hepatocellular Carcinoma (HCC)==** (causes rapid surge in ascites).
+> 6. **Development of ==Hepatorenal== Syndrome (HRS)** / Acute Kidney Injury.
+> 7. **Development of ==Alcohol-Induced Cardiomyopathy== / Heart Failure**.
 > 8. **Variceal Gastrointestinal Bleeding** [36, 51–52].
 
 ---
@@ -335,16 +335,17 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 >     3. **Over-diuresis / Intravascular Volume Depletion** [51–52].
 >     4. Baseline splanchnic vasodilation of cirrhosis.
 > - **BMI Correction in Ascites**: BMI cannot be accurately calculated in massive ascites due to fluid weight [52–53]. Standard weight subtraction rules:
->     - _Mild Ascites_: Subtract **5%** of measured body weight.
->     - _Moderate Ascites_: Subtract **5% to 10%** of body weight.
->     - _Massive / Tense Ascites_: Subtract **20%** of body weight. _(Best clinical practice: Record height and weight as is, and assess mid-arm muscle circumference and temporal wasting for malnutrition)_.
-> - **Temperature Reporting**: Never record temperature simply as "afebrile" in vital signs. Record the exact numerical value (e.g., **98.4 °F**); "afebrile" is an interpretation.
-> - **Gynecomastia Causes**:
+>     - _Mild Ascites_: Subtract **==5==%** of measured body weight.
+>     - _Moderate Ascites_: Subtract **==5% to 10%==** of body weight.
+>     - _Massive / Tense Ascites_: Subtract **==20==%** of body weight. _(Best clinical practice: Record height and weight as is, and assess mid-arm muscle circumference and temporal wasting for malnutrition)_.
+> - **Temperature Reporting**: Never record temperature simply as "afebrile" in vital signs. Record the ==exact numerical value== (e.g., **98.4 °F**); "afebrile" is an interpretation.
+> - **Gynecomastia - palpable nodules in the breast
+>     Causes**:
 >     - _Drugs_: **Spironolactone** (aldosterone antagonist), Cimetidine, Digoxin, Ketoconazole, Estrogens.
 >     - _Disease States_: Chronic Liver Disease (impaired hepatic degradation of estrogen → hyperestrogenism), Klinefelter Syndrome, Testicular Tumors.
-> - **Dupuytren's Contracture**: Palmar fibromatosis causing flexion contracture of fingers; classic physical sign of **chronic alcoholism** [54–55].
-> - **Testicular Atrophy**: Palpable reduction in testicular volume with **loss of testicular pain sensation** on squeeze; sign of hyperestrogenism in CLD.
-> - **Bilateral Parotid Enlargement**: Non-tender parotid sialadenosis due to fatty infiltration in chronic alcoholics.
+> - **Dupuytren's Contracture**: ==Palmar fibromatosis== causing ==flexion contracture of fingers==; classic physical sign of **chronic alcoholism** [54–55].
+> - **Testicular Atrophy**: Palpable ==reduction== in testicular volume with **==loss of testicular pain sensation==** on squeeze; sign of hyperestrogenism in CLD.
+> - **Bilateral Parotid Enlargement**: Non-tender parotid sialadenosis due to ==fatty infiltration in chronic alcoholics==.
 
 ---
 
@@ -379,14 +380,14 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 4. **Percussion**:
     - **Liver Dullness**: Upper border percussed at 5th intercostal space in right midclavicular line; lower border at right costal margin. **Liver Span = 13 cm** [58–59].
     - **Ascites Percussion**:
-        - **Shifting Dullness**: **ABSENT**.
-        - **Fluid Thrill**: **PRESENT**.
+        - **Shifting Dullness**: **==ABSENT==**.
+        - **Fluid Thrill**: **==PRESENT==**.
 5. **Auscultation**:
     - Normal bowel sounds heard.
     - No arterial bruit over liver/epigastrium; no hepatic or splenic friction rub.
-    - **Venous Hum**: Listened for in the epigastrium (between xiphoid and umbilicus, to the right of midline). Negative in this patient.
+    - **Venous Hum**: Listened for in the epigastrium (between ==xiphoid and umbilicus==, to the right of midline). Negative in this patient.
 6. **Digital Rectal Examination (DRE / Per-Rectal Examination)**:
-    - Mandatory in all GIT/CLD cases to inspect for **Melena** (black tarry stool indicating upper GI hemorrhage) [60–61].
+    - Mandatory in all GIT/CLD cases to inspect for **==Melena==** (black tarry stool indicating upper GI hemorrhage) [60–61].
 
 ---
 
@@ -403,10 +404,10 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 > [!abstract] **Mentor Pathophysiological Breakdown**
 > 
 > - **Causes of Ascites with ABSENT Shifting Dullness**:
->     1. **Massive / Tense Ascites**: The peritoneal cavity is completely distended with fluid under pressure. Air-filled bowel loops are compressed and cannot shift to the surface during posture changes, rendering shifting dullness negative while **Fluid Thrill is strongly positive**.
->     2. **Minimal Ascites**: Fluid volume `<500 mL` is insufficient to elicit shifting dullness.
->     3. **Loculated / Encysted Ascites**: Fibrotic adhesions (seen in Peritoneal TB or past hemoperitoneum) lock fluid into compartments, preventing fluid shift.
-> - **Cruveilhier-Baumgarten Sign / Murmur**: A continuous vascular **Venous Hum** with a palpable thrill audible in the epigastrium over recanalized umbilical/paraumbilical veins in severe portal hypertension.
+>     1. **==Massive / Tense Ascites==**: The peritoneal cavity is completely distended with fluid under pressure. Air-filled bowel loops are compressed and cannot shift to the surface during posture changes, rendering shifting dullness negative while **Fluid Thrill is strongly positive**.
+>     2. **==Minimal Ascites==**: Fluid volume `<500 mL` is insufficient to elicit shifting dullness.
+>     3. **==Loculated / Encysted Ascites==**: Fibrotic adhesions (seen in Peritoneal TB or past hemoperitoneum) lock fluid into compartments, preventing fluid shift.
+> - **==Cruveilhier-Baumgarten Sign / Murmur==**: A continuous vascular **Venous Hum** with a ==palpable thrill== audible in the epigastrium over recanalized umbilical/paraumbilical veins in severe portal hypertension.
 
 ---
 
@@ -414,9 +415,9 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 
 ### Systemic Examination Findings
 
-1. **Cardiovascular System (CVS)**: S1 S2 heard; no added sounds or murmurs. JBP normal; no clinical features of heart failure or cardiac enlargement.
+1. **Cardiovascular System (CVS)**: S1 S2 heard; no added sounds or murmurs. JVP normal; no clinical features of heart failure or cardiac enlargement.
 2. **Central Nervous System (CNS)**: Conscious, oriented [61–63].
-    - _Screening for Hepatic Encephalopathy_: No flapping tremors (asterixis); speech normal.
+    - _Screening for Hepatic Encephalopathy_: No ==flapping tremors== (asterixis); ==speech== normal.
 3. **Respiratory System**: Vesicular breath sounds bilaterally clear; no added crepitations or wheezing [63–65].
 
 ---
@@ -434,7 +435,7 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 > [!abstract] **Mentor Clinical Examination Protocol**
 > 
 > - **Early / Subclinical Encephalopathy Testing**:
->     1. **Constructional Apraxia Tests**: Reitan Trail Making / Number Connection Test, asking the patient to draw intersecting pentagons, or drawing a clock face with specified time.
+>     1. **==Constructional Apraxia Tests==**: Reitan Trail Making / Number Connection Test, asking the patient to draw intersecting pentagons, or drawing a clock face with specified time.
 >     2. **Altered Sleep Architecture**: Reversal of sleep-wake cycle (daytime somnolence, nighttime insomnia).
 > - **Motor & Reflex Signs in Overt Encephalopathy**:
 >     - **Asterixis (Flapping Tremor)**: Dorsiflex wrists with arms extended; rhythmic rapid clonus-like flapping occurs due to loss of motor tone.
@@ -452,9 +453,9 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 
 > [!abstract] **Mentor Respiratory Breakdown**
 > 
-> - **Hepatic Hydrothorax**: Transudative pleural effusion (typically **RIGHT-SIDED**) occurring in CLD due to direct transdiaphragmatic fluid movement through microscopic diaphragmatic defects (peritoneal-pleural blebs) under negative intrathoracic pressure.
+> - **Hepatic Hydrothorax**: Transudative ==pleural effusion== (typically **RIGHT-SIDED**) occurring in CLD due to direct transdiaphragmatic fluid movement through microscopic diaphragmatic defects (peritoneal-pleural blebs) under negative intrathoracic pressure.
 > - **Hepatopulmonary Syndrome (HPS)**: Triad of Liver Disease + Intrapulmonary Vascular Dilations (IPVD) + Arterial Deoxygenation [64–65].
->     - **Pathognomonic Symptom**: **Platypnea** (shortness of breath worsening in the upright/sitting position and relieving in the supine position; exact opposite of orthopnea) [64–65].
+>     - **Pathognomonic Symptom**: **==Platypnea==** (shortness of breath worsening in the upright/sitting position and relieving in the supine position; exact opposite of orthopnea) [64–65].
 >     - **Pathognomonic Sign**: **Orthodeoxia** (drop in arterial oxygen saturation `>5%` or PaO₂ `>4 mmHg`when moving from supine to upright position) [64–65].
 
 ---
@@ -496,7 +497,7 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 1. **Complete Blood Count (CBC)**: Evaluates anemia, leukopenia, and **thrombocytopenia** (platelet count drop secondary to hypersplenism) or pancytopenia.
 2. **Liver Function Tests (LFT)**:
     - Total, Direct, and Indirect Bilirubin; AST, ALT, Alkaline Phosphatase.
-    - **Serum Albumin**: **Marker of Chronicity**. Low serum albumin (`<3.5 g/dL`) indicates chronic impaired hepatic synthetic function.
+    - **Serum Albumin**: **==Marker of Chronicity==**. Low serum albumin (`<3.5 g/dL`) indicates chronic impaired hepatic synthetic function.
     - **Prothrombin Time / INR**: Marker of hepatic synthetic failure.
 3. **Renal Function Tests & Electrolytes**: Serum Creatinine and Urea (screen for HRS), Serum Sodium and Potassium (baseline prior to diuretic therapy).
 4. **Viral Serology**: HBsAg and Anti-HCV to rule out viral hepatitis.
@@ -532,13 +533,13 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 #### I. Dietary & Lifestyle Interventions
 
 - **Absolute Alcohol Cessation**.
-- **Strict Sodium Restriction**: **<2 g/day of Sodium** (<1 teaspoon of salt/day). All meals cooked at home without added salt; patient adds a single pinch of salt per meal at table. Avoid all outside/processed foods.
+- **Strict Sodium Restriction**: **==<2 g/day of Sodium==** (<1 teaspoon of salt/day). All meals cooked at home without added salt; patient adds a single pinch of salt per meal at table. Avoid all outside/processed foods.
 - **Fluid Restriction**: Necessary ONLY if serum sodium drops below **120 to 125 mEq/L**.
 
 #### II. Diuretic Combination & Step-Up Protocol
 
-- **First-Line Diuretic Regimen**: **Spironolactone** (Aldosterone antagonist) + **Furosemide** (Loop diuretic) in a **100 mg : 40 mg ratio** (e.g., 100 mg Spironolactone + 40 mg Furosemide daily) to maintain potassium balance [74, 75–76].
-- **Maximal Diuretic Doses**: Step up every 3–5 days to a maximum of **Spironolactone 400 mg/day** and **Furosemide 160 mg/day**.
+- **First-Line Diuretic Regimen**: **Spironolactone** (Aldosterone antagonist) + **Furosemide** (Loop diuretic) in a **==100 mg : 40 mg ratio==** (e.g., 100 mg Spironolactone + 40 mg Furosemide daily) to maintain potassium balance [74, 75–76].
+- **Maximal Diuretic Doses**: Step up every 3–5 days to a maximum of **Spironolactone ==400 mg/day==** and **Furosemide ==160 mg/day==**.
 - **Target Weight Loss**: Maximum **0.5 kg/day** in patients without peripheral edema; maximum **1.0 kg/day** in patients with peripheral edema.
 - **Indications to Hold / Stop Diuretics [IMPORTANT]**:
     1. Severe Hyponatremia (`<120 mEq/L`).
@@ -548,8 +549,8 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 
 #### III. Prophylaxis & Complication Protocols
 
-- **SBP Treatment & Secondary Prophylaxis**: 7-day course of IV 3rd gen Cephalosporin (Ceftriaxone) + IV Albumin (`1.5 g/kg` day 1, `1.0 g/kg` day 3); secondary prophylaxis with **Norfloxacin** (400 mg/day).
-- **Hepatic Encephalopathy Management**: **Lactulose** syrup (titrated to 2–3 soft stools/day) + Rifaximin (400 mg TDS) [74–75].
+- **SBP Treatment & Secondary Prophylaxis**: 7-day course of IV 3rd gen ==Cephalosporin== (Ceftriaxone) + IV ==Albumin== (`1.5 g/kg` day 1, `1.0 g/kg` day 3); secondary prophylaxis with **==Norfloxacin**== (400 mg/day).
+- **Hepatic Encephalopathy Management**: **==Lactulose==** syrup (titrated to 2–3 soft stools/day) + Rifaximin (400 mg TDS) [74–75].
 - **Definitive Treatment of Choice**: **Liver Transplantation**.
 
 ---
