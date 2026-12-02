@@ -25,12 +25,14 @@
             "id": "ce9de1b89b022073",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "WA/Medicine/Anemia.png"
+                "file": "WA/Medicine/COPD.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "Anemia"
+              "icon": "lucide-file",
+              "title": "COPD"
             }
           }
         ],
@@ -188,12 +190,12 @@
   },
   "active": "ce9de1b89b022073",
   "lastOpenFiles": [
+    "WA/Medicine/Anemia.png",
     "WA/Medicine/Anemiaa.png",
     "Anemia 1.md",
     "WA/Medicine/Alcohol and smoking units.md",
     "WA/Medicine/CLD+ACFL.md",
     "WA/Medicine/Stroke localization-Theory.md",
-    "WA/Medicine/Anemia.png",
     "WA/Medicine/Anemiaaaa.png",
     "WA/Medicine/Anemiaaa.png",
     "WA/Surgery/Surgery.md",
