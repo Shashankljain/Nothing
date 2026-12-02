@@ -1,7 +1,7 @@
 [[C19 Skin tumours]]
 _(Defaulting to 10 Marks / Long Answer depth as mark weightage was not specified)_
 
-# Premalignant Conditions of the Skin & Basal Cell Carcinoma
+#  & Basal Cell Carcinoma
 
 ### Definition [⭐ High-Yield]
 
