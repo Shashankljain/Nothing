@@ -25,14 +25,12 @@
             "id": "ce9de1b89b022073",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "WA/Medicine/CLD+ACFL.md",
-                "mode": "source",
-                "source": false
+                "file": "WA/Medicine/Anemiaa.png"
               },
-              "icon": "lucide-file",
-              "title": "CLD+ACFL"
+              "icon": "lucide-image",
+              "title": "Anemiaa"
             }
           }
         ],
@@ -191,12 +189,13 @@
   "active": "ce9de1b89b022073",
   "lastOpenFiles": [
     "Anemia 1.md",
+    "WA/Medicine/Anemiaa.png",
+    "WA/Medicine/Alcohol and smoking units.md",
     "WA/Medicine/CLD+ACFL.md",
-    "WA/Medicine/Pasted image 20261126084152.png",
-    "WA/Medicine/Pasted image 20261126090214.png",
-    "WA/Medicine/Pasted image 20261126084402.png",
-    "WA/Medicine/Pasted image 20261126084328.png",
     "WA/Medicine/Stroke localization-Theory.md",
+    "WA/Medicine/Anemia.png",
+    "WA/Medicine/Anemiaaaa.png",
+    "WA/Medicine/Anemiaaa.png",
     "WA/Surgery/Surgery.md",
     "WA/Medicine/Medicine.md",
     "WA/Medicine/Community-Acquired Pneumonia (CAP) & Lobar Consolidation.md",
@@ -220,7 +219,6 @@
     "GV/Sx/BREAST LUMP.md",
     "Hydrocele.md",
     "Inguinal Hernia.md",
-    "GV/Sx/VV presentation.md",
     "GV/Sx",
     "GV",
     "WA/Surgery",

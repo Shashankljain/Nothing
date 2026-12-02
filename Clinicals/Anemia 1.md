@@ -322,15 +322,15 @@ Hypo-proliferative Anemia (RPI < 2.0)                           Hyper-proliferat
 > - Observed Reticulocyte Count = **30%**
 > 
 > **Step 2: Correction 1 (Hemoglobin / Hematocrit Correction)**: \[\text{Corrected Retic Count} = \text{Observed Retic %} \times \left(\frac{\text{Patient PCV}}{\text{Normal PCV}}\right)\] \[\text{Corrected Retic Count} = 30 \times \left(\frac{15}{45}\right) = \mathbf{10%}\]
-> ![[Pasted image 20261126084152.png]]
+> ![[Anemia.png]]
 > **Step 3: Correction 2 (Maturation Time / Shift Correction Factor)**:
 > 
 > - As anemia worsens, premature reticulocytes ("shift reticulocytes") are released from the marrow into circulation, remaining in peripheral blood longer before maturing into erythrocytes. To account for this prolonged peripheral survival, a shift correction factor is applied based on the patient's PCV:
 > 
 > | Patient PCV (%) | Shift Correction Factor | | --- | --- | | **45%** | **1.0** | | **35%** | **1.5** | | **25%** | **2.0** | | **15%** | **2.5** |
-> ![[Pasted image 20261126084328.png]]
+> ![[Anemiaa.png]]
 > \[\text{RPI} = \frac{\text{Corrected Reticulocyte Count}}{\text{Shift Correction Factor}} = \frac{10%}{2.5} = \mathbf{4.0}\]
-> ![[Pasted image 20261126084402.png]]
+> ![[Anemiaaa.png]]
 > - **RPI Interpretation**:
 >     - **RPI < 2.0** (or Absolute Retic Count `<75,000/μL`): Indicates **Hypo-proliferative Anemia**(impaired marrow production).
 >     - **RPI > 2.5** (or Absolute Retic Count `>100,000/μL`): Indicates **Hyper-proliferative Anemia**(exuberant marrow response).
@@ -362,7 +362,7 @@ Hypo-proliferative Anemia (RPI < 2.0)                           Hyper-proliferat
 >     
 
 ---
-![[Pasted image 20261126090214.png]]
+![[Anemiaaaa.png]]
 ### Step IX: Clinical Exceptions — Absent Reticulocytosis in Active Hemolysis
 
 > [!question] **Tutor / Mentor**
