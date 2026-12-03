@@ -90,9 +90,23 @@
               "icon": "lucide-file",
               "title": "Macrocytic Anemia"
             }
+          },
+          {
+            "id": "e6d8a4e7dc825805",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Untitled.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Untitled"
+            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -188,7 +202,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Macrocytic Anemia.md",
+            "file": "Untitled.md",
             "collapseAll": true,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -244,8 +258,9 @@
       "bases:Create new base": false
     }
   },
-  "active": "a475a10cd42ff182",
+  "active": "e6d8a4e7dc825805",
   "lastOpenFiles": [
+    "Untitled.md",
     "Macrocytic Anemia.md",
     "Classification of Anemia and Investigation of Megaloblastic Anemia.md",
     "IDA in children.md",
@@ -272,7 +287,6 @@
     "Hematological disorder",
     "Chapters.md",
     "Kidney disorder/UTI in 1year old.md",
-    "Kidney disorder/Nephrotic Syndrome -5.md",
     "Kidney disorder/image.jpg",
     "Kidney disorder",
     "IMNCI",
