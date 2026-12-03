@@ -64,34 +64,6 @@
             }
           },
           {
-            "id": "0326f097ae709ae3",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Hematological disorder/Complications of Sickle Cell Anemia.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Complications of Sickle Cell Anemia"
-            }
-          },
-          {
-            "id": "9c44e92471daa4d8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Hematological disorder/Beta Thalassemia Major — Laboratory.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Beta Thalassemia Major — Laboratory"
-            }
-          },
-          {
             "id": "1e46d9b2d30a111a",
             "type": "leaf",
             "state": {
@@ -104,9 +76,23 @@
               "icon": "lucide-file",
               "title": "Hereditary (Congenital) Spherocytosis"
             }
+          },
+          {
+            "id": "c0c31fb97674c04b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Thalassemia (Major vs. Trait).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Thalassemia (Major vs. Trait)"
+            }
           }
         ],
-        "currentTab": 6
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -260,14 +246,15 @@
   },
   "active": "1e46d9b2d30a111a",
   "lastOpenFiles": [
+    "Thalassemia (Major vs. Trait).md",
     "Hereditary (Congenital) Spherocytosis.md",
+    "Hematological disorder/Complications of Sickle Cell Anemia.md",
     "Hematological disorder/Beta Thalassemia Major — Laboratory.md",
     "Hematological disorder/Aplastic Anemia — Causes.md",
     "Hematological disorder/C13-Hemat disorder.md",
     "Hematological disorder/Megaloblastic Anemia.md",
     "Hematological disorder/CRT.md",
     "Hematological disorder/Anemia and Thalassemia Major -10.md",
-    "Hematological disorder/Complications of Sickle Cell Anemia.md",
     "Acute ITP.md",
     "Hematological disorder/Beta Thalassemia Major.md",
     "Hematological disorder/ITP investigation + tx.md",
@@ -288,7 +275,6 @@
     "Immunisation/Indradhanush.md",
     "Kidney disorder/C17-Kidney disorder.md",
     "Kidney disorder",
-    "Immunisation/Polio Immunization in India.md",
     "IMNCI",
     "Immunisation",
     "Fluid and electrolyte imbalance"
