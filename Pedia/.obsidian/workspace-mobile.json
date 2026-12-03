@@ -22,48 +22,6 @@
             }
           },
           {
-            "id": "f092ce87cd8d430a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Kidney disorder/APSGN.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "APSGN"
-            }
-          },
-          {
-            "id": "8e7a69b05a808a42",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Hematological disorder/Beta Thalassemia Major — Laboratory.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Beta Thalassemia Major — Laboratory"
-            }
-          },
-          {
-            "id": "67657fb03a1b4737",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Hematological disorder/ITP investigation + tx.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "ITP investigation + tx"
-            }
-          },
-          {
             "id": "1e46d9b2d30a111a",
             "type": "leaf",
             "state": {
@@ -90,9 +48,23 @@
               "icon": "lucide-file",
               "title": "Thalassemia (Major vs. Trait)"
             }
+          },
+          {
+            "id": "fef0607a4b1a8780",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Child with Bleeding Diathesis.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Child with Bleeding Diathesis"
+            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -188,7 +160,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Hereditary (Congenital) Spherocytosis.md",
+            "file": "Child with Bleeding Diathesis.md",
             "collapseAll": true,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -244,12 +216,15 @@
       "bases:Create new base": false
     }
   },
-  "active": "1e46d9b2d30a111a",
+  "active": "fef0607a4b1a8780",
   "lastOpenFiles": [
+    "Child with Bleeding Diathesis.md",
     "Thalassemia (Major vs. Trait).md",
     "Hereditary (Congenital) Spherocytosis.md",
-    "Hematological disorder/Complications of Sickle Cell Anemia.md",
+    "Kidney disorder/APSGN.md",
     "Hematological disorder/Beta Thalassemia Major — Laboratory.md",
+    "Hematological disorder/ITP investigation + tx.md",
+    "Hematological disorder/Complications of Sickle Cell Anemia.md",
     "Hematological disorder/Aplastic Anemia — Causes.md",
     "Hematological disorder/C13-Hemat disorder.md",
     "Hematological disorder/Megaloblastic Anemia.md",
@@ -257,10 +232,8 @@
     "Hematological disorder/Anemia and Thalassemia Major -10.md",
     "Acute ITP.md",
     "Hematological disorder/Beta Thalassemia Major.md",
-    "Hematological disorder/ITP investigation + tx.md",
     "Hematological disorder/Iron Chelation Therapy.md",
     "Hematological disorder/RBC Indices.md",
-    "Kidney disorder/APSGN.md",
     "Hematological disorder/IDA.md",
     "Hematological disorder/Hemolytic Anemia — Peripheral Smear Findings.md",
     "Hematological disorder/Hemolytic (Thalassemic) Facies.md",
@@ -273,7 +246,6 @@
     "Kidney disorder/image.jpg",
     "Immunisation/Opv advantages.md",
     "Immunisation/Indradhanush.md",
-    "Kidney disorder/C17-Kidney disorder.md",
     "Kidney disorder",
     "IMNCI",
     "Immunisation",
