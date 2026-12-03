@@ -459,13 +459,13 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
     - **Objective Measurement of Diaphragmatic Flattening**: Draw a straight line connecting the ==costophrenic angle to the cardiophrenic angle==. Drop a perpendicular line from the midline to the highest apex of the diaphragm. A perpendicular height **==<1.5 cm==** confirms flattening of the diaphragm.
     - **==Expiratory Chest X-Ray==**: **MANDATORY view to detect a small ==Pneumothorax==**, which can be completely missed on an inspiratory film.
     - **Lateral View**: Visualizes ==bullae== located behind the cardiac silhouette or diaphragm.
-5. **High-Resolution Computed Tomography (HRCT Chest)**: Gold standard to differentiate centrilobular/panlobular emphysema, evaluate bullae, detect ILD overlap, and rule out underlying malignancy.
+5. **High-Resolution Computed Tomography (HRCT Chest)**: Gold standard to differentiate ==centrilobular/panlobular emphysema, evaluate bullae, detect ILD overlap, and rule out underlying malignancy.==
 6. **Diffusing Capacity of the Lung for Carbon Monoxide (DLCO)**:
     - **Decreased DLCO**: Seen in **==Emphysema==** (destruction of alveolar-capillary beds) and **==ILD==**.
     - **Normal DLCO**: Seen in ==Chronic Bronchitis== and ==Asthma==.
 7. **Specialized Biomarkers & Serology**:
     - **FeNO (Fractional Excretion of Nitric Oxide)**: Evaluates ==eosinophilic allergic airway inflammation== (elevated in Asthma).
-    - **Helium Dilution Technique**: Replaces outdated body plethysmography to measure Total Lung Capacity (TLC) and Residual Volume (RV).
+    - **==Helium Dilution Technique==**: Replaces outdated body plethysmography to measure Total Lung Capacity (TLC) and Residual Volume (RV).
     - **==Serum IgE & Absolute Eosinophil Count (AEC)==**.
     - **HIV Serology**: Indicated due to oral thrush and clubbing in an atypical presentation.
     - **HbA1c & Serial Blood Glucose Monitoring**: Essential to rule out ==steroid-induced hyperglycemia.==
