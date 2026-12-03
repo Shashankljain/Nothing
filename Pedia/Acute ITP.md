@@ -1,29 +1,30 @@
+[[C13-Hemat disorder]]
+#(Mark-Weightage Calibration: 5 Marks)
 
 # Acute Immune Thrombocytopenic Purpura (ITP) [⭐ High-Yield]
 
 ### 1. Definition [⭐ High-Yield]
 
-- **Acute Immune Thrombocytopenic Purpura (ITP)** is an acquired, self-limiting autoimmune hematological disorder of childhood characterized by **isolated severe thrombocytopenia** (platelet count **<100,000/μL**, frequently **<20,000/μL**) without anemia or leukopenia.
-- It presents with the sudden onset of cutaneous and mucosal petechial bleeding in an otherwise healthy child.
-- **Acute Duration**: Symptoms last **<3 months**; spontaneous complete recovery occurs in **>80%** of pediatric patients within 3 to 6 months.
+- **Acute Immune Thrombocytopenic Purpura (Acute ITP / Idiopathic Thrombocytopenia)** is an acquired, benign, self-limiting autoimmune bleeding disorder of childhood characterized by **isolated severe thrombocytopenia (platelet count <100,000/μL, typically <20,000/μL)** in the absence of systemic illness, bone marrow failure, or other cytopenias.
+- Caused by autoantibody-mediated accelerated peripheral destruction of circulating platelets alongside variable inhibition of megakaryocytic platelet release.
 
 ---
 
 ### 2. Etiology / Causes / Risk Factors [⭐ High-Yield]
 
-- **Post-Viral Antecedent Prodrome**: Occurs **1 to 4 weeks** following a viral upper respiratory tract infection, exanthematous fever, or gastroenteritis in up to 80% of children.
-- **Common Triggering Pathogens**:
-    - Epstein-Barr Virus (**EBV**), Varicella-Zoster Virus (**VZV**), Cytomegalovirus (**CMV**), Parvovirus B19, Measles, Mumps, Rubella, Influenza, and SARS-CoV-2.
-- **Vaccine-Associated**: Rare cases follow **MMR vaccination** (self-limiting, risk far lower than natural rubella or measles infection).
-- **Peak Age & Gender**: Peak incidence between **2 and 6 years** of age, affecting males and females equally in childhood.
+- **Preceding Viral Trigger**: In >70–80% of children, an acute episode is preceded **1 to 4 weeks prior** by a benign viral upper respiratory infection, viral exanthem, or live viral vaccination.
+    - _Common Viral Etiologies_: Epstein-Barr Virus (EBV), Cytomegalovirus (CMV), Varicella-Zoster, Measles, Mumps, Rubella, Parvovirus B19, and Influenza.
+    - _Post-Vaccination_: Occurs rarely following MMR (Measles-Mumps-Rubella) immunization.
+- **Immunological Basis**: Triggering viral infection induces cross-reactive **IgG autoantibodies** (molecular mimicry) directed against platelet membrane surface glycoprotein complexes, predominantly **Glycoprotein IIb/IIIa (GPIIb/IIIa)** and **Glycoprotein Ib/IX (GPIb/IX)**.
+- **Peak Age & Gender**: Most common in children aged **2 to 6 years**; males and females are affected equally.
 
 ---
 
 ### 3. Classification
 
-- **Newly Diagnosed (Acute) ITP**: Onset to duration **<3 months** (spontaneous resolution in **80–85%**).
-- **Persistent ITP**: Thrombocytopenia lasting between **3 and 12 months** without spontaneous remission.
-- **Chronic ITP**: Thrombocytopenia persisting for **>12 months** (more common in adolescents and females; requires evaluation for secondary autoimmune diseases like SLE).
+1. **Newly Diagnosed (Acute ITP)** [⭐ High-Yield]: Duration from diagnosis to **<3 months**; accounts for >80% of pediatric cases; spontaneously resolves within 6 months.
+2. **Persistent ITP**: Duration between **3 and 12 months** from diagnosis without achieving complete resolution or sustaining response without therapy.
+3. **Chronic ITP**: Thrombocytopenia persisting for **>12 months** (occurs in 15–20% of children).
 
 ---
 
@@ -37,112 +38,153 @@ classDef danger fill:#ffebee,stroke:#c62828,stroke-width:2px
 classDef success fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px
 classDef warning fill:#fff8e1,stroke:#f57f17,stroke-width:2px
 
-A[Antecedent Viral Infection / Vaccine 1-4 Weeks Prior]:::primary --> B[Molecular Mimicry & Autoantibody Production IgG]:::warning
-B --> C[Autoantibodies Bind to Platelet Surface Glycoproteins GP IIb/IIIa or GP Ib/IX]:::danger
-C --> D[Opsonized Platelets Bind Macrophage Fc Gamma Receptors in Spleen]:::danger
-D --> E[Accelerated Phagocytosis & Splenic Destruction of Opsonized Platelets]:::danger
-E --> F[Severe Peripheral Isolated Thrombocytopenia <20,000/uL]:::danger
-F --> G1[Cutaneous & Mucosal Bleeding Petechiae, Purpura, Ecchymoses]:::danger
-F --> G2[Compensatory Bone Marrow Megakaryocytic Hyperplasia]:::success
+A[Preceding Viral Infection 1-4 Weeks Prior]:::primary --> B[Production of Anti-Platelet IgG Autoantibodies via Molecular Mimicry]:::warning
+B --> C[IgG Autoantibodies Bind GPIIb/IIIa & GPIb/IX Platelet Receptors]:::danger
+C --> D[Opsonized Platelets Bind Fc-gamma Receptors on Splenic Macrophages]:::danger
+D --> E[Accelerated Extravascular Platelet Destruction in Reticuloendothelial System]:::danger
+E --> F[Severe Isolated Peripheral Thrombocytopenia Platelets <20,000/uL]:::danger
+F --> G[Mucocutaneous Bleeding: Petechiae, Purpura, Ecchymosis, Epistaxis]:::danger
 ```
 
-- **Autoantibody Generation**: Viral antigens induce production of anti-platelet autoantibodies (predominantly **IgG**) via molecular mimicry.
-- **Target Antigens**: Antibodies target platelet membrane glycoprotein complexes (**GPIIb/IIIa** or **GPIb/IX**).
-- **Splenic Clearance**: Opsonized platelets bind to **Fcγ receptors** on tissue macrophages in the **spleen**, undergoing rapid destruction.
-- **Bone Marrow Compensation**: Decreased circulating platelets stimulate erythropoietin-like megakaryocyte stimulation, producing **megakaryocytic hyperplasia** in the bone marrow.
+- **Fc Receptor Clearance**: Opsonized platelets pass through the splenic cords of Billroth, where resident tissue macrophages recognize the Fc portion of bound IgG autoantibodies via **Fcγ-receptors**, destroying platelets by phagocytosis.
+- **Inhibited Megakaryopoiesis**: Anti-platelet autoantibodies also bind bone marrow megakaryocytes, causing impaired maturation and suboptimal compensatory platelet production.
 
 ---
 
 ### 5. Clinical Features [⭐ High-Yield]
 
-#### A. Signs
+#### A. Symptoms
 
-- **Cutaneous Bleeding**:
-    - **Petechiae**: Non-blanching pinpoint dark red/purple spots over bony prominences, face, and trunk.
-    - **Purpura & Ecchymoses**: Spontaneous, prominent blue-purple bruises over lower extremities and extensor surfaces.
-- **Mucosal Bleeding ("Wet Purpura")**:
-    - **Epistaxis** (nosebleeds) and gingival bleeding.
-    - **Hemorrhagic bullae** on buccal mucosa and lips ("wet purpura" indicates higher risk of severe internal bleeding).
-    - Gastrointestinal bleeding (hematemesis, melena) or hematuria.
-- **Physical Examination Hallmark**:
-    - **Normal Spleen Size**: Absence of significant splenomegaly or lymphadenopathy.
-    - _Clinical Rule_: Marked hepatosplenomegaly or significant lymphadenopathy strongly argues **against** acute ITP and points toward acute leukemia or lymphoma.
+- **Abrupt Onset**: Sudden appearance of cutaneous bleeding spots in a previously healthy, thriving young child.
+- **Mucocutaneous Bleeding**:
+    - **Cutaneous**: Spontaneous pinpoint non-blanching spots (**petechiae**), larger purpuric lesions, and superficial bruises (**ecchymoses**) following trivial trauma.
+    - **Mucosal Bleeding ("Wet Purpura")** [⭐ High-Yield]: Epistaxis, gum bleeding, oral mucosal hemorrhagic bullae, GI bleeding, hematuria, or menorrhagia in adolescent females. "Wet purpura" indicates a heightened risk of internal hemorrhage.
 
-#### B. Symptoms
+#### B. Signs
 
-- **Well-Child Presentation**: The child appears **conspicuously well, active, and afebrile**, despite extensive generalized bruising.
-- Sudden, abrupt onset of cutaneous bleeding in a previously healthy child.
+- **Cutaneous Distribution**: Widespread petechiae and purpura, most prominent over bony prominences, limbs, and pressure points.
+- **Key Negative Clinical Findings (Crucial Diagnostic Rule)** [⭐ High-Yield]:
+    - **No Lymphadenopathy**: Absence of significant generalized lymph node enlargement.
+    - **NO Hepatosplenomegaly**: Spleen and liver are **strictly non-palpable** (normal size).
+    - **No Bone Pain or Systemic B-Symptoms**: Absence of fever, weight loss, or bone/joint tenderness.
+    - _Presence of fever, organomegaly, or bone pain strongly points away from ITP toward Acute Leukemia or Aplastic Anemia._
 
 ---
 
-### 6. Diagnosis / Investigations [⭐ High-Yield]
+### 6. Diagnosis / Laboratory Investigations [⭐ High-Yield]
 
-- **Complete Blood Count (CBC)**:
-    - **Isolated Severe Thrombocytopenia**: Platelet count **<20,000/μL** in acute severe presentations (normal reference: 150,000–450,000/μL).
-    - **Hemoglobin & Red Cell Indices**: Completely normal (unless significant secondary acute blood loss anemia has occurred).
-    - **Total Leukocyte Count (TLC) & Differential**: Normal.
-- **Peripheral Blood Smear (PBS)**:
-    - **Decreased platelet numbers** with **large/giant platelets** (**megathrombocytes**), indicating active accelerated bone marrow release.
-    - Normal RBC and WBC morphology; **total absence of blast cells** or schistocytes.
-- **Bone Marrow Aspirate (BMA)**:
-    - **Not routinely required** in classic acute pediatric ITP.
-    - **Indications for BMA**: Atypical features (unexplained fever, bone pain, systemic symptoms, weight loss, hepatosplenomegaly, lymphadenopathy, unexplained anemia/leukopenia) OR prior to initiating systemic corticosteroid therapy (to rule out Acute Lymphoblastic Leukemia).
-    - **Findings**: **Increased / hyperplastic megakaryocytes** with normal erythropoiesis and granulopoiesis.
-- **Coagulation Profile**: Prothrombin Time (**PT**) and Activated Partial Thromboplastin Time (**aPTT**) are strictly normal.
+#### A. Complete Blood Count (CBC) & Peripheral Blood Smear (PBS)
+
+- **CBC Findings**:
+    - **Isolated Severe Thrombocytopenia**: Platelet count **<20,000/μL** in classic acute presentation (frequently <10,000/μL).
+    - **Hemoglobin & WBC**: **Strictly Normal** (mild anemia may be present only if significant secondary blood loss has occurred).
+- **Peripheral Blood Smear (PBS)** [⭐ High-Yield]:
+    - **Markedly reduced platelet numbers**.
+    - **Megathrombocytes (Giant Platelets)**: Large, young, functional platelets reflecting active bone marrow megakaryocytic turnover.
+    - **Normal Red and White Cell Morphology**: Absence of blast cells, dysplastic leukocytes, or schistocytes.
+
+#### B. Bone Marrow Aspiration (BMA) Indications & Findings [⭐ High-Yield]
+
+- **Routine BMA is NOT Required** in a child presenting with classic isolated microvascular purpura, normal physical examination, and normal hemoglobin/WBC counts.
+- **Mandatory Indications for BMA**:
+    - Presence of atypical clinical features (fever, bone pain, unexplained weight loss, lymphadenopathy, or hepatosplenomegaly).
+    - Abnormalities in other cell lines (unexplained anemia or leukopenia/leukocytosis).
+    - **Prior to initiating Corticosteroid Therapy** (to definitively exclude Acute Lymphoblastic Leukemia, as partial steroid therapy masks blast cell morphology and induces drug resistance).
+    - Refractory cases failing to respond to initial medical therapy.
+- **BMA Findings**: **Megakaryocytic Hyperplasia** (increased or normal number of megakaryocytes with immature morphology) alongside normal erythroid and myeloid maturation.
 
 ---
 
 ### 7. Differential Diagnosis [⭐ High-Yield]
 
-|Feature|**Acute ITP**|**Acute Lymphoblastic Leukemia (ALL)**|**Henoch-Schönlein Purpura (IgA Vasculitis)**|
-|:--|:--|:--|:--|
-|**Platelet Count**|**Isolated severe decrease (<20,000/μL)**|Decreased (pancytopenia)|**Normal or elevated (thrombocytosis)**|
-|**General Condition**|Child appears **well and active**|Toxic, pale, lethargic, bone pain, fever|Abdominal pain, arthralgia, renal signs|
-|**Organomegaly**|**Absent** (spleen not enlarged)|**Present** (hepatosplenomegaly, lymphadenopathy)|Absent|
-|**Rash Type**|Generalized petechiae, purpura, ecchymoses|Petechiae + severe pallor|**Palpable purpura** restricted to lower limbs & buttocks|
-|**Peripheral Smear**|Giant platelets; **no blasts**|**Blast cells present**|Normal platelets; neutrophilia|
+|Feature|**Acute ITP** [⭐ High-Yield]|**Acute Lymphoblastic Leukemia (ALL)**|**Aplastic Anemia**|**Henoch-Schönlein Purpura (HSP)**|
+|:--|:--|:--|:--|:--|
+|**Platelet Count**|**Markedly Low (<20,000/μL)**|Low|Low|**Normal**|
+|**Hb & WBC Count**|**Normal**|Anemia + Abnormal WBC|**Pancytopenia (Low)**|Normal|
+|**Organomegaly**|**Strictly Absent**|**Present (Hepatosplenomegaly)**|Absent|Absent|
+|**Purpura Type**|Non-palpable ecchymoses|Non-palpable purpura|Non-palpable purpura|**Palpable Purpura**(buttocks/lower limbs)|
+|**Bone Marrow**|Megakaryocytic Hyperplasia|**>20% Lymphoblasts**|Hypocellular / Fatty|Normal|
 
 ---
 
 ### 8. Treatment / Management [⭐ High-Yield]
 
-#### A. Management Principles
+Management ranges from watchful waiting in non-bleeding children to rapid pharmacological escalation for active mucosal hemorrhage.
 
-- **Core Objective**: The goal of treatment is to prevent life-threatening intracranial hemorrhage (**ICH**, risk **<0.5–1%**), not merely to normalize platelet counts.
+```
+flowchart TD
 
-#### B. Non-Pharmacological / Observation Strategy
+classDef primary fill:#e3f2fd,stroke:#1565c0,stroke-width:2px
+classDef danger fill:#ffebee,stroke:#c62828,stroke-width:2px
+classDef success fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px
+classDef warning fill:#fff8e1,stroke:#f57f17,stroke-width:2px
 
-- Indicated for children with **mild cutaneous bleeding only** (petechiae and ecchymoses) regardless of platelet count, or platelet count **>20,000/μL** without active mucosal bleeding.
-- **Supportive Care**: Strict avoidance of contact sports/trauma, soft toothbrushing, and total avoidance of anti-platelet/NSAID medications (**aspirin, ibuprofen**).
+A[Child Diagnosed with Acute ITP]:::primary --> B{Assess Bleeding Severity & Platelet Count}:::warning
 
-#### C. Pharmacological Treatment Protocol & Dosage Table [⭐ High-Yield]
+B -->|Platelets >20,000/uL & Dry Purpura Only| C1[Observation & Support: Restrict Rough Play + Avoid Aspirin/NSAIDs]:::success
+B -->|Platelets <20,000/uL OR Wet Purpura / Mucosal Bleed| C2[First-Line Pharmacological Intervention]:::danger
+B -->|Life-Threatening Bleed e.g. Intracranial Hemorrhage| C3[Emergency Escalation Protocol]:::danger
 
-|Drug Name|Mechanism of Action|Dose|Route & Dosage|Frequency|Features & Monitoring|Side Effects|When to Start / Stop|
+C2 --> D1[Oral Prednisolone 2-4 mg/kg/day for 4-7 Days]:::success
+C2 --> D2[IV Immunoglobulin IVIG 1 g/kg Single Dose]:::success
+C2 --> D3[IV Anti-D Immunoglobulin 50-75 ug/kg Rh+ve Only]:::primary
+
+C3 --> E[Emergency Platelet Transfusion + High-Dose IV Methylprednisolone + IVIG]:::danger
+```
+
+#### A. Mild / Non-Bleeding Cases ("Dry Purpura")
+
+- **Watchful Waiting**: Children with mild cutaneous petechiae/ecchymoses and platelet counts **>20,000/μL** can be safely monitored without active pharmacotherapy.
+- **Safety Measures**: Strict restriction of contact sports/rough play, avoidance of anti-platelet agents (**aspirin, ibuprofen, NSAIDs**), and avoidance of intramuscular (IM) injections.
+
+#### B. Pharmacological Interventions ("Wet Purpura" / Active Bleeding / Platelets <20,000/μL) [⭐ High-Yield]
+
+|Name|Mechanism of Action (Source Page)|Dose|Dosage / Route|Frequency|Features & Monitoring|Side Effects|When to Start / Stop|
 |:--|:--|:--|:--|:--|:--|:--|:--|
-|**Intravenous Immunoglobulin (IVIG)**|Competitively blocks Fcγ receptors on splenic macrophages, halting opsonized platelet destruction|**1 g/kg**(single dose) OR **400 mg/kg/day**|Slow IV infusion|Single stat dose or daily for **2–5 days**|Rapid rise in platelet count within **24–48 hours**; gold standard for severe mucosal bleeding|Aseptic meningitis, fever, chills, anaphylaxis, volume overload|**Start**: Active mucosal bleeding or platelet <10,000/μL with high bleeding risk. **Stop**: Single dose usually sufficient.|
-|**Corticosteroids (Prednisolone)**|Decreases autoantibody synthesis, reduces macrophage Fc receptor expression, and stabilizes capillary membranes|**2–4 mg/kg/day**(max **60 mg/day**)|Oral tablet/syrup in divided doses|Daily for **4–7 days**(short course)|Cost-effective; **BMA mandatory prior to start** if features are atypical to exclude ALL|Cushingoid face, hypertension, hyperglycemia, gastritis, weight gain|**Start**: Moderate to severe bleeding or low platelets. **Stop**: Taper and discontinue after 7–14 days.|
-|**High-Dose Methylprednisolone**|Potent rapid suppression of reticuloendothelial phagocytosis and capillary stabilization|**30 mg/kg/day**(max **1 g/day**)|IV infusion over 60 minutes|Once daily for **3 days**|Alternative to IVIG in acute severe bleeding|Transient hypertension, hyperglycemia, bradycardia|**Start**: Severe mucosal bleeding or acute life-threatening hemorrhage. **Stop**: After 3 days.|
-|**Intravenous Anti-D Immunoglobulin**|Binds Rh-D positive RBCs; antibody-coated RBCs clear via splenic Fc receptors, competitively sparing platelets|**50–75 μg/kg**|Single IV dose|Single dose over **3–5 minutes**|Effective **ONLY in Rh-D positive, non-splenectomized**children with **Hb >10 g/dL**|Mild intravascular hemolysis, fall in Hb by 1–2 g/dL|**Start**: Rh-D positive children requiring rapid platelet rise. **Stop**: Single dose.|
+|**Prednisolone**|Suppresses autoantibody production and downregulates splenic macrophage Fc-gamma receptor expression _(OP Ghai p.346, 504)_|**2 to 4 mg/kg/day**(max 60 mg)|Oral tablet / liquid|Divided into 2–3 daily doses for 4–7 days|First-line, cost-effective oral therapy; rule out leukemia via BMA if duration >7–14 days|Cushingoid facies, hypertension, hyperglycemia, irritability, gastritis|**Start**: Active mucosal bleeding or severe purpura. **Stop**: Taper and stop after 7–14 days.|
+|**Intravenous Immunoglobulin (IVIG)**|Competitive saturation and blockade of splenic macrophage Fc-gamma receptors _(OP Ghai p.180, 346)_|**1 g/kg/day**|Slow IV infusion|Single daily dose (or 0.4 g/kg/day for 5 days)|Rapidly elevates platelet count within **24 to 48 hours**; drug of choice for rapid platelet recovery|Headache, fever, chills, aseptic meningitis, fluid overload|**Start**: Severe mucosal hemorrhage or rapid platelet elevation needed.|
+|**Anti-D Immunoglobulin (WinRho)**|Binds Rh-D antigen on donor/patient RBCs; antibody-coated RBCs clear via spleen, competitively blocking Fc-receptors _(OP Ghai p.346)_|**50 to 75 μg/kg**|Slow IV bolus|Single dose|Indicated **ONLY in Rh-positive, non-splenectomized**children; monitor hemoglobin|Mild intravascular hemolysis, fever, chills, hemoglobinuria|**Start**: Rh-D positive acute ITP needing fast response.|
+|**Methylprednisolone**|High-dose pulse glucocorticoid providing rapid systemic immunosuppression _(OP Ghai p.346)_|**30 mg/kg/day**(max 1 g)|IV infusion in 5% Dextrose over 2 hours|Daily for 3 consecutive days|Reserved for emergency severe life-threatening hemorrhage|Severe hypertension, hyperglycemia, acute electrolyte shifts|**Start**: Emergency life-threatening bleeds (ICH).|
 
-#### D. Emergency Management of Life-Threatening Hemorrhage (Intracranial Hemorrhage)
+#### C. Emergency Protocol for Life-Threatening Hemorrhage (e.g., Intracranial Hemorrhage)
 
-- Administer **Platelet Transfusion** immediately in combination with **IVIG (1 g/kg)** and **IV High-Dose Methylprednisolone (30 mg/kg)**.
-- Urgent neurosurgical consultation if intracranial bleeding is identified on emergency non-contrast CT head.
-
----
-
-### 9. Complications
-
-- **Intracranial Hemorrhage (ICH)**: Rare (**<0.5–1%**) but most lethal complication.
-- Severe gastrointestinal hemorrhage or heavy hematuria.
-- Progression to **Chronic ITP** (15–20% of pediatric cases).
+- Administer **Platelet Transfusion** combined simultaneously with **High-Dose IV Methylprednisolone (30 mg/kg)**and **IVIG (1 g/kg)**.
+- _Rationale_: Transfused platelets are rapidly cleared by circulating antibodies, but combined IVIG and pulse steroids saturate Fc receptors, allowing transfused platelets to provide immediate life-saving hemostasis.
 
 ---
 
-### 10. Prognosis
+### 9. Complications [⭐ High-Yield]
 
-- **Excellent**: Over **80–85%** of pediatric patients achieve complete spontaneous remission within **3 to 6 months**.
-- Overall mortality is extremely low (**<0.5%**), almost exclusively attributable to intracranial hemorrhage.
+1. **Intracranial Hemorrhage (ICH)**: The most feared, life-threatening complication occurring in **<0.5–1%** of children with severe acute ITP (platelets <10,000/μL).
+2. **Progression to Chronic ITP**: Persistent thrombocytopenia beyond 12 months occurring in 15–20% of affected children.
+3. **Severe Gastrointestinal / Renal Hemorrhage**: Profuse hematemesis, melena, or gross hematuria.
+
+---
+
+### Clinical Pearl
+
+> **The presence of a palpable spleen strictly excludes the diagnosis of Acute Immune Thrombocytopenic Purpura.** A child with purpura and splenomegaly or lymphadenopathy must be urgently evaluated for Acute Lymphoblastic Leukemia (ALL) or Aplastic Anemia.
+
+---
+
+### Exam Trap
+
+- **The Mix-up**: Administering Corticosteroid therapy to a child with suspected ITP without ruling out Acute Leukemia when atypical features are present.
+- **Distinguishing Fact**: Corticosteroids induce partial cytotoxic lysis of leukemic lymphoblasts, which can temporarily mask leukemia on peripheral smear/marrow and promote early drug resistance. **Always perform a Bone Marrow Aspiration prior to starting steroids if atypical features (fever, organomegaly, abnormal WBC/Hb) exist.**
+
+---
+
+### Diagram 1: Splenic Macrophage Phagocytosis & Fc-Receptor Blockade in ITP
+
+- **Type**: Labeled cell-mediated pathophysiological and therapeutic mechanism diagram.
+- **Outline shape to draw**: Splenic tissue macrophage surrounded by circulating opsonized platelets.
+- **Labels in order**:
+    1. **Circulating Platelet**: Platelet coated with Anti-GPIIb/IIIa IgG autoantibodies.
+    2. **Splenic Macrophage**: Reticuloendothelial cell expressing surface Fcγ-receptors.
+    3. **Phagocytosis & Clearance**: Receptor-mediated engulfment of opsonized platelets causing severe thrombocytopenia.
+    4. **IVIG Fc-Blockade Site**: Exogenous IgG molecules competitively binding Fcγ-receptors, preventing platelet destruction.
+- **Arrows/connections**: Post-Viral Mimicry → IgG Binding → Fcγ-Receptor Binding → Macrophage Phagocytosis → Thrombocytopenia (Reversed by IVIG Fc-Blockade).
+- **Extra Mark Annotation**: IVIG elevates platelet counts within 24–48 hours by competitively saturating macrophage Fcγ-receptors.
 
 ---
 
@@ -150,49 +192,22 @@ F --> G2[Compensatory Bone Marrow Megakaryocytic Hyperplasia]:::success
 
 #### Mnemonic: I-T-P
 
-- **I** - **Isolated Thrombocytopenia**: Platelets **<20,000/μL** with normal Hb and WBCs in an active, well child
-- **T** - **Transient / T-cell & Fc-mediated**: Responds rapidly to **IVIG (1 g/kg)** and Steroids
-- **P** - **Post-viral prodrome**: Onset 1–4 weeks following viral illness
-
----
-
-### Clinical Pearl
-
-> **A child with acute ITP looks surprisingly well despite dramatic generalized bruising.** If a child presenting with purpura displays high fever, severe pallor, bone tenderness, or organomegaly, suspect **Acute Lymphoblastic Leukemia (ALL)** or sepsis rather than acute ITP.
-
----
-
-### Exam Trap
-
-- **The Mix-up**: Ordering immediate emergency platelet transfusions for non-bleeding ITP children with low platelet counts (<10,000/μL).
-- **Distinguishing Fact**: Transfused platelets are destroyed within minutes by circulating autoantibodies and splenic macrophages. Platelet transfusions are strictly reserved for **life-threatening hemorrhage (e.g., intracranial bleeding)** and must be co-administered with **IVIG and high-dose IV steroids**.
-
----
-
-### Diagram 1: Splenic Clearance Mechanism and IVIG Action in ITP
-
-- **Type**: Labeled cell-interaction pathway diagram.
-- **Outline shape to draw**: Oval splenic macrophage with surface Fc receptors interacting with antibody-coated platelets.
-- **Labels in order**:
-    1. **Platelet Surface**: GP IIb/IIIa and GP Ib/IX receptors.
-    2. **Anti-Platelet IgG Autoantibodies**: Y-shaped autoantibodies bound to platelet membrane.
-    3. **Splenic Macrophage Fcγ Receptors**: Surface receptors mediating phagocytosis.
-    4. **Intravenous Immunoglobulin (IVIG)**: Exogenous IgG molecules flooding and competitively blocking Fcγ receptors.
-- **Arrows/connections**: Autoantibody Binding → Platelet Opsonization → Fcγ Receptor Engagement → Macrophage Phagocytosis → Thrombocytopenia (**Competitive Blockade by IVIG**).
-- **Extra Mark Annotation**: IVIG saturates macrophage Fcγ receptors within **24–48 hours**, halting native platelet clearance without producing marrow suppression.
+- **I** - **Isolated severe thrombocytopenia (<20,000/μL)**: Normal RBCs and WBCs
+- **T** - **Treatment indicated for "Wet Purpura"**: IVIG (1 g/kg) or Prednisolone (2–4 mg/kg/day)
+- **P** - **Palpable spleen is STRICTLY ABSENT**: Normal organ sizes rule out malignancy
 
 ---
 
 ### Quick Revision
 
-- **Definition**: Isolated severe thrombocytopenia (**<20,000/μL**) in a healthy-looking child, usually 1–4 weeks post-viral infection.
-- **Key Physical Finding**: Generalized petechiae and purpura with **no hepatosplenomegaly** or lymphadenopathy.
-- **Bone Marrow Rule**: BMA shows **megakaryocytic hyperplasia**; BMA is mandatory before starting corticosteroids if features are atypical to rule out ALL.
-- **First-Line Medical Therapy**: **IVIG (1 g/kg)** or **Oral Prednisolone (2–4 mg/kg/day)** for active mucosal bleeding ("wet purpura").
-- **Platelet Transfusions**: Strictly reserved for **life-threatening hemorrhage (e.g., ICH)** alongside IVIG and IV steroids.
+- **Etiology**: Autoimmune IgG antibodies against GPIIb/IIIa following a viral infection 1–4 weeks prior.
+- **Clinical Hallmarks**: Abrupt petechiae, ecchymosis, and epistaxis in a healthy 2–6 year old; **NO hepatosplenomegaly**.
+- **Lab Findings**: Isolated platelet count <20,000/μL with **megathrombocytes** on PBS; normal Hb and WBC count.
+- **Management**: Watchful waiting if mild; **Oral Prednisolone (2–4 mg/kg/day)** or **IVIG (1 g/kg)** if active mucosal bleeding.
+- **Emergency Rule**: Intracranial hemorrhage requires immediate **Platelet Transfusion + IV Methylprednisolone + IVIG**.
 
 ---
 
 ### One-Line Exam Opener
 
-- **Acute immune thrombocytopenic purpura (ITP) is a self-limiting autoimmune disorder of childhood characterized by isolated severe thrombocytopenia following a viral prodrome, presenting as acute cutaneous and mucosal bleeding in an otherwise well child.**
+- **Acute Immune Thrombocytopenic Purpura is an acquired, self-limiting autoimmune childhood bleeding disorder caused by post-viral IgG autoantibody-mediated platelet destruction, presenting as isolated severe thrombocytopenia without organomegaly, and treated with observation or short-course prednisolone/IVIG.**
