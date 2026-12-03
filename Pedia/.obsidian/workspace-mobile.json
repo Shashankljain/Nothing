@@ -104,9 +104,23 @@
               "icon": "lucide-file",
               "title": "Megaloblastic Anemia"
             }
+          },
+          {
+            "id": "9271b2ef28116de8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Untitled.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Untitled"
+            }
           }
         ],
-        "currentTab": 6
+        "currentTab": 7
       }
     ],
     "direction": "vertical"
@@ -202,7 +216,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Megaloblastic Anemia.md",
+            "file": "Untitled.md",
             "collapseAll": true,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -258,8 +272,9 @@
       "bases:Create new base": false
     }
   },
-  "active": "e6d8a4e7dc825805",
+  "active": "9271b2ef28116de8",
   "lastOpenFiles": [
+    "Untitled.md",
     "Megaloblastic Anemia.md",
     "Macrocytic Anemia.md",
     "Classification of Anemia and Investigation of Megaloblastic Anemia.md",
@@ -286,7 +301,6 @@
     "Kidney disorder/Acute glomerulonephritis.md",
     "Hematological disorder",
     "Chapters.md",
-    "Kidney disorder/UTI in 1year old.md",
     "Kidney disorder/image.jpg",
     "Kidney disorder",
     "IMNCI",
