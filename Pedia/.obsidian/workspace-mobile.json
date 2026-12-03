@@ -83,12 +83,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Hematological disorder/Anemia and Thalassemia Major -10.md",
+                "file": "Hematological disorder/Beta Thalassemia Major — Laboratory.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Anemia and Thalassemia Major -10"
+              "title": "Beta Thalassemia Major — Laboratory"
             }
           }
         ],
@@ -188,7 +188,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Kidney disorder/Nephrotic Syndrome in Children.md",
+            "file": "Hematological disorder/Beta Thalassemia Major — Laboratory.md",
             "collapseAll": true,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -246,22 +246,22 @@
   },
   "active": "9c44e92471daa4d8",
   "lastOpenFiles": [
+    "Hematological disorder/Aplastic Anemia — Causes.md",
+    "Hematological disorder/C13-Hemat disorder.md",
+    "Hematological disorder/Megaloblastic Anemia.md",
+    "Hematological disorder/CRT.md",
     "Hematological disorder/Anemia and Thalassemia Major -10.md",
     "Hematological disorder/Complications of Sickle Cell Anemia.md",
     "Acute ITP.md",
     "Hematological disorder/Beta Thalassemia Major.md",
-    "Hematological disorder/Aplastic Anemia — Causes.md",
     "Hematological disorder/ITP investigation + tx.md",
     "Hematological disorder/Iron Chelation Therapy.md",
-    "Hematological disorder/Megaloblastic Anemia.md",
     "Hematological disorder/RBC Indices.md",
     "Hematological disorder/Beta Thalassemia Major — Laboratory.md",
     "Kidney disorder/APSGN.md",
-    "Hematological disorder/CRT.md",
     "Hematological disorder/IDA.md",
     "Hematological disorder/Hemolytic Anemia — Peripheral Smear Findings.md",
     "Hematological disorder/Hemolytic (Thalassemic) Facies.md",
-    "Hematological disorder/C13-Hemat disorder.md",
     "Kidney disorder/Acute glomerulonephritis.md",
     "Hematological disorder",
     "Chapters.md",
