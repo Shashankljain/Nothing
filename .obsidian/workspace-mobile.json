@@ -39,14 +39,12 @@
             "id": "9a09f6506581d156",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "Question/MCQ To do.md",
-                "mode": "source",
-                "source": false
+                "file": "Clinicals/WA/Medicine/Alcohol and smoking units.jpg"
               },
-              "icon": "lucide-file",
-              "title": "MCQ To do"
+              "icon": "lucide-image",
+              "title": "Alcohol and smoking units"
             }
           },
           {
@@ -217,6 +215,7 @@
   },
   "active": "9a09f6506581d156",
   "lastOpenFiles": [
+    "Question/MCQ To do.md",
     "Clinicals/WA/Medicine/CLD+ACFL.md",
     "OBSTETRICS /Term newborn infant/Importance of Breastfeeding.md",
     "OBSTETRICS /Term newborn infant/Counseling Regarding Breastfeeding.md",
@@ -230,8 +229,7 @@
     "OBSTETRICS /LBW Baby/C32-LBW Baby.md",
     "OBSTETRICS /LBW Baby",
     "Clinicals/WA/Medicine/Alcohol and smoking units.md",
-    "JPEG_20261201_093019_736873182785384224.jpg",
-    "Question/MCQ To do.md",
+    "Clinicals/WA/Medicine/Alcohol and smoking units.jpg",
     "OBSTETRICS /Medical and surgical illness/Physiological Anemia in Pregnancy.md",
     "OBSTETRICS /Anemia in Pregnancy.md",
     "Medicine/Hepatology/Hepatitis A Viral Infection — Diagnostic Investigations.md",

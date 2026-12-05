@@ -1,2 +1,2 @@
 [[Medicine]]
-![[JPEG_20261201_093019_736873182785384224.jpg]]
+![[Alcohol and smoking units.jpg]]
