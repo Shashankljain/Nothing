@@ -39,12 +39,14 @@
             "id": "9a09f6506581d156",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "Clinicals/WA/Medicine/Pasted image 20261202184135.png"
+                "file": "Clinicals/Performa/Untitled.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "Pasted image 20261202184135"
+              "icon": "lucide-file",
+              "title": "Untitled"
             }
           },
           {
@@ -213,9 +215,11 @@
       "study-flow-planner:Study Flow Planner": false
     }
   },
-  "active": "fa50dfcbbd81332b",
+  "active": "9a09f6506581d156",
   "lastOpenFiles": [
-    "Clinicals/Untitled",
+    "Clinicals/WA/Medicine/Pasted image 20261202184135.png",
+    "Clinicals/Performa/Untitled.md",
+    "Clinicals/Performa",
     "Clinicals/WA/Medicine/Alcohol and smoking units.jpg",
     "Question/MCQ To do.md",
     "Clinicals/WA/Medicine/CLD+ACFL.md",
@@ -243,7 +247,6 @@
     "GYNACOLOGY/Infertility and Sterility/Laparoscopic Chromopertubation.md",
     "GYNACOLOGY/Infertility and Sterility/IUI.md",
     "GYNACOLOGY/Infertility and Sterility/Induction of Ovulation.md",
-    "GYNACOLOGY/Infertility and Sterility/Fern and Spinnbarkeit Tests.md",
     "Clinicals/Pasted image 20261126090214.png",
     "Clinicals/Pasted image 20261126084402.png",
     "Clinicals/Pasted image 20261126084328.png",
@@ -256,7 +259,6 @@
     "Surgery/Vascular lesion",
     "Pedia/Kidney disorder/image.jpg",
     "Ortho/Fracture in children",
-    "OBSTETRICS /Vomiting in preg",
     "Sketchy/Medicine/Cardiology/Hypertrophic cardiomyopathy.jpg",
     "Sketchy/Medicine/Cardiology/Ecg interpretation.jpeg",
     "Sketchy/Medicine/Cardiology/IMG_20261008_192252248.jpg",
