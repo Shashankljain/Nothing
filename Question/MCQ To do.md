@@ -6,4 +6,6 @@
 - [ ] 
 - [ ] surgery - gi
 - [ ] sx vasucular
+- [ ] stomach 1,2,3
+- [ ] 
 - [ ] 
