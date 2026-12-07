@@ -11,10 +11,14 @@
             "id": "0bb62eafcc954ac3",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Untitled.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Untitled"
             }
           }
         ]
@@ -170,6 +174,7 @@
   },
   "active": "0bb62eafcc954ac3",
   "lastOpenFiles": [
+    "Untitled.md",
     "Growth/Parameters Used to Assess Growth.md",
     "Growth/Assessment of Physical Growth Parameters & Growth Monitoring.md",
     "Growth/Factors Growth & Composition of a Balanced Diet.md",
@@ -196,7 +201,6 @@
     "Hematological disorder/Hereditary (Congenital) Spherocytosis.md",
     "Kidney disorder/APSGN.md",
     "Hematological disorder/Beta Thalassemia Major — Laboratory.md",
-    "Hematological disorder/ITP investigation + tx.md",
     "Hematological disorder",
     "Kidney disorder/image.jpg",
     "Kidney disorder",
