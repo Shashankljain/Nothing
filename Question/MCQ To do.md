@@ -1,9 +1,10 @@
 - [ ] anatomy
 - [ ] medicine - gi
-- [ ] med - dementia 
 - [ ] Parkinson 
 - [ ] headache 
 - [ ] 
 - [ ] surgery - gi
 - [ ] sx vasucular
+- [ ] stomach 1,2,3
+- [ ] 
 - [ ] 
