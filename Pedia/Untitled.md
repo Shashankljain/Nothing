@@ -1,7 +1,7 @@
 [[C2 growth]]
 #(Mark-Weightage Calibration: 10 Marks / Long Answer)
 
-# Factors Influencing Growth & Composition of a Balanced Diet (Food Pyramid) [⭐ High-Yield]
+# **Factors Influencing Growth & Composition of a Balanced Diet (Food Pyramid) [⭐ High-Yield]**
 
 ### 1. Definition [⭐ High-Yield]
 
