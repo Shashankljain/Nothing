@@ -4,25 +4,109 @@
     "type": "split",
     "children": [
       {
-        "id": "b77e741170091a41",
+        "id": "6375bd9ceb7fe505",
         "type": "tabs",
         "children": [
           {
-            "id": "e22a291015e42023",
+            "id": "5eb915d20432aa2b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Arthroscopic surgery/Orthroscopy.md",
+                "file": "Amputation,prosthesis, orthosis/Disarticulation.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Orthroscopy"
+              "title": "Disarticulation"
             }
           },
           {
-            "id": "97cd0688da62fa48",
+            "id": "b16fa007114a1df1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Amputation,prosthesis, orthosis/Disarticulation.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Disarticulation"
+            }
+          },
+          {
+            "id": "4350e3b46aba1696",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Amputation,prosthesis, orthosis/Above-Knee Amputation.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Above-Knee Amputation"
+            }
+          },
+          {
+            "id": "bd0208051509f024",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Amputation,prosthesis, orthosis/Syme's Amputation.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Syme's Amputation"
+            }
+          },
+          {
+            "id": "e54a3a688b98ff46",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Amputation,prosthesis, orthosis/Crutches.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Crutches"
+            }
+          },
+          {
+            "id": "3d3021d471919f19",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Amputation,prosthesis, orthosis/Jaipur Foot.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Jaipur Foot"
+            }
+          },
+          {
+            "id": "a55b1cc53485f1f5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Arthritis and Related Diseases/Rheumatoid Arthritis.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Rheumatoid Arthritis"
+            }
+          },
+          {
+            "id": "305c51e04de82d70",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -34,51 +118,9 @@
               "icon": "lucide-file",
               "title": "Chapters"
             }
-          },
-          {
-            "id": "17c4e2b79624d6b5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Arthritis and Related Diseases/Gout.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Gout"
-            }
-          },
-          {
-            "id": "08c5a0e08c0d02bd",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Arthritis and Related Diseases/Haemophilic Arthropathy.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Haemophilic Arthropathy"
-            }
-          },
-          {
-            "id": "08ca881788f7f3ab",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Rheumatoid Arthritis.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Rheumatoid Arthritis"
-            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 7
       }
     ],
     "direction": "vertical"
@@ -174,7 +216,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Rheumatoid Arthritis.md",
+            "file": "Arthritis and Related Diseases/Gout.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -228,13 +270,23 @@
       "bases:Create new base": false
     }
   },
-  "active": "49ba6c39017ab36c",
+  "active": "305c51e04de82d70",
   "lastOpenFiles": [
-    "Rheumatoid Arthritis.md",
-    "Arthritis and Related Diseases/Haemophilic Arthropathy.md",
     "Arthritis and Related Diseases/Gout.md",
-    "Arthritis and Related Diseases/C34-Arthritis and Related Diseases.md",
+    "Arthritis and Related Diseases/Gout 1.md",
+    "Arthritis and Related Diseases/Rheumatoid Arthritis.md",
+    "Amputation,prosthesis, orthosis/Crutches.md",
+    "Amputation,prosthesis, orthosis/Below-Knee Amputation.md",
+    "Amputation,prosthesis, orthosis/AFO.md",
+    "Amputation,prosthesis, orthosis",
+    "Amputation,prosthesis, orthosis/Jaipur Foot.md",
+    "Amputation,prosthesis, orthosis/Syme's Amputation.md",
+    "Amputation,prosthesis, orthosis/Above-Knee Amputation.md",
+    "Amputation,prosthesis, orthosis/Disarticulation.md",
+    "Amputation,prosthesis, orthosis/C40-Amputation,prosthesis, orthodon.md",
     "Chapters.md",
+    "Arthritis and Related Diseases/Haemophilic Arthropathy.md",
+    "Arthritis and Related Diseases/C34-Arthritis and Related Diseases.md",
     "Arthritis and Related Diseases",
     "IMAGING MODALITIES IN ORTHOPEDICS/Bone Scan.md",
     "IMAGING MODALITIES IN ORTHOPEDICS/C43-IMAGING MODALITIES IN ORTHOPEDICS.md",
@@ -252,19 +304,9 @@
     "Fracture in children/Salter-Harris Classification.md",
     "Fracture in children",
     "AFFECTIONS OF THE SOFT TISSUES/Meralgia Paresthetica.md",
-    "AFFECTIONS OF THE SOFT TISSUES/Ganglion cyst of wrist.md",
-    "AFFECTIONS OF THE SOFT TISSUES/Dupuytren's Contracture.md",
-    "AFFECTIONS OF THE SOFT TISSUES/Trigger Finger.md",
-    "AFFECTIONS OF THE SOFT TISSUES/Tennis Elbow.md",
-    "AFFECTIONS OF THE SOFT TISSUES/Rotator Cuff Tear.md",
-    "AFFECTIONS OF THE SOFT TISSUES/De Quervain's Tenosynovitis.md",
-    "AFFECTIONS OF THE SOFT TISSUES/C36 - AFFECTIONS OF THE SOFT TISSUES.md",
-    "Congenital Dislocation of the Hip/Congenital Dislocation of the Hip.md",
     "AFFECTIONS OF THE SOFT TISSUES",
-    "Congenital Dislocation of the Hip/Barlow's Test.md",
     "Congenital Dislocation of the Hip",
     "POLIOMYELITIS",
-    "Prolapsed Intervertebral Disc",
-    "Bone tumors"
+    "Prolapsed Intervertebral Disc"
   ]
 }

@@ -28,17 +28,107 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Medicine/Neurology/Seizures.md",
+                "file": "Surgery/GIT/Esophagus cancer.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Seizures"
+              "title": "Esophagus cancer"
+            }
+          },
+          {
+            "id": "afca92a372b962a5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Surgery/GIT/Esophagus cancer.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Esophagus cancer"
+            }
+          },
+          {
+            "id": "492f64be3059e149",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Surgery/GIT/GIT.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "GIT"
+            }
+          },
+          {
+            "id": "0bfc1d1da11d1927",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Surgery/GIT/Esophageal varices.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Esophageal varices"
+            }
+          },
+          {
+            "id": "c65aac5c5c765e0f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Surgery/GIT/gastropathy, itis, cancer.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "gastropathy, itis, cancer"
+            }
+          },
+          {
+            "id": "d981a9d52af37bd8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Surgery/GIT/Non variceal upper gi bleed.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Non variceal upper gi bleed"
+            }
+          },
+          {
+            "id": "45195d5db8b68ad9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Surgery/GIT/PUD.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "PUD"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 7
       }
     ],
     "direction": "vertical"
@@ -191,46 +281,46 @@
   },
   "active": "4d04a1e5996f1f8e",
   "lastOpenFiles": [
-    "Medicine/Neurology/Seizures.pdf",
+    "Surgery/GIT/PUD.pdf",
+    "Surgery/GIT/PUD.md",
+    "Surgery/GIT/Non variceal upper gi bleed.md",
+    "Surgery/GIT/Non variceal upper gi bleed.pdf",
+    "Surgery/GIT/gastropathy, itis, cancer.md",
+    "Surgery/GIT/gastropathy, itis, cancer.pdf",
+    "Surgery/GIT/Esophageal varices.md",
+    "Surgery/GIT/Esophagus cancer.md",
+    "Surgery/GIT/Esophageal varices.pdf",
+    "Surgery/GIT/GIT.md",
+    "Surgery/GIT/Surgery.md",
+    "Surgery/GIT/esophagus cancer.pdf",
+    "Patho/Git/PUD.md",
+    "Surgery/GIT",
+    "Surgery",
+    "Medicine/GIT/Upper Abdominal pain DDx.pdf",
+    "Patho/Git/PUD.pdf",
+    "Medicine/GIT/GIT.md",
     "Medicine/Neurology/Seizures.md",
+    "Medicine/Neurology/Seizures.pdf",
     "Medicine/Neurology/Neurology.md",
     "Medicine/Cardiology/acute pericarditis.md",
     "Medicine/Neurology",
-    "Medicine/Cardiology/pericarditis,cardiac tamponad,constrictive pericarditis.pdf",
-    "Medicine/Cardiology/ACS.pdf",
     "Medicine/Cardiology/Wide complex tachycardia ECG.md",
     "Medicine/Cardiology/Stable angina.md",
     "Medicine/Cardiology/Chest pain DDx.md",
-    "Medicine/Cardiology/stable angina.pdf",
-    "Medicine/Cardiology/Chest pain DDx.pdf",
     "Medicine/GIT/Upper abdominal pain DDx.md",
-    "Pharma/Gi and endo/H2 antagonist ,PPI.pdf",
     "Pharma/Gi and endo/Gi and endo.md",
-    "Patho/Git/PUD.md",
     "Patho/Git/Esophagial disorder and GERD.md",
     "Medicine/Cardiology/Narrow tachycardia -1 (regular).md",
-    "Medicine/Cardiology/Narrow complex tachy -1.pdf",
     "Medicine/Cardiology/Narrow tachycardia Mx (Rate + rhythm).md",
-    "Medicine/Cardiology/Narrow complex tach- Mx (Rate+ rhythm).pdf",
     "Medicine/Cardiology/Narrow tachycardia-2 irregularly irregular.md",
     "Medicine/Cardiology/Ecg interpretation.jpeg",
     "Medicine/Cardiology/Bradycardia ECG.md",
     "Medicine/Cardiology/Ecg intro.md",
     "Medicine/Cardiology/Ecg interpretation.md",
-    "Medicine/Cardiology/Bradycardia DDx.pdf",
     "Medicine/Cardiology/Ecg.png",
     "Medicine/Cardiology/TR.md",
     "Medicine/Cardiology/IMG_20261008_192252248.jpg",
-    "Medicine/Cardiology/ADHF Mx.pdf",
-    "Medicine/Cardiology/Htn emergency.md",
-    "Medicine/Cardiology/HF Mx.md",
-    "Medicine/Cardiology/Hypertrophic cardiomyopathy.md",
     "Medicine/Cardiology/Hypertrophic cardiomyopathy.jpg",
-    "Medicine/GIT/GIT.md",
-    "Pharma/Gi and endo/H2 antagonist, PPI.md",
-    "Microbio/H.pylori.md",
-    "Microbio/Microbio.md",
-    "Patho/Vascular/DVT.md",
     "IMG_2420.png",
     "Medicine/Cardiology/IMG_2420.jpeg",
     "Medicine/IMG_2392.jpeg"

@@ -41,16 +41,124 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Neurology/Epilepsy and Seizures.md",
+                "file": "Acute medicine and critical illness/C10-acute medicine and critical illness.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Epilepsy and Seizures"
+              "title": "C10-acute medicine and critical illness"
+            }
+          },
+          {
+            "id": "d065d53b55907b25",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Acute medicine and critical illness/Septic Shock.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Septic Shock"
+            }
+          },
+          {
+            "id": "be5f3153a28f43b6",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "8ed391b66a5b77e8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Acute medicine and critical illness/Shock and Anaphylactic Shock.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Shock and Anaphylactic Shock"
+            }
+          },
+          {
+            "id": "100d689f2f59a7e2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Acute medicine and critical illness/Cardiac Syncope.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Cardiac Syncope"
+            }
+          },
+          {
+            "id": "ab59f12d0c404736",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Acute medicine and critical illness/Indications for Mechanical Ventilation.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Indications for Mechanical Ventilation"
+            }
+          },
+          {
+            "id": "d342dffa9132a917",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Acute medicine and critical illness/Dopamine.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Dopamine"
+            }
+          },
+          {
+            "id": "30c2a696daf350ca",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Acute medicine and critical illness/Oxygen Therapy — Adverse Effects.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Oxygen Therapy — Adverse Effects"
+            }
+          },
+          {
+            "id": "a9413b3441d6aca8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Acute medicine and critical illness/Delirium (Acute Confusion).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Delirium (Acute Confusion)"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -202,9 +310,24 @@
       "bases:Create new base": false
     }
   },
-  "active": "8cfa4392623bd194",
+  "active": "be5f3153a28f43b6",
   "lastOpenFiles": [
+    "Acute medicine and critical illness/C10-acute medicine and critical illness.md",
+    "Acute medicine and critical illness/ARDS.md",
+    "Acute medicine and critical illness/Delirium (Acute Confusion).md",
+    "Acute medicine and critical illness/Oxygen Therapy — Adverse Effects.md",
+    "Acute medicine and critical illness/Dopamine.md",
+    "Acute medicine and critical illness/Indications for Mechanical Ventilation.md",
+    "Acute medicine and critical illness/Mechanical Ventilators.md",
+    "Acute medicine and critical illness/Brainstem Reflexes.md",
+    "Acute medicine and critical illness/Cardiac Syncope.md",
+    "Acute medicine and critical illness/Shock and Anaphylactic Shock.md",
+    "Acute medicine and critical illness/SIRS.md",
+    "Acute medicine and critical illness/Septic Shock.md",
+    "Neurology/Tuberculous Meningitis.md",
+    "Acute medicine and critical illness",
     "Psychiatry/MMSE.md",
+    "Neurology/Epilepsy and Seizures.md",
     "Psychiatry/Lewy Body Dementia.md",
     "Psychiatry/Dementia in the Elderly.md",
     "Psychiatry/Alzheimer's Disease.md",
@@ -213,25 +336,11 @@
     "Psychiatry",
     "Hepatology/Hepatitis A Viral Infection — Diagnostic Investigations.md",
     "Neurology/Status Epilepticus.md",
-    "Neurology/Epilepsy and Seizures.md",
     "Cardiology/Pulsus Paradoxus.md",
     "Cardiology/Marfan's Syndrome.md",
     "Neurology/Anatomy of Optic Nerve and Localization.md",
     "Neurology/Babinski Sign.md",
-    "Neurology/CSF in Tuberculous Meningitis.md",
-    "Neurology/Jacksonian Epilepsy.md",
-    "Neurology/Lumbar puncture.md",
-    "Neurology/Bells palsy.md",
-    "Stroke/Intracerebral Hemorrhage.md",
-    "Neurology/Tuberculous Meningitis.md",
-    "Neurology/Myasthenia Gravis.md",
-    "Neurology/Acute Bacterial (Pyogenic) Meningitis & Meningococcal Meningitis.md",
-    "Chapters.md",
-    "Neurology/Epilepsy , Anti-Epileptic Agents, and Status Epilepticus.md",
-    "Neurology/Parkinsonism 10.md",
-    "Neurology/C25-Neurology.md",
     "Neurology",
-    "Stroke/Stroke (in Young).md",
     "Stroke",
     "Hepatology",
     "Cardiology"
