@@ -34,9 +34,19 @@
               "icon": "lucide-file",
               "title": "Puerperal Sepsis"
             }
+          },
+          {
+            "id": "451275b4c4de8834",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -186,7 +196,7 @@
       "bases:Create new base": false
     }
   },
-  "active": "b86ac6ebd75a0895",
+  "active": "451275b4c4de8834",
   "lastOpenFiles": [
     "Puerperal Sepsis.md",
     "Normal Puerperium and Puerperal Complications.md",
