@@ -63,8 +63,7 @@
               "title": "Thyroid"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -215,7 +214,7 @@
       "study-flow-planner:Study Flow Planner": false
     }
   },
-  "active": "fa50dfcbbd81332b",
+  "active": "649cdee7b5d72e0b",
   "lastOpenFiles": [
     "Clinicals/Performa/Med/IMG_20261205_110128170.jpg",
     "Clinicals/Performa/Med/IMG_20261205_110118190.jpg",
