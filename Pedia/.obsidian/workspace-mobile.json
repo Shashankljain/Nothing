@@ -181,12 +181,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "C2 growth.md",
+                "file": "Growth/Untitled.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "C2 growth"
+              "title": "Untitled"
             }
           }
         ],
@@ -286,7 +286,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "C2 growth.md",
+            "file": "Growth/Untitled.md",
             "collapseAll": true,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -342,11 +342,12 @@
       "bases:Create new base": false
     }
   },
-  "active": "401757ef48605509",
+  "active": "d522368ab776a363",
   "lastOpenFiles": [
+    "Growth/C2 growth.md",
+    "Growth/Untitled.md",
     "Growth",
     "Chapters.md",
-    "C2 growth.md",
     "Hematological disorder/Megaloblastic Anemia 5.md",
     "Hematological disorder/Megaloblastic Anemia.md",
     "Hematological disorder/DIC.md",
