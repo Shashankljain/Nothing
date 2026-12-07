@@ -8,17 +8,13 @@
         "type": "tabs",
         "children": [
           {
-            "id": "46cd7fbfbdb04f5b",
+            "id": "8e1904ef28c07552",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Abnormalities of the Puerperium/C30- Abnormalities of the Puerperium.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "C30- Abnormalities of the Puerperium"
+              "title": "New tab"
             }
           }
         ]
@@ -171,7 +167,7 @@
       "bases:Create new base": false
     }
   },
-  "active": "46cd7fbfbdb04f5b",
+  "active": "8e1904ef28c07552",
   "lastOpenFiles": [
     "Abnormalities of the Puerperium/C30- Abnormalities of the Puerperium.md",
     "Abnormalities of the Puerperium",
