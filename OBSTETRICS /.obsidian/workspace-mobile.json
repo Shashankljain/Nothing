@@ -11,10 +11,14 @@
             "id": "8e1904ef28c07552",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Untitled.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Untitled"
             }
           }
         ]
@@ -169,6 +173,7 @@
   },
   "active": "8e1904ef28c07552",
   "lastOpenFiles": [
+    "Untitled.md",
     "Abnormalities of the Puerperium/C30- Abnormalities of the Puerperium.md",
     "Abnormalities of the Puerperium",
     "Chapters - OBS.md",
@@ -198,7 +203,6 @@
     "Complicated labour/Brow Presentation.md",
     "Complicated labour/Mechanism of Labor in Face Presentation.md",
     "Complicated labour/AVBD.md",
-    "Diagnosis of pregnancy/Jacquemier's Sign in Pregnancy.md",
     "Complicated labour",
     "COMPLICATIONS OF TSL",
     "Fetal Skull and Maternal Pelvis",
