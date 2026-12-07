@@ -1,6 +1,5 @@
 - [ ] anatomy
 - [ ] medicine - gi
-- [ ] med - dementia 
 - [ ] Parkinson 
 - [ ] headache 
 - [ ] 
