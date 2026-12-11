@@ -1,4 +1,4 @@
 - [ ] acs
 - [ ] a.flutter
 - [ ] acs evaluation and mx
-- [ ] 
+- [ ] Sx- stomach ad duodenum 
