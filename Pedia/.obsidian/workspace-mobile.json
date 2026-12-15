@@ -11,10 +11,14 @@
             "id": "40eb9a4dd884dbd1",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Untitled.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Untitled"
             }
           }
         ]
@@ -113,6 +117,7 @@
         "state": {
           "type": "backlink",
           "state": {
+            "file": "Untitled.md",
             "collapseAll": true,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -170,6 +175,7 @@
   },
   "active": "40eb9a4dd884dbd1",
   "lastOpenFiles": [
+    "Untitled.md",
     "Acute Rheumatic Carditis & Rheumatic Fever.md",
     "Disorders of the CVS/C16- Disorders of the CVS.md",
     "Chapters.md",
@@ -197,7 +203,6 @@
     "Newborn care",
     "Immunisation/Immunization Schedule.md",
     "Nutrition/Management of IDD.md",
-    "Nutrition/Scurvy.md",
     "Micronutrients in Health and Disease",
     "Nutrition",
     "Adolescent Health and Development",
