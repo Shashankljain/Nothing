@@ -160,9 +160,23 @@
               "icon": "lucide-file",
               "title": "Postoperative Intra-Abdominal Adhesions"
             }
+          },
+          {
+            "id": "9dedf8b805c7f317",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Untitled.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Untitled"
+            }
           }
         ],
-        "currentTab": 10
+        "currentTab": 11
       }
     ],
     "direction": "vertical"
@@ -312,8 +326,9 @@
       "bases:Create new base": false
     }
   },
-  "active": "6a187e8f37104a35",
+  "active": "9dedf8b805c7f317",
   "lastOpenFiles": [
+    "Untitled.md",
     "Postoperative Intra-Abdominal Adhesions.md",
     "Intestinal obstruction/Sigmoid Volvulus.md",
     "Acute intussusception.md",
@@ -341,7 +356,6 @@
     "Skin tumours/Xeroderma Pigmentosum.md",
     "Skin tumours/Marjolin's Ulcer.md",
     "Skin tumours/Premalignant Conditions of the Skin + SCC.md",
-    "Skin tumours/Premalignant Conditions of the Skin + BCC.md",
     "Hernia",
     "Transplantation",
     "Vascular lesion",
