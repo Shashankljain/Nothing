@@ -80,7 +80,7 @@ The etiology of DVT is governed by **Virchow's Triad**, comprising three primar
 
 ### Pathophysiology [⭐ High-Yield]
 
-```
+```mermaid
 flowchart TD
 
 classDef primary fill:#e3f2fd,stroke:#1565c0,stroke-width:2px
@@ -181,7 +181,7 @@ I --> J[Pulmonary Embolism & Sudden Cardiovascular Collapse]:::danger
 
 ### Treatment / Management [⭐ High-Yield]
 
-```
+```mermaid 
 flowchart TD
 
 classDef primary fill:#e3f2fd,stroke:#1565c0,stroke-width:2px
