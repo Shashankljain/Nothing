@@ -160,13 +160,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Colon CA +Mx.md",
+                "file": "Medicine/Neurology/Migraine.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Colon CA +Mx"
+              "title": "Migraine"
             }
           }
         ],
@@ -321,10 +321,16 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "26b2bccfee7993da",
+  "active": "4d04a1e5996f1f8e",
   "lastOpenFiles": [
-    "Colon cancer.pdf",
-    "Colon CA +Mx.md",
+    "Medicine/Neurology/Migraine.pdf",
+    "Medicine/Neurology/Vertebral pathology.md",
+    "Medicine/Neurology/Migraine.md",
+    "Medicine/Neurology/Vertebral pathology.pdf",
+    "Surgery/GIT/Colon CA +Mx.md",
+    "Medicine/Neurology/Multiple sclerosis.md",
+    "Medicine/Neurology/Multiple sclerosis.pdf",
+    "Surgery/GIT/Colon cancer.pdf",
     "Surgery/GIT/Appendicitis.pdf",
     "Surgery/GIT/IBD(Chrons + Ulcerative colitis).md",
     "Surgery/GIT/IBD.pdf",
@@ -341,12 +347,9 @@
     "Surgery/GIT/PUD.md",
     "Surgery/GIT/PUD.pdf",
     "Surgery/GIT/Non variceal upper gi bleed.md",
-    "Surgery/GIT/Non variceal upper gi bleed.pdf",
     "Surgery/GIT/gastropathy, itis, cancer.md",
-    "Surgery/GIT/gastropathy, itis, cancer.pdf",
     "Surgery/GIT/Esophageal varices.md",
     "Surgery/GIT/Esophagus cancer.md",
-    "Surgery/GIT/Esophageal varices.pdf",
     "Surgery/GIT/GIT.md",
     "Surgery/GIT/Surgery.md",
     "Patho/Git/PUD.md",
@@ -357,9 +360,6 @@
     "Medicine/Cardiology/Wide complex tachycardia ECG.md",
     "Medicine/Cardiology/Stable angina.md",
     "Medicine/Cardiology/Chest pain DDx.md",
-    "Medicine/GIT/Upper abdominal pain DDx.md",
-    "Pharma/Gi and endo/Gi and endo.md",
-    "Patho/Git/Esophagial disorder and GERD.md",
     "Medicine/Cardiology/Ecg interpretation.jpeg",
     "Medicine/Cardiology/Ecg.png",
     "Medicine/Cardiology/IMG_20261008_192252248.jpg",
