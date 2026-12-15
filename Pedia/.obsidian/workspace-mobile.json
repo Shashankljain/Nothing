@@ -314,9 +314,23 @@
               "icon": "lucide-file",
               "title": "Cephalhematoma and Caput Succedaneum"
             }
+          },
+          {
+            "id": "87f829b8dfffa719",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Untitled.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Untitled"
+            }
           }
         ],
-        "currentTab": 21
+        "currentTab": 22
       }
     ],
     "direction": "vertical"
@@ -412,7 +426,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Cephalhematoma and Caput Succedaneum.md",
+            "file": "Untitled.md",
             "collapseAll": true,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -468,8 +482,9 @@
       "bases:Create new base": false
     }
   },
-  "active": "b72852f29eaf8989",
+  "active": "87f829b8dfffa719",
   "lastOpenFiles": [
+    "Untitled.md",
     "Cephalhematoma and Caput Succedaneum.md",
     "APGAR Score.md",
     "Newborn Resuscitation.md",
@@ -497,7 +512,6 @@
     "Nutrition/Reference Protein.md",
     "Nutrition/Age-Independent Anthropometry.md",
     "Nutrition/Amylase-Rich Foods (ARF) in Infant Feeding.md",
-    "Nutrition/Balanced Diet for a 7–10 Years.md",
     "Nutrition",
     "Adolescent Health and Development",
     "Developmental and Behavioral Disorders",
