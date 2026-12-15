@@ -1,5 +1,5 @@
 - [ ] anatomy
-- [ ] medicine - gi
+- [ ] medicine - IBS
 - [ ] Parkinson 
 - [ ] headache 
 - [ ] 

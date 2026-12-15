@@ -9,7 +9,7 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the mastercla
 
 ### World Health Organization (WHO) Definition of Stroke
 
-- **Stroke Definition**: An acute onset or rapidly progressing focal neurological deficit (very rarely a global deficit) attributable strictly to a **vascular etiology**. The official WHO definition states that stroke is a focal neurological deficit that _cannot be attributed to anything other than vascular cause_.
+- **Stroke Definition**: An ==acute== onset or rapidly progressing ==focal neurological deficit== (very rarely a global deficit) attributable strictly to a **==vascular== etiology**. The official WHO definition states that stroke is a focal neurological deficit that _==cannot be attributed to anything other than vascular cause==_.
 - **Core Diagnostic Questions in Neurology**: Whenever evaluating a patient with hemiplegia or a cerebrovascular accident, two fundamental questions must be answered:
     1. **Nature of Illness**: Is the lesion ischemic (thrombotic vs. embolic) or hemorrhagic (intracerebral vs. subarachnoid bleed)?
     2. **Site of Illness (Site of Lesion / Localization)**: Where along the neuraxis (cortex, internal capsule, subcortex, brainstem, or spinal cord) is the anatomical lesion located?
@@ -28,12 +28,12 @@ Ischemic Stroke (Commonest)                                   Hemorrhagic Stroke
   └─ 2. Embolic Stroke (Cardioembolic vs. Atheroembolic)        └─ 2. Subarachnoid Hemorrhage (SAH)
 ```
 
-|Parameter|Elderly Patients (Age >45 Years)|Younger Patients ("Stroke in Young", Age <45 Years)|
-|---|---|---|
-|**Most Common Stroke Type**|**Thrombotic Stroke** (80% of cases)|**Embolic Stroke** (Commonest, ~4 times more frequent)|
-|**Overall Ratio (Thrombotic : Embolic : Hemorrhagic)**|**8 : 1 : 1**|**2 : 4 : 1** (Embolic dominates, followed by thrombotic)|
-|**Primary Embolic Source**|**Atheroembolism** (plaques from carotid arteries or aorta)|**Cardioembolism** (Rheumatic Heart Disease, Atrial Fibrillation)|
-|**Primary Hemorrhagic Cause**|Uncontrolled Hypertension; **Amyloid Angiopathy**|**Arteriovenous (AV) Malformations**; Aneurysms|
+| <br>Parameter                                          | Younger Patients ("Stroke in Young", Age <45 Years)                   | Elderly Patients (Age >45 Years)                            |
+| ------------------------------------------------------ | --------------------------------------------------------------------- | ----------------------------------------------------------- |
+| **Most Common Stroke Type**                            | **Embolic Stroke** (Commonest, ~4 times more frequent)                | **Thrombotic Stroke** (80% of cases)                        |
+| **Overall Ratio (Thrombotic : Embolic : Hemorrhagic)** | **2 : 4 : 1** (Embolic dominates, followed by thrombotic)             | **8 : 1 : 1**                                               |
+| **Primary Embolic Source**                             | **==Cardioembolism==** (Rheumatic Heart Disease, Atrial Fibrillation) | **Atheroembolism** (plaques from carotid arteries or aorta) |
+| **Primary Hemorrhagic Cause**                          | **Arteriovenous (AV) Malformations**; Aneurysms                       | . ==Uncontrolled Hypertension==; **==Amyloid Angiopathy**== |
 
 ---
 
@@ -54,11 +54,12 @@ Thrombotic Stroke                 Embolic Stroke                    Hemorrhagic 
 
 1. **Timing of Onset**:
     - **Thrombotic Stroke**: Classically occurs **early morning around 4:00 AM** while the patient is asleep; the patient wakes up with the neurological deficit.
-        - _Pathophysiological Mechanism_: Endothelial expression of **Plasminogen Activator Inhibitor-1 (PAI-1)** peaks around 4:00 AM, suppressing native fibrinolysis (tissue plasminogen activator activity) and favoring thrombosis.
-    - **Embolic & Hemorrhagic Strokes**: Classically occur **during physical activity**; they do not occur during sleep.
+![[Pasted image 20261212173303.png]]
+        - _Pathophysiological Mechanism_: Endothelial expression of **==Plasminogen Activator Inhibitor-1 (PAI-1)** peaks around 4:00 AM==, suppressing native fibrinolysis (tissue plasminogen activator activity) and favoring thrombosis.
+    - **Embolic & Hemorrhagic Strokes**: Classically occur **==during physical activity==**; they do not occur during sleep.
 2. **Progression of Deficit**:
-    - **Embolic Stroke**: The neurological deficit is **MAXIMUM AT ONSET**. There is no progression of weakness after the initial sudden event.
-    - **Thrombotic Stroke**: Characterized by a **stepwise progression ("stroke in progression")**. The central ischemic core is surrounded by an **ischemic penumbra**; as the penumbra progressively succumbs to ischemia, the clinical deficit worsens over hours.
+    - **Embolic Stroke**: The neurological deficit is **==MAXIMUM== AT ONSET**. There is no progression of weakness after the initial sudden event.
+    - **Thrombotic Stroke**: Characterized by a **stepwise ==progression== ("stroke in progression")**. The central ischemic core is surrounded by an **ischemic penumbra**; as the penumbra progressively succumbs to ischemia, the clinical deficit worsens over hours.
     - **Hemorrhagic Stroke**: Deficit progresses rapidly over minutes to hours due to expanding hematoma volume and surrounding vasogenic edema.
 3. **Signs of Raised Intracranial Pressure (ICP)**:
     - Presence of severe headache, projectile vomiting, and deteriorating sensorium points strongly toward **Hemorrhagic Stroke** (or a massive ischemic infarction with mass effect).
@@ -67,16 +68,16 @@ Thrombotic Stroke                 Embolic Stroke                    Hemorrhagic 
 
 ### Risk Factor Profiling & Prothrombotic Etiologies
 
-- **Non-Modifiable Thrombotic Risk Factors**: Advanced age, male gender.
-- **Hypertension**: **95% of strokes in hypertensive patients are THROMBOTIC**. (Hypertension is also the leading cause of non-traumatic intracerebral hemorrhage when uncontrolled).
+- **Non-Modifiable Thrombotic Risk Factors**: Advanced ==age==, ==male gender.==
+- **Hypertension**: **95% of strokes in hypertensive patients are ==THROMBOTIC==**. (Hypertension is also the leading cause of non-traumatic intracerebral hemorrhage when uncontrolled).
 - **Modifiable Thrombotic Risk Factors**: Diabetes mellitus, dyslipidemia, cigarette smoking, alcohol abuse, post-menopausal state.
 - **Prothrombotic States in Young Patients (Age <45 Years)**:
     - _Physiological / Pharmacological_: Pregnancy, Oral Contraceptive Pills (OCPs).
     - _Hematological_: Antiphospholipid Antibody Syndrome (APLA), Inherited Thrombophilias (Protein C/S deficiency, Factor V Leiden), Polycythemia vera, Leukemias, Essential Thrombocythemia.
-    - _Metabolic_: **Hyperhomocysteinemia** (extremely common in India, especially among **pure vegetarians** due to Nutritional **Vitamin B12 deficiency**).
-    - _Infectious Vasculitis_: **Tuberculosis (TB)** and **Human Immunodeficiency Virus (HIV)** (the two commonest infectious causes of cerebral vasculitis and stroke in India).
+    - _Metabolic_: **==Hyperhomocysteinemia==** (extremely common in India, especially among **pure vegetarians** due to Nutritional **Vitamin B12 deficiency**).
+    - _Infectious Vasculitis_: **==Tuberculosis== (TB)** and **==Human Immunodeficiency Virus (HIV)==** (the two commonest infectious causes of cerebral vasculitis and stroke in India).
 - **Hemorrhagic Stroke Subtypes & Locations**:
-    - **Hypertensive Intracerebral Hemorrhage**: 90% occur in deep gray structures: **Basal Ganglia / Putamen**(commonest site), **Pons**, **Thalamus**, and **Cerebellum**. **IMPORTANT**: _Hypertension NEVER produces lobar hemorrhage_.
+    - **Hypertensive Intracerebral Hemorrhage**: 90% occur in deep gray structures: **==Basal Ganglia / Putamen**(commonest site), **Pons**, **Thalamus**, and **Cerebellum**==. . `**IMPORTANT**: _Hypertension NEVER produces lobar hemorrhage_.`
     - **Cerebral Amyloid Angiopathy**: Pathognomonic cause of **Lobar Hemorrhage** in elderly non-hypertensive patients (e.g., 85-year-old presenting with lobar bleed).
     - **Berry Aneurysms**: Located in the Circle of Willis at the base of the brain; rupture produces **Subarachnoid Hemorrhage (SAH)**, not parenchymal hemorrhage.
     - **Arteriovenous (AV) Malformations**: Most common cause of parenchymal intracerebral hemorrhage in young patients.
@@ -97,19 +98,19 @@ Dense Hemiplegia                  Brachial Hemiplegia               Crural Hemip
 ```
 
 - **Hemiplegia vs. Hemiparesis**:
-    - **Hemiplegia**: Complete paralysis of one side of the body (Muscle Power = **0/5**).
-    - **Hemiparesis**: Partial weakness of one side of the body (Muscle Power = **1/5, 2/5, 3/5, or 4/5**, but not 0/5).
+    - **Hemiplegia**: ==Complete== paralysis of one side of the body (Muscle Power = **0/5**).
+    - **Hemiparesis**: ==Partial== weakness of one side of the body (Muscle Power = **1/5, 2/5, 3/5, or 4/5**, but not 0/5).
 - **Dense Hemiplegia [IMPORTANT]**:
-    - _Definition_: Equal grade of weakness in both the upper limb and the lower limb (Upper Limb Power = Lower Limb Power, e.g., both 0/5, or dense hemiparesis with both 3/5).
-    - _Clinical Significance_: **Dense hemiplegia is PATHOGNOMONIC of an INTERNAL CAPSULE lesion**. The entire corticospinal tract supplying the contralateral half of the body is tightly packed into a very small area at the genu and posterior limb of the internal capsule.
+    - _Definition_: ==Equal grade of weakness== in both the upper limb and the lower limb (Upper Limb Power = Lower Limb Power, e.g., both 0/5, or dense hemiparesis with both 3/5).
+>     - _Clinical Significance_: **Dense hemiplegia is PATHOGNOMONIC of an ==INTERNAL CAPSULE lesion==**. The entire corticospinal tract supplying the contralateral half of the body is tightly packed into a very small area at the ==genu and posterior limb of the internal capsule.==
 - **Non-Dense Hemiplegia**:
-    - **Brachial Hemiplegia**: Hemiplegia where the **Upper Limb (and face) is significantly more involved than the Lower Limb**. Indicates a **Middle Cerebral Artery (MCA)** cortical lesion.
-    - **Crural Hemiplegia**: Hemiplegia where the **Lower Limb is significantly more involved than the Upper Limb**. Indicates an **Anterior Cerebral Artery (ACA)** cortical lesion.
+    - **Brachial Hemiplegia**: Hemiplegia where the **==Upper Limb (and face)== is significantly more involved than the Lower Limb**. Indicates a **Middle Cerebral Artery (MCA)** cortical lesion.
+    - **Crural Hemiplegia**: Hemiplegia where the **==Lower Limb== is significantly more involved than the Upper Limb**. Indicates an **Anterior Cerebral Artery (ACA)** cortical lesion.
 - **Crossed vs. Uncrossed Hemiplegia**:
     - _Decussation Benchmark_: Pyramidal tract decussation occurs at the **lower medullary junction**.
-    - **Crossed Hemiplegia**: Lesion is **ABOVE the decussation** (in the midbrain, pons, or upper medulla). Cranial nerve deficit is on one side (ipsilateral to lesion), while hemiplegia is on the opposite side (contralateral to lesion).
+    - **Crossed Hemiplegia**: Lesion is **==ABOVE the decussation==** (in the midbrain, pons, or upper medulla). Cranial nerve deficit is on one side (ipsilateral to lesion), while hemiplegia is on the opposite side (contralateral to lesion).
     - **Uncrossed Hemiplegia**: Lesion is **BELOW the decussation** (in the lowermost medulla). Cranial nerve deficit (e.g., CN 12) and hemiplegia occur on the **SAME side** as the lesion.
-    - **Cruciate Hemiplegia**: Rare lesion occurring **AT the decussation**. Produces upper limb weakness on one side and lower limb weakness on the opposite side (cross pattern).
+    - **Cruciate Hemiplegia**: Rare lesion occurring **==AT the decussation==**. Produces upper limb weakness on one side and lower limb weakness on the opposite side (cross pattern).
 
 ---
 
@@ -132,8 +133,8 @@ Anterior Circulation                      Posterior Circulation                S
 2. **Cortex**.
 3. **Subcortex** (Watershed areas).
 4. **Brainstem**: Midbrain, Pons, Medulla.
-5. **Spinal Cord**: Must be in the **cervical cord ABOVE C4 level**.
-    - _Anatomical Reason_: C5 is the root value for the motor supply of the deltoid muscle (upper limb motor entry). A spinal cord lesion below C4 spares the upper limb fibers, producing paraplegia rather than hemiplegia.
+5. **Spinal Cord**: Must be in the **cervical cord ==ABOVE C4 level==**.
+    - _Anatomical Reason_: C5 is the root value for the ==motor supply of the deltoid muscle== (upper limb motor entry). A spinal cord lesion below C4 spares the upper limb fibers, producing paraplegia rather than hemiplegia.
 
 ---
 
@@ -197,9 +198,9 @@ Location            CN Nuclei (÷12)     (Medial Medullary)          (Lateral Me
 
 ### Why Most Cranial Nerves Are Spared in Single UMN Strokes
 
-- Most cranial nerve motor nuclei receive **bilateral corticonuclear input** (from both right and left motor cortices).
+- Most cranial nerve motor nuclei receive **==bilateral corticonuclear input** (from both right and left motor cortices)==.
 - A unilateral hemisphere or internal capsule stroke does NOT produce cranial nerve palsies because the ipsilateral uninjured cortex continues to supply the nucleus.
-- _Exceptions_: Facial Nerve (CN 7) lower face supply and Hypoglossal Nerve (CN 12) genioglossus supply.
+- _Exceptions_: ==**Facial Nerve (CN 7)**== lower face supply and Hypoglossal Nerve (CN 12) genioglossus supply.
 
 ---
 
@@ -219,11 +220,11 @@ Upper Part of Nucleus                                             Lower Part of 
 - **Upper Motor Neuron (UMN) 7th Nerve Palsy**:
     - Lesion is located above the pontine nucleus (cortex or internal capsule).
     - **Upper face is SPARED** (patient can wrinkle forehead and close eye tightly) because the upper nucleus receives bilateral cortical input.
-    - **Contralateral lower face is PARALYZED** (drooping of angle of mouth, flattening of nasolabial fold) because the lower nucleus receives contralateral input ONLY.
+    - **Contralateral lower face is ==PARALYZED==** (drooping of angle of mouth, flattening of nasolabial fold) because the lower nucleus receives contralateral input ONLY.
 - **Lower Motor Neuron (LMN) 7th Nerve Palsy**:
     - Lesion involves the facial nerve nucleus in the pons or the peripheral nerve.
-    - **Entire ipsilateral half of the face is PARALYZED** (both upper face and lower face involved; inability to wrinkle forehead + mouth drooping).
-
+    - **==Entire ipsilateral half of the face is PARALYZED*==* (both upper face and lower face involved; inability to wrinkle forehead + mouth drooping).
+![[Pasted image 20261212165456.jpg]]
 ---
 
 ## 7. Exhaustive Step-by-Step Stroke Localization
@@ -242,15 +243,16 @@ Upper Part of Nucleus                                             Lower Part of 
 
 1. **Vascular Anatomy & End Artery Status**:
     - Internal capsule is supplied by multiple arterial systems: **Lenticulostriate branches of MCA** (Charcot's artery of cerebral hemorrhage), **Recurrent artery of Heubner (branch of ACA)**, **Anterior Choroidal Artery (branch of ICA)**, and **Posterior Communicating Artery**.
-    - All these perforating vessels are **END ARTERIES** with zero collateral anastomoses.
+    - ![[Pasted image 20261212162301.png]]
+    - All these perforating vessels are **==END ARTERIES==** with zero collateral anastomoses.
 2. **Clinical Features**:
-    - **Contralateral Dense Hemiplegia** (UL Power = LL Power).
-    - **Contralateral UMN 7th Nerve Palsy** (lower face drooping).
+    - **Contralateral ==Dense== Hemiplegia** (UL Power = LL Power).
+    - **Contralateral UMN 7th Nerve Palsy** (==lower face== drooping).
     - **Contralateral Hemisensory Loss** (involvement of thalamocortical sensory projections in the posterior limb).
-    - **Contralateral Homonymous Hemianopia** (involvement of optic radiation fibers looping around the capsule).
+    - **Contralateral Homonymous Hemianopia** (involvement of ==optic radiation fibers== looping around the capsule).
 3. **The Hemorrhage Diagnostic Rule [IMPORTANT]**:
     - Individual arterial ischemic occlusions usually involve isolated limbs/sections of the internal capsule, so patients rarely show all 4 features simultaneously.
-    - **IMPORTANT**: If a patient presents with **ALL 4 CLASSICAL FEATURES** of an internal capsule stroke simultaneously, the etiology is **HEMORRHAGIC STROKE** (or a space-occupying hematoma/mass compressing the entire capsule).
+    - **IMPORTANT**: If a patient presents with **ALL 4 CLASSICAL FEATURES** of an internal capsule stroke simultaneously, the etiology is **==HEMORRHAGIC STROKE==** (or a space-occupying hematoma/mass compressing the entire capsule).
 
 ---
 
@@ -258,29 +260,30 @@ Upper Part of Nucleus                                             Lower Part of 
 
 1. **Anterior Cerebral Artery (ACA) Cortical Infarct**:
     - Involves the medial surface of the motor cortex (leg area).
-    - Produces **Crural Dominant Hemiplegia** (Lower Limb weakness significantly greater than Upper Limb; monoplegia of lower limb).
+    - Produces **==Crural Dominant Hemiplegia==** (Lower Limb weakness significantly greater than Upper Limb; monoplegia of lower limb).
+![[Pasted image 20261212162513.jpg]]
 2. **Middle Cerebral Artery (MCA) Cortical Infarct**:
     - Involves the lateral surface of the motor cortex (face and arm areas).
-    - Produces **Brachial Dominant Hemiplegia** (Upper Limb and Face weakness significantly greater than Lower Limb).
+    - Produces **==Brachial== Dominant Hemiplegia** (Upper Limb and Face weakness significantly greater than Lower Limb).
 3. **Pathognomonic Cortical Signs**:
-    - **Aphasia**: Occurs in **Dominant Hemisphere** (Left hemisphere in >95% of individuals) lesions.
-        - _Superior Division MCA Infarct_: **Broca's Expressive Aphasia** (non-fluent speech, preserved comprehension).
-        - _Inferior Division MCA Infarct_: **Wernicke's Receptive Aphasia** (fluent paraphasic speech, impaired comprehension).
-        - _Main MCA Stem Infarct_: **Global Aphasia**.
-    - **Apraxia**: Inability to execute previously learned skilled motor tasks, characteristic of non-dominant parietal/frontal cortical lesions.
+    - **Aphasia**: Occurs in **==Dominant== Hemisphere** (Left hemisphere in >95% of individuals) lesions.
+        - _Superior Division MCA Infarct_: **==Broca=='s Expressive Aphasia** (non-fluent speech, preserved comprehension).
+        - _Inferior Division MCA Infarct_: **==Wernicke=='s Receptive Aphasia** (fluent paraphasic speech, impaired comprehension).
+        - _Main MCA Stem Infarct_: **==Global== Aphasia**.
+    - **Apraxia**: Inability to execute previously learned skilled motor tasks, characteristic of ==non-dominant== parietal/frontal cortical lesions.
     - **Seizures [IMPORTANT]**: Presence of a seizure at onset or during history **DEFINITIVELY LOCALIZES THE LESION TO THE CORTEX**. The ischemic/necrotic border zone acts as an irritable epileptogenic focus.
-    - **Hemi-Neglect (Spatial Agnosia)**: Pathognomonic sign of **Non-Dominant (Right) Parietal Lobe Infarct**. The patient denies ownership of the left side of their body and turns their head persistently to the right.
+    - **Hemi-Neglect (Spatial Agnosia)**: Pathognomonic sign of **==Non-Dominant (Right) Parietal Lobe Infarct==**. The patient denies ownership of the left side of their body and turns their head persistently to the right.
 4. **Internal Carotid Artery (ICA) Occlusion**:
-    - Produces complete MCA + ACA territory deficits (global aphasia, dense hemiplegia, hemisensory loss) PLUS **Ipsilateral Monocular Blindness / Amaurosis Fugax** (due to occlusion of the **Ophthalmic Artery**, the first intra-cranial branch of ICA).
-5. **Unpaired Anterior Cerebral Artery (ACA) Thrombosis**:
+    - Produces complete MCA + ACA territory deficits (global aphasia, dense hemiplegia, hemisensory loss) PLUS **==Ipsilateral Monocular Blindness / Amaurosis Fugax==** (due to occlusion of the **Ophthalmic Artery**, the first intra-cranial branch of ICA).
+5. **==Unpaired Anterior Cerebral Artery (ACA) Thrombosis==**:
     - Anatomical variant where a single dominant ACA supplies both medial cortical hemispheres via the anterior communicating artery.
-    - Occlusion of an unpaired ACA produces **PARAPLEGIA** (bilateral lower limb weakness mimicking a spinal cord lesion).
+    - Occlusion of an unpaired ACA produces **==PARAPLEGIA==** (bilateral lower limb weakness mimicking a spinal cord lesion).
 
 ---
 
 ### C. Subcortical Stroke
 
-- Occurs in **Watershed / Borderzone Territories** between major arterial supply zones (ACA-MCA or MCA-PCA) during episodes of systemic severe hypotension or multi-infarct states.
+- Occurs in **Watershed / Borderzone Territories** between major arterial supply zones (ACA-MCA or MCA-PCA) during episodes of ==systemic severe hypotension or multi-infarct states.==
 - Clinically produces partial motor deficits without cortical signs (no aphasia, no seizures) and without capsular density; confirmed on MRI.
 
 ---
@@ -297,14 +300,14 @@ Upper Part of Nucleus                                             Lower Part of 
 Ipsilateral CN 3 Ophthalmoplegia                                 Contralateral Hemiplegia
 • Ptosis, Mydriasis, Down-and-Out Eye                            • Upper Limb & Lower Limb Weakness
 ```
-
+![[HEDl9HpWwAAVpz6.webp]]
 - **Weber Syndrome** (Ventral Midbrain Infarct):
     - **Ipsilateral 3rd Nerve Palsy**: Ptosis, dilated non-reactive pupil, eye fixed in "down and out" position.
     - **Contralateral Hemiplegia**: Involves the corticospinal tract in the cerebral peduncle.
 - **Other Midbrain Syndromes**:
-    - _Claude / Benedict Syndromes_: Involvement of **Red Nucleus** → produces **Ipsilateral CN 3 palsy + Contralateral Coarse Intention Tremors / Ataxia**.
-    - _Hemi-Parkinsonism_: Involvement of **Substantia Nigra** → produces unilateral rigidity and resting tremors.
-    - _Parinaud Syndrome (Dorsal Midbrain / Tectal Lesion)_: Involves pre-tectal area → produces **Upgaze Palsy**, pupil dilation, light-near dissociation, and **Convergence-Retraction Nystagmus (Kestenbaum Sign / Koerber-Salus Sign)**.
+    - _Claude / Benedict Syndromes_: Involvement of **==Red Nucleus==** → produces **Ipsilateral CN 3 palsy + Contralateral ==Coarse Intention Tremors / Ataxia*==*.
+    - _==Hemi-Parkinsonism==_: Involvement of **==Substantia== Nigra** → produces unilateral rigidity and resting tremors.
+    - _==Parinaud Syndrome== (Dorsal Midbrain / Tectal Lesion)_: Involves pre-tectal area → produces **Upgaze Palsy**, pupil dilation, light-near dissociation, and **==Convergence-Retraction Nystagmus (Kestenbaum Sign / Koerber-Salus Sign)==**.
 
 ---
 
@@ -320,9 +323,9 @@ Ipsilateral LMN 7th Nerve Palsy                                  Contralateral H
 • ± Ipsilateral CN 6 Palsy (Lateral rectus)
 ```
 
-- **Millard-Gubler Syndrome** (Ventral Pontine Infarct):
+- **==Millard-Gubler Syndrome==** (Ventral Pontine Infarct):
     - **Ipsilateral LMN 7th Nerve Palsy**: Entire half of the face is paralyzed (inability to wrinkle forehead + mouth drooping).
-    - **Ipsilateral 6th Nerve Palsy**: Paralysis of lateral rectus muscle (eye cannot abduct).
+    - **Ipsilateral 6th Nerve Palsy**: Paralysis of lateral rectus muscle (==eye cannot abduct==).
     - **Contralateral Hemiplegia**: Corticospinal tract involvement in basis pontis.
 - **Pontine Hemorrhage Triad**:
     1. **Pinpoint Pupils** (loss of descending sympathetic fibers / bilateral Horner's).
@@ -346,38 +349,40 @@ Medial Medullary (Dejerine) — 4 M's                              Lateral Medul
                                                                  • NO MOTOR WEAKNESS (Plantar Flexor!)
 ```
 
-- **Medial Medullary Syndrome (Dejerine Syndrome) — The 4 M's Rule**:
+- **==Medial Medullary Syndrome (Dejerine Syndrome)== — The 4 M's Rule**:
     1. **M**otor Pathway (Corticospinal Tract) → **Contralateral Hemiplegia**.
     2. **M**otor Cranial Nerve (CN 12 Nucleus) → **Ipsilateral LMN 12th Nerve Palsy** (tongue atrophy, fasciculations, and deviation TOWARD the side of lesion).
-    3. **M**edial Longitudinal Fasciculus (MLF) → **Internuclear Ophthalmoplegia (INO)** (failure of ipsilateral eye adduction on horizontal gaze + horizontal nystagmus in contralateral abducting eye; classic lesion in Multiple Sclerosis).
-    4. **M**edial Lemniscus → **Contralateral Loss of Posterior Column Sensations** (vibration and joint position sense lost; pain and temperature preserved).
+    3. **M**edial Longitudinal Fasciculus (MLF) → **==Internuclear Ophthalmoplegia (INO)==** (failure of ipsilateral eye adduction on horizontal gaze + horizontal nystagmus in contralateral abducting eye; classic lesion in `Multiple Sclerosis`).
+    4. **M**edial Lemniscus → **==Contralateral Loss of Posterior Column Sensations==** (proprioception) (vibration and joint position sense lost; pain and temperature preserved).
 
 ---
 
-- **Lateral Medullary Syndrome (Wallenberg Syndrome) — The 4 S's Rule [IMPORTANT]**:
+- **==Lateral Medullary Syndrome (Wallenberg Syndrome)== — The 4 S's Rule [IMPORTANT]**:
     
-    1. **S**pinothalamic Tract → **Contralateral Loss of Pain & Temperature on Body**.
-    2. **S**pinal Tract & Nucleus of Trigeminus (CN 5) → **Ipsilateral Loss of Pain & Temperature on Face**.
+    1. **S**pinothalamic Tract → **==Contralateral Loss of Pain & Temperature== on Body**.
+    2. **S**pinal Tract & Nucleus of Trigeminus (CN 5) → **==Ipsilateral== Loss of Pain & Temperature on ==Face==**.
         - _Crossed Sensory Loss_: Ipsilateral face + Contralateral body loss of pain/temp is pathognomonic of lateral medullary stroke.
-        - _Dissociative Sensory Loss_: Pain and temperature are lost, while posterior column sensations (vibration/proprioception) are completely preserved.
-    3. **S**ympathetic Tract → **Ipsilateral Horner's Syndrome** (Partial Ptosis, Miosis, Anhidrosis, Loss of Ciliospinal Reflex, Mild Enophthalmos).
-    4. **S**pinocerebellar Tract → **Ipsilateral Cerebellar Ataxia**.
+        - _==Dissociative Sensory Loss==_ (mainly seen in syringomyelia ): Pain and temperature are lost, while posterior column sensations (vibration/proprioception) are completely preserved.
+    3. **S**ympathetic Tract → **Ipsilateral ==Horner's Syndrome==** (Partial Ptosis, Miosis, Anhidrosis, Loss of Ciliospinal Reflex, Mild Enophthalmos).
+    4. **S**pinocerebellar Tract → **Ipsilateral Cerebellar ==Ataxia==**.
     
     - **Additional Manifestations**: Involvement of Nucleus Ambiguus (CN 9, 10, 11) → dysphagia, hoarseness of voice, nasal regurgitation, loss of gag reflex.
-    - **Pathognomonic History Symptom**: **PERSISTENT HICCUPS** (irritation of NTS / nucleus ambiguous).
+    - **Pathognomonic History Symptom**: **==PERSISTENT HICCUPS==** (irritation of **NTS / nucleus ambiguous**).
     - **Vascular Etiology**: Caused by occlusion of the **Vertebral Artery** (most common cause in current medical literature) or the **Posterior Inferior Cerebellar Artery (PICA)**.
-    - **THE CRITICAL UNIQUE FEATURE OF WALLENBERG SYNDROME [IMPORTANT]**: **The corticospinal tract is NOT involved**. There is **NO MOTOR WEAKNESS**, and **BOTH PLANTAR RESPONSES ARE FLEXOR**.
+     ![[Pasted image 20261212171405.jpg]]
+    - **THE CRITICAL UNIQUE FEATURE OF WALLENBERG SYNDROME [IMPORTANT]**: 
+    - **The corticospinal tract is ==NOT== involved**. There is **==NO MOTOR WEAKNESS==**, and **==BOTH PLANTAR RESPONSES ARE FLEXOR==**.
 
 ---
 
 ### E. Spinal Cord Stroke
 
-- Requires a lesion in the cervical cord **above C4 level**.
-- Pure arterial stroke is rare because the **Anterior Spinal Artery** supplies the anterior 2/3 of the cord (producing quadriplegia/paraplegia).
-- **Brown-Séquard Syndrome** (Hemi-section of cord, usually traumatic/stab injury):
+- Requires a lesion in the cervical cord **==above C4 level==**.
+- Pure arterial stroke is rare because the **Anterior Spinal Artery** supplies the ==anterior 2/3 of the cord== (producing quadriplegia/paraplegia).
+- **Brown-Séquard Syndrome** (Hemi-section of cord, usually ==traumatic/stab injury==):
     - _Ipsilateral_: Motor hemiplegia + Posterior column sensory loss (proprioception/vibration) below lesion.
     - _Contralateral_: Loss of pain and temperature sensation starting 1–2 segments below lesion.
-
+![[Pasted image 20261212171954.png]]
 ---
 
 ## 8. Master Summary Matrix of Stroke Localization
@@ -439,7 +444,7 @@ Medial Medullary (Dejerine) — 4 M's                              Lateral Medul
 > [!abstract] **Dr. Archith Boloor Explanation**
 > 
 > - **Lacunar Infarct Concept**: Small vessel hyaline lipohyalinosis occluding deep penetrating arterioles produces small localized infarcts (`<15 mm`).
-> - **Dysarthria-Clumsy Hand Syndrome**: Classical lacunar syndrome localized to the **Basis Pontis** or the **Posterior Limb of Internal Capsule**. The patient exhibits facial weakness, prominent dysarthria, and hand clumsiness without dense hemiplegia or sensory loss.
+> - **Dysarthria-Clumsy Hand Syndrome**: Classical ==lacunar syndrome== localized to the **==Basis Pontis==** or the **==Posterior Limb of Internal Capsule==**. The patient exhibits facial weakness, prominent dysarthria, and hand clumsiness without dense hemiplegia or sensory loss.
 
 ---
 
@@ -455,7 +460,7 @@ Medial Medullary (Dejerine) — 4 M's                              Lateral Medul
 > 
 > - **Obsolete Terminology**: Terms like RIND (Reversible Ischemic Neurological Deficit) and "stroke in evolution" are clinically obsolete.
 > - **Traditional TIA Definition**: Focal neurological deficit lasting `<24 hours`.
-> - **Revised Tissue-Based TIA Definition (Current Standard)**: Transient episode of neurological dysfunction caused by focal brain, spinal cord, or retinal ischemia **lasting <1 hour**, AND **WITHOUT EVIDENCE OF ACUTE INFARCTION ON IMAGING (MRI)**.
+> - **Revised Tissue-Based TIA Definition (Current Standard)**: Transient episode of neurological dysfunction caused by focal brain, spinal cord, or retinal ischemia **lasting ==<1 hour==**, AND **==WITHOUT EVIDENCE OF ACUTE INFARCTION ON IMAGING (MRI)==**.
 > - _Critical Rule_: If diffusion-weighted MRI shows a tissue infarct, it is classified as **STROKE**, even if the clinical deficit resolved completely within 1 hour.
 
 ---
@@ -470,8 +475,8 @@ Medial Medullary (Dejerine) — 4 M's                              Lateral Medul
 
 > [!abstract] **Dr. Archith Boloor Protocol Explanation**
 > 
-> - **Gold Standard Test**: **Diffusion-Weighted MRI (DW-MRI)** (detects hyperacute ischemia within minutes).
-> - **Role of Non-Contrast CT (NCCT Brain)**: Performed rapidly within 5 minutes of arrival **NOT to visualize ischemia, but strictly to RULE OUT HEMORRHAGE**. Ischemic changes take 6 to 8 hours to appear on a plain CT.
+> - **Gold Standard Test**: **==Diffusion-Weighted MRI (DW-MRI)==** (detects hyperacute ischemia within minutes).
+> - **Role of Non-Contrast CT (NCCT Brain)**: Performed rapidly within 5 minutes of arrival **NOT to visualize ischemia, but strictly to ==RULE OUT HEMORRHAGE==**. Ischemic changes take 6 to 8 hours to appear on a plain CT.
 > - **Golden Hour Window**: Recombinant Tissue Plasminogen Activator (**rTPA**) thrombolysis must be initiated within **3 to 4.5 hours** of stroke onset. Excluding intracranial hemorrhage on plain CT immediately clears the path for intravenous thrombolysis.
 
 ---
@@ -490,7 +495,7 @@ Medial Medullary (Dejerine) — 4 M's                              Lateral Medul
 > 
 > - **Reactionary Hypertension**: Elevated BP is a compensatory mechanism to drive cerebral perfusion pressure across collateral vessels supplying the **ischemic penumbra**. Aggressively lowering BP collapses penumbral perfusion and converts viable tissue into permanent infarction.
 > - **Thrombolysis Cut-off**: BP must be reduced below **185/110 mmHg ONLY if thrombolysis with rTPA is actively planned** (to prevent hemorrhagic transformation).
-> - **Absolute Indications for Immediate BP Lowering**: Active Intracerebral Hemorrhage, Aortic Dissection, Acute Renal Failure, or Acute Pulmonary Edema.
+> ==- **Absolute Indications for Immediate BP Lowering**: Active Intracerebral Hemorrhage, Aortic Dissection, Acute Renal Failure, or Acute Pulmonary Edema.==
 
 ---
 
@@ -504,8 +509,8 @@ Medial Medullary (Dejerine) — 4 M's                              Lateral Medul
 
 > [!abstract] **Dr. Archith Boloor Clinical Pearl**
 > 
-> - **Below-Knee Amputation**: Stroke the skin over the amputation stump and observe for contraction of the **Tensor Fasciae Latae** muscle.
-> - **Above-Knee Amputation**: Use upper limb Babinski equivalents: **Hoffmann's Sign** (flicking the distal phalanx of the middle finger produces flexion of thumb and index finger) or **Tromner's Sign**.
+> - **Below-Knee Amputation**: Stroke the skin over the amputation stump and observe for contraction of the **==Tensor Fasciae Latae==** muscle.
+> - **Above-Knee Amputation**: Use upper limb Babinski equivalents: **==Hoffmann's Sign==** (flicking the distal phalanx of the middle finger produces flexion of thumb and index finger) or **==Tromner's Sign==**.
 
 ---
 

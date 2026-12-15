@@ -226,7 +226,7 @@ Normal Catacrotic Waveform                                     Abnormal Waveform
   ├─ Dicrotic Notch (A2 Aortic Valve Closure)                    ├─ Anacrotic Pulse (Notched rising limb)
   └─ Dicrotic Wave (Diastolic)                                   └─ Pulsus Parvus et Tardus (Small, slow rise)
 ```
-
+![[image.jpg]]
 1. **Normal Catacrotic Pulse**: Smooth upstroke (percussion wave), tidal wave, dicrotic notch (representing closure of aortic valve A2), and dicrotic wave.
 2. **Pulses Bisferiens**: **Two prominent peaks in SYSTOLE**. Seen in **Severe Aortic Regurgitation (AR)**, Combined AR + AS, and **Hypertrophic Obstructive Cardiomyopathy (HOCM / HCMP)**.
 3. **Dicrotic Pulse**: **Two peaks — ONE in SYSTOLE, ONE in DIASTOLE**. Seen in **Hypovolemic Shock**, Septic Shock, Febrile States (**Typhoid Fever**).
@@ -288,13 +288,14 @@ Normal Catacrotic Waveform                                     Abnormal Waveform
 - **Abnormal Patterns & Etiologies**:
     1. **Purely Thoracic Breathing**: Diaphragmatic paralysis, Massive Ascites, Peritonitis.
     2. **Purely Abdominal Breathing**: Intercostal muscle paralysis.
-    3. **Hyperventilation / Kussmaul's Breathing**: Increased rate AND depth of breathing. Pathognomonic for **Metabolic Acidosis** (**Diabetic Ketoacidosis - DKA** with fruity acetone breath; **Uremic Acidosis** with uremic fetor; Lactic acidosis). Represents compensatory respiratory alkalosis blowing off CO₂.
+    3. **Hyperventilation / Kussmaul's Breathing**: Increased ==rate== AND ==depth== of breathing.
+        Pathognomonic for **Metabolic Acidosis** (**Diabetic Ketoacidosis - DKA** with fruity acetone breath; **Uremic Acidosis** with uremic fetor; Lactic acidosis). Represents compensatory respiratory alkalosis blowing off CO₂.
     4. **Cheyne-Stokes Breathing**: Waxing and waning pattern (hyperpnea alternating with hypopnea/apnea). Seen in Heart Failure, Raised ICP, Brainstem Stroke.
     5. **Biot's Breathing**: Totally unpredictable, irregular, chaotic breathing with random apneas. Pathognomonic for **Raised ICP / Brainstem (Medullary) Damage**. Part of Cushing's Triad.
     6. **Bradypnea (`<12 cycles/min`)**:
-        - **Opioid Overdose**: Causes central medullary respiratory depression. **Emergency Treatment**: **IV Naloxone 400 μg start dose**.
+        - **Opioid Overdose**: Causes central medullary respiratory depression. **Emergency Treatment**: **IV ==Naloxone== 400 μg start dose**.
         - **Other Causes**: Hypothyroidism (low BMR), Raised ICP, Brainstem compression, Myasthenia Gravis crisis, Cobra/Krait envenomation, COPD / Emphysema (ineffective elastic recoil → CO₂ retention → Type 2 Respiratory Failure), Multiple rib fractures / Flail chest.
-
+![[Pasted image 20261213110946.jpg]]
 ---
 
 ### D. Temperature Protocol
@@ -305,8 +306,8 @@ Normal Catacrotic Waveform                                     Abnormal Waveform
     - **Axillary**: **ADD 1 °F (or 1 °C)** to axillary reading to obtain body temperature.
     - **Rectal**: **ADD 2 °F (or 2 °C)** to oral baseline.
 - **Fever vs. Hyperthermia**:
-    - **Fever**: Body temperature elevation in conjunction with an elevated **hypothalamic thermostat set-point**.
-    - **Hyperthermia**: Temperature elevation **WITHOUT change in hypothalamic set-point** (uncontrolled heat gain/production). Causes: Heat stroke, Malignant hyperthermia, Neuroleptic Malignant Syndrome (NMS).
+    - **Fever**: Body temperature elevation beyond the normal range in conjunction with an elevated **==hypothalamic thermostat set-point==**.
+    - **Hyperthermia**: Temperature elevation **==WITHOUT change in hypothalamic set-point==** (uncontrolled heat gain/production). Causes: Heat stroke, Malignant hyperthermia, Neuroleptic Malignant Syndrome (NMS).
 
 ---
 
@@ -330,10 +331,10 @@ Continuous Fever                     Remittent Fever                      Interm
     - _Benign Tertian (Every 48 hours)_: _Plasmodium vivax_, _Plasmodium ovale_.
     - _Malignant Tertian_: _Plasmodium falciparum_.
     - _Quartan (Every 72 hours)_: _Plasmodium malariae_.
-4. **Pel-Ebstein Fever**: Alternating 3 to 4 days of fever followed by ~1 week afebrile period. Pathognomonic for **Hodgkin's Lymphoma**.
-5. **Saddleback Fever**: High fever spike → afebrile period → second fever spike. Pathognomonic for **Dengue Fever**(Breakbone fever).
+4. **Pel-Ebstein Fever**: Alternating 3 to 4 days of fever followed by ~1 week afebrile period. Pathognomonic for **==Hodgkin's Lymphoma==**.
+5. **Saddleback Fever**: High fever spike → afebrile period → second fever spike. Pathognomonic for **==Dengue Fever==**(Breakbone fever).
 6. **Step-Ladder Fever**: Stepwise daily temperature rise accompanied by relative bradycardia (Faggot sign), rose spots, and pea-soup diarrhea. Pathognomonic for **Typhoid Fever** (_Salmonella typhi_).
-
+![[image 1.jpg]]
 ---
 
 ## 4. Head-to-Toe Examination & Organ-Specific Markers
@@ -350,19 +351,19 @@ Pallor                            Icterus / Jaundice                Conjunctival
 • Inspect while looking UP        • Inspect while looking DOWN      • Leptospirosis, Dengue, Polycythemia
 ```
 
-- **Alopecia**: Non-scarring alopecia in SLE, Thallium poisoning/overdose, Syphilis, Male pattern baldness (associated with high testosterone and increased risk of atherosclerotic CAD).
+- **Alopecia**: Non-scarring alopecia in SLE, Thallium poisoning/overdose, Syphilis, Male pattern baldness (associated with ==high testosterone== and ==increased risk of atherosclerotic CAD==).
 - **Pallor Assessment**:
     - **Best Site**: **Lower Palpebral Conjunctiva** (ask patient to look up, pull lower eyelid down to inspect red mucosal vessels).
     - _Other Sites_: Dorsum of tongue, palms, nails, skin.
-    - _Pallor WITHOUT Anemia_: Hypovolemic shock (poor perfusion), Albinism, Secondary Adrenal Insufficiency (loss of POMC/ACTH/MSH → **Alabaster pale skin**), Hypothyroidism.
+    - _Pallor ==WITHOUT== Anemia_: Hypovolemic shock (poor perfusion), Albinism, Secondary Adrenal Insufficiency (loss of POMC/ACTH/MSH → **==Alabaster pale skin*==*), ==Hypothyroidism==.
 - **Icterus / Jaundice Assessment**:
-    - **Best Site**: **Bulbar Scleral Conjunctiva** (ask patient to look down, lift upper eyelid to inspect unexposed sclera under natural light).
+    - **Best Site**: **==Bulbar Scleral== Conjunctiva** (ask patient to look down, lift upper eyelid to inspect unexposed sclera under natural light).
     - _Why unexposed sclera?_ UV radiation degrades bilirubin in exposed sclera (phototherapy principle).
     - _Faint Lemon-Yellow Icterus_: Hemolytic Jaundice.
     - _Deep Yellow-Greenish Icterus_: Obstructive Jaundice (associated with dark urine, clay-colored pale stools, pruritus/scratch marks, xanthelasma).
-    - _Caroteneemia_: Yellow skin, but **Sclera is SPARED** (excess beta-carotene).
+    - ==_Caroteneemia_==: Yellow skin, but **Sclera is SPARED** (excess beta-carotene).
 - **Exophthalmos / Proptosis**: Prominent lower corneal limbus visible. Pathognomonic for **Graves' Disease**(Thyrotoxicosis).
-- **Conjunctival Suffusion / Injection**: Red, congested conjunctiva. Pathognomonic sign of **Leptospirosis**; also seen in Dengue, Polycythemia vera, Conjunctivitis.
+- **Conjunctival Suffusion / Injection**: Red, congested conjunctiva. Pathognomonic sign of **==Leptospirosis==**; also seen in Dengue, Polycythemia vera, Conjunctivitis.
 
 ---
 
@@ -372,6 +373,8 @@ Pallor                            Icterus / Jaundice                Conjunctival
     - Dorsum of tongue: Pallor.
     - Ventral surface of tongue / frenulum: Icterus.
     - Margins & under-surface of tongue / oral mucosa: **Central Cyanosis**.
+
+![[Pasted image 20261213113719.jpg]]
 - **Central vs. Peripheral Cyanosis**:
 
 |Parameter|Central Cyanosis|Peripheral Cyanosis|
@@ -387,8 +390,8 @@ Pallor                            Icterus / Jaundice                Conjunctival
 > In severe anemia (`Hemoglobin <5 g/dL`), **Cyanosis CANNOT manifest** even if the patient is severely hypoxic! Cyanosis requires an absolute concentration of at least **4 g/dL of reduced (deoxygenated) hemoglobin**. If total hemoglobin is `<5 g/dL`, the patient will succumb to hypoxia before generating 4 g/dL of reduced hemoglobin.
 
 - **Oral Thrush / Candidiasis Scraping Rule**:
-    - Oral Candidiasis forms a white pseudomembrane on the tongue/mucosa in patients using Inhaled Corticosteroids (ICS) without post-inhalation mouth gargling.
-    - **Rule**: Candidal pseudomembranes **CAN be scraped off** with a tongue depressor (leaving a raw, bleeding surface). Diphtheritic and streptococcal pseudomembranes **CANNOT be scraped off**.
+    - Oral Candidiasis forms a white pseudomembrane on the tongue/mucosa in patients using Inhaled Corticosteroids (ICS) ==without post-inhalation mouth gargling.==
+    - **Rule**: Candidal pseudomembranes **==CAN be scraped off==** with a tongue depressor (leaving a raw, bleeding surface). Diphtheritic and streptococcal pseudomembranes **CANNOT be scraped off**.
 
 ---
 
@@ -403,14 +406,14 @@ Hepatic Facies                     COPD Facies                        Hypomimia 
 • Temporal hollowing               • Pink Puffers (Pursed-lip)        • Parkinson's Disease
 • Pinched nose, Parotid enlargement• Blue Bloaters (Cyanotic/Edema)   • Scleroderma, Pellagra
 ```
-
+![[Pasted image 20261213114525.jpg]]
 1. **Hepatic Facies**: Temporal hollowing, pinched nose, bilateral parotid gland enlargement, spider nevi, fetor hepaticus (Cirrhosis).
 2. **Cushingoid Facies**: Moon face, buffalo hump, facial hirsutism, acne, purple abdominal striae, central obesity with thin limbs.
-3. **COPD / Emphysema Facies**: **Pursed-lip breathing**, pink puffers (lean, muscle wasting, low BMI). Blue bloaters = Chronic bronchitis (cyanotic, bloated, cor pulmonale, edema).
+3. **COPD / Emphysema Facies**: **Pursed-lip breathing**, ==pink puffers== (lean, muscle wasting, low BMI). ==Blue bloaters== = Chronic bronchitis (cyanotic, bloated, cor pulmonale, edema).
 4. **Mitral Facies**: Malar flush with telangiectasia + central cyanosis over cheeks (Severe Mitral Stenosis).
 5. **Hypomimia / Mask-like Facies**: **Parkinson's Disease**, Scleroderma (microstomia), Bilateral Facial Nerve Palsy, Pellagra (Niacin deficiency with 3Ds: Dermatitis, Diarrhea, Dementia), Botox overdose.
 6. **Thalassemic / Chipmunk Facies**: Frontal bossing, prominent malar bones, depressed nasal bridge, misaligned teeth (Thalassemia Major due to extramedullary hematopoiesis).
-7. **Elfin Facies**: Low-set ears, broad forehead, depressed nasal bridge, short stature. Pathognomonic for **Williams Syndrome** (associated with Supravalvular Aortic Stenosis & Hypercalcemia).
+7. **Elfin Facies**: Low-set ears, broad forehead, depressed nasal bridge, short stature. Pathognomonic for **==Williams Syndrome==** (associated with Supravalvular Aortic Stenosis & Hypercalcemia).
 8. **Frank's Sign**: Diagonal earlobe crease indicating increased risk of Coronary Artery Disease / Atherosclerosis.
 
 ---
@@ -418,9 +421,9 @@ Hepatic Facies                     COPD Facies                        Hypomimia 
 ### D. Neck Examination & Lymph Node Levels
 
 - **JVP vs. Carotid Distinction**:
-    - _JVP_: Lateral to sternocleidomastoid, double inward descent (x, y), non-palpable, easily compressible, drops with inspiration (normal).
-    - _Carotid_: Medial to sternocleidomastoid, single outward pulse, strongly palpable, non-compressible.
-    - _Kussmaul's Sign_: Paradoxical rise of JVP during inspiration (Constrictive Pericarditis, Restrictive Cardiomyopathy, Right Ventricular Infarction).
+    - _JVP_: ==Lateral== to sternocleidomastoid, double inward descent (x, y), non-palpable, easily compressible, drops with inspiration (normal).
+    - _Carotid_: ==Medial== to sternocleidomastoid, single outward pulse, strongly palpable, non-compressible.
+    - _Kussmaul's Sign_: Paradoxical rise of ==JVP during inspiration== (Constrictive Pericarditis, Restrictive Cardiomyopathy, Right Ventricular Infarction).
 - **Cervical Lymph Node Levels**:
     - Level 1a (Submental), Level 1b (Submandibular).
     - Level 2a/2b (Upper Jugular / Jugulodigastric).
@@ -429,7 +432,7 @@ Hepatic Facies                     COPD Facies                        Hypomimia 
     - Supraclavicular (**Virchow's Node** on left = Trousseau's Sign / GI Malignancy).
     - Scalene nodes (between two heads of sternocleidomastoid).
     - _Position_: Examiner stands **BEHIND the patient**.
-
+![[Pasted image 20261213121034.jpg]]
 ---
 
 ### E. Cutaneous, Nail & Peripheral Markers
@@ -447,17 +450,17 @@ Koilonychia                        Terry's Nails                      Lindsay's 
 1. **Koilonychia**: Spoon-shaped concave nails (Iron Deficiency Anemia).
 2. **Platonychia**: Flat nails (Early Iron Deficiency).
 3. **Terry's Nails**: Proximal 2/3 white, distal 1/3 pink/red (Cirrhosis / Hypoalbuminemia).
-4. **Lindsay's Nails**: Half-and-half nails — 50% proximal white, 50% distal red/brown (Chronic Kidney Disease - CKD).
+4. **==Lindsay=='s Nails**: Half-and-half nails — 50% proximal white, 50% distal red/brown (Chronic Kidney Disease - CKD).
 5. **Muehrcke's Lines**: Transverse white bands parallel to lunula (Severe Hypoalbuminemia).
 6. **Nicotine Staining**: Yellowish-brown staining of index/middle finger nails in smokers (nail growth = `1 mm per week`).
-7. **Knuckle Hyperpigmentation & Strawberry Tongue**: Vitamin B12 Deficiency (Megaloblastic Anemia).
-8. **Leg Ulcers**: Medial malleolus ulcer in Sickle Cell Anemia, Thalassemia, Hereditary Spherocytosis, Chronic Venous Insufficiency / Varicose Veins, Buerger's Disease.
+7. **Knuckle Hyperpigmentation & Strawberry Tongue**: Vitamin B12 Deficiency (==Megaloblastic== Anemia).
+8. **Leg Ulcers**: Medial malleolus ulcer in ==Sickle Cell Anemia==, Thalassemia, Hereditary Spherocytosis, Chronic Venous Insufficiency / Varicose Veins, Buerger's Disease.
 
 ---
 
 ### F. Clubbing (Hypertrophic Osteoarthropathy)
 
-- **Definition**: Distal bulbous enlargement of fingers/toes characterized by obliteration of the hyponychial / Lovibond angle (`normal ≤170°`, clubbing `>180°`) and loss of the Shamrock diamond space.
+- **Definition**: Distal bulbous enlargement of fingers/toes characterized by ==obliteration of the hyponychial / Lovibond angle (`normal ≤170°==`, clubbing `>180°`) and loss of the Shamrock diamond space.
 - **4 Grades of Clubbing**:
     - **Grade 1**: Obliteration of Lovibond angle & increased nail bed fluctuation.
     - **Grade 2**: Increased anteroposterior / longitudinal curvature of nail (Parrot-beak nail).
@@ -482,9 +485,9 @@ Koilonychia                        Terry's Nails                      Lindsay's 
 1. Bilateral Parotid Gland Enlargement.
 2. **Spider Nevi / Angioma**: Central arteriole with radiating capillary legs in superior vena cava distribution. **>5 spider nevi is pathological** (hyperestrogenemia).
 3. Palmar Erythema (hyperestrogenemia & nitric oxide vasodilation).
-4. Leukonychia / Terry's Nails (hypoalbuminemia).
+4. Leukonychia / Terry's Nails (==hypoalbuminemia==).
 5. Gynecomastia & Testicular Atrophy in males (conversion of DHEA to estrogen by peripheral aromatase).
-6. Dupuytren's Contracture (palmar fascia fibrosis affecting ring/little fingers).
+6. Dupuytren's Contracture (==palmar fascia fibrosis== affecting ring/little fingers).
 7. Asterixis / Flapping Tremors (Hepatic Encephalopathy).
 
 ---
@@ -494,10 +497,10 @@ Koilonychia                        Terry's Nails                      Lindsay's 
 - **Site**: Pedal edema over medial malleolus / tibia shin in ambulatory patients; Sacral edema over sacrum in bedridden patients.
 - **Technique**: Apply firm thumb pressure over bony prominence for **AT LEAST 30 SECONDS** with pressure sufficient to blanch the examiner's fingernail.
 - **Pitting vs. Non-Pitting**:
-    - _Pitting_: Transudative fluid displacement (Heart Failure, Nephrotic Syndrome, Cirrhosis, Malnutrition/Hypoalbuminemia).
+    - _Pitting_: ==Transudative== fluid displacement (Heart Failure, Nephrotic Syndrome, Cirrhosis, Malnutrition/Hypoalbuminemia).
     - _Non-Pitting_: Lymphatic obstruction (**Lymphedema** / Filariasis), Glycosaminoglycan deposition (**Myxedema**in Hypothyroidism), Scleroderma, Lipedema.
 - **Unilateral Lower Limb Edema**: Deep Vein Thrombosis (DVT), Cellulitis, Varicose veins, Filariasis, Trauma.
-
+- bed-ridden patient → DVT, pressure sores
 ---
 
 ### I. External Markers of Malignancy
