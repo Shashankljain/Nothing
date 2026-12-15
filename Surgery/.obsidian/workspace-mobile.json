@@ -195,12 +195,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Intestinal obstruction/Coffee-Bean Sign.md",
+                "file": "Chapters.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Coffee-Bean Sign"
+              "title": "Chapters"
             }
           }
         ],
@@ -354,7 +354,7 @@
       "bases:Create new base": false
     }
   },
-  "active": "10a2f2f23a196303",
+  "active": "1f017e15d822dfd1",
   "lastOpenFiles": [
     "Intestinal obstruction/Coffee-Bean Sign.md",
     "Intestinal obstruction/Meconium Ileus.md",
