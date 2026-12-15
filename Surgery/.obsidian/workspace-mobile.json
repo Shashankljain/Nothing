@@ -111,7 +111,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Small Bowel Obstruction.md",
+                "file": "Intestinal obstruction/Small Bowel Obstruction.md",
                 "mode": "source",
                 "source": false
               },
@@ -125,7 +125,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Acute intussusception.md",
+                "file": "Intestinal obstruction/Acute intussusception.md",
                 "mode": "source",
                 "source": false
               },
@@ -139,7 +139,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Volvulus Neonatorum.md",
+                "file": "Intestinal obstruction/Volvulus Neonatorum.md",
                 "mode": "source",
                 "source": false
               },
@@ -153,7 +153,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Postoperative Intra-Abdominal Adhesions.md",
+                "file": "Intestinal obstruction/Postoperative Intra-Abdominal Adhesions.md",
                 "mode": "source",
                 "source": false
               },
@@ -167,7 +167,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Ladd's Band.md",
+                "file": "Intestinal obstruction/Ladd's Band.md",
                 "mode": "source",
                 "source": false
               },
@@ -181,7 +181,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Meconium Ileus.md",
+                "file": "Intestinal obstruction/Meconium Ileus.md",
                 "mode": "source",
                 "source": false
               },
@@ -195,7 +195,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Coffee-Bean Sign.md",
+                "file": "Intestinal obstruction/Coffee-Bean Sign.md",
                 "mode": "source",
                 "source": false
               },
@@ -354,16 +354,16 @@
       "bases:Create new base": false
     }
   },
-  "active": "1f017e15d822dfd1",
+  "active": "10a2f2f23a196303",
   "lastOpenFiles": [
-    "Coffee-Bean Sign.md",
-    "Meconium Ileus.md",
-    "Ladd's Band.md",
-    "Postoperative Intra-Abdominal Adhesions.md",
+    "Intestinal obstruction/Coffee-Bean Sign.md",
+    "Intestinal obstruction/Meconium Ileus.md",
+    "Intestinal obstruction/Ladd's Band.md",
+    "Intestinal obstruction/Postoperative Intra-Abdominal Adhesions.md",
     "Intestinal obstruction/Sigmoid Volvulus.md",
-    "Acute intussusception.md",
-    "Volvulus Neonatorum.md",
-    "Small Bowel Obstruction.md",
+    "Intestinal obstruction/Acute intussusception.md",
+    "Intestinal obstruction/Volvulus Neonatorum.md",
+    "Intestinal obstruction/Small Bowel Obstruction.md",
     "Arterial disease/LL ischemia + TOA.md",
     "Arterial disease/Raynaud's Phenomenon.md",
     "Arterial disease/Intermittent Claudication.md",
