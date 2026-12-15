@@ -100,9 +100,9 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 > 
 > 1. **Cardiovascular System**: Right heart failure, chronic pulmonary hypertension, severe COPD leading to cor pulmonale, and restrictive cardiomyopathy. (Note: Constrictive pericarditis produces marked ascites with minimal pedal edema).
 > 2. **Hepatobiliary System**: Chronic liver disease with portal hypertension causing decompensation.
-> 3. **Renal System**: Nephrotic syndrome or Chronic Kidney Disease (CKD) with hypoalbuminemia.
-> 4. **Nutritional / Gastrointestinal**: Severe protein-energy malnutrition, Protein-Losing Enteropathy, or severe malabsorption syndrome (protein lost in stool).
-> 5. **Primary Peritoneal Causes**: Tuberculous peritonitis or peritoneal carcinomatosis.
+> 3. **Renal System**: ==Nephrotic== syndrome or ==Chronic Kidney Disease (CKD)== with hypoalbuminemia.
+> 4. **Nutritional / Gastrointestinal**: Severe protein-energy malnutrition, ==Protein-Losing Enteropathy==, or severe malabsorption syndrome (protein lost in stool).
+> 5. **Primary Peritoneal Causes**: ==Tuberculous peritonitis== or peritoneal carcinomatosis.
 
 ---
 
@@ -112,7 +112,7 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 
 > [!note] **Student [Mr. Rutwick]**
 > 
-> Nephrotic syndrome/CKD, Right heart failure, Liver cirrhosis, and Malabsorption/Malnutrition all cause combined ascites and pedal edema. **Primary peritoneal causes (Tuberculosis, Peritoneal Carcinomatosis) are EXCLUDED** because primary peritoneal pathology causes isolated ascites without pedal edema.
+> Nephrotic syndrome/CKD, Right heart failure, Liver cirrhosis, and Malabsorption/Malnutrition all cause combined ascites and pedal edema. **Primary peritoneal causes (Tuberculosis, Peritoneal Carcinomatosis) are ==EXCLUDED==** because primary peritoneal pathology causes isolated ascites without pedal edema.
 
 ---
 
@@ -122,9 +122,9 @@ _(Exhaustive line-by-line transcript-grounded study notes based on the clinical 
 
 > [!abstract] **Mentor Critical Concept & Vitamin Pearl**
 > 
-> - **Anasarca Definition**: Anasarca is NOT merely generalized skin edema. It is defined as **generalized body edema PLUS fluid accumulation in the zero-serous / third-space cavities** (pleural cavity, pericardial cavity, and peritoneal cavity).
+> - **Anasarca Definition**: Anasarca is NOT merely generalized skin edema. It is defined as **generalized body edema PLUS fluid accumulation in the ==zero-serous / third-space cavities==** (pleural cavity, pericardial cavity, and peritoneal cavity).
 > - **Major Causes of Anasarca**: Nephrotic syndrome, end-stage heart failure, decompensated liver cirrhosis, severe protein-energy malnutrition, and acute anaphylaxis.
-> - **Vitamin Deficiency Rule**: **Thiamine (Vitamin B1) Deficiency** causing **Wet Beriberi** is a critical cause of anasarca. It is extremely common in chronic alcoholics due to poor dietary intake and impaired thiamine phosphorylation. Wet beriberi responds rapidly to intravenous thiamine supplementation.
+> - **Vitamin Deficiency Rule**: **Thiamine (==Vitamin B1==) Deficiency** causing **==Wet Beriberi==** is a critical cause of anasarca. It is extremely common in chronic alcoholics due to poor dietary intake and impaired thiamine phosphorylation. Wet beriberi responds rapidly to intravenous thiamine supplementation.
 
 ---
 
@@ -159,7 +159,7 @@ Hemolytic Jaundice              Hepatocellular Jaundice         Obstructive Jaun
 
 > [!abstract] **Mentor Pathophysiological Breakdown**
 > 
-> In biliary obstruction, systemic accumulation of **bile salts** occurs. Circulating bile salts deposit in the subcutaneous tissue plane, where they **emulsify and saponify the myelin sheath of cutaneous nerve endings**. This leaves bare unmyelinated nerve endings exposed, triggering intense itching.
+> In biliary obstruction, systemic accumulation of **bile salts** occurs. Circulating bile salts deposit in the subcutaneous tissue plane, where they **==emulsify and saponify the myelin sheath of cutaneous nerve endings==**. This leaves bare unmyelinated nerve endings exposed, triggering intense itching.
 
 ---
 
@@ -188,7 +188,7 @@ Hemolytic Jaundice              Hepatocellular Jaundice         Obstructive Jaun
 > 2. **Superadded Acute Hepatitis**: Acute viral hepatitis (Hep A/E/B) or acute alcoholic hepatitis.
 > 3. **Intercurrent Tropical Infections**: Malaria, Leptospirosis, Dengue, Typhoid, or COVID-19 infection.
 > 4. **Hepatocellular Carcinoma (HCC)**: Tumor necrosis and pyrogen release can manifest as fever.
-> 5. **Cirrhosis Per Se (Aseptic Pyrexia) [IMPORTANT]**: **YES!** Patients with advanced liver cirrhosis can have a baseline elevated body temperature without active infection. This occurs because hepatic clearance and metabolism of **Tumor Necrosis Factor-alpha (TNF-α)** and circulating pyrogenic cytokines are severely impaired.
+> 5. **Cirrhosis Per Se (Aseptic Pyrexia) [IMPORTANT]**: **YES!** Patients with advanced liver cirrhosis can have a baseline elevated body temperature without active infection. This occurs because hepatic clearance and metabolism of **==Tumor Necrosis Factor-alpha (TNF-α)==** and circulating pyrogenic cytokines are severely impaired.
 
 ---
 
@@ -204,7 +204,7 @@ Hemolytic Jaundice              Hepatocellular Jaundice         Obstructive Jaun
 
 > [!abstract] **Mentor Correction & Encephalopathy Rule**
 > 
-> Reversal of the sleep-wake cycle indicates **metabolic encephalopathy**, but it is **NOT specific to hepatic encephalopathy**! It occurs in uremic encephalopathy, hypercapnic (CO₂ retention) encephalopathy, and hypoxic encephalopathy.
+> Reversal of the sleep-wake cycle indicates **metabolic encephalopathy**, but it is **NOT specific to hepatic encephalopathy**! It occurs in ==uremic encephalopathy, hypercapnic (CO₂ retention) encephalopathy, and hypoxic encephalopathy.==
 
 ---
 
@@ -225,14 +225,14 @@ Gastrointestinal Causes                Metabolic & Electrolyte                 I
 
 > [!abstract] **Exhaustive List of Precipitating Factors [IMPORTANT]**
 > 
-> 1. **Upper Gastrointestinal Bleed (Commonest Cause)**: Blood entering the gut lumen undergoes bacterial degradation, releasing a massive load of urea and ammonia into the portal circulation.
-> 2. **Constipation**: Prolonged intestinal transit time allows intestinal bacteria more time to breakdown nitrogenous substrates, increasing ammonia absorption.
-> 3. **Electrolyte Disturbances (Hypokalemia & Hyponatremia)**: Frequently caused by aggressive diuretic therapy (furosemide/spironolactone). Hypokalemia induces renal ammoniagenesis.
-> 4. **Metabolic Alkalosis**: In alkalosis, toxic free ammonia (NH₃) readily crosses the blood-brain barrier into CNS tissue, whereas ionized ammonium (NH₄⁺) cannot cross.
+> 1. **Upper Gastrointestinal Bleed (Commonest Cause)**: Blood entering the gut lumen undergoes bacterial degradation, releasing a massive load of ==urea and ammonia== into the portal circulation.
+> 2. **Constipation**: Prolonged intestinal transit time allows intestinal bacteria ==more time== to breakdown nitrogenous substrates, increasing ammonia absorption.
+> 3. **Electrolyte Disturbances (Hypokalemia & Hyponatremia)**: Frequently caused by ==aggressive diuretic therapy== (furosemide/spironolactone). Hypokalemia induces renal ammoniagenesis.
+> 4. **Metabolic Alkalosis**: In alkalosis, toxic free ammonia (NH₃) ==readily crosses the blood-brain barrier== into CNS tissue, whereas ionized ammonium (NH₄⁺) cannot cross.
 > 5. **Systemic Infections / Sepsis**: SBP, chest infections, or UTI increase systemic catabolism and cytokine release.
-> 6. **Development of Renal Failure**: Hepatorenal syndrome (HRS) or prerenal azotemia impairs nitrogenous waste excretion.
-> 7. **High Dietary Protein Intake**: Excessive protein consumption after hospital discharge increases intestinal ammonia load.
-> 8. **Large-Volume Paracentesis**: Removal of abdominal fluid without intravenous albumin replacement induces hemodynamic collapse and renal impairment.
+> 6. **Development of Renal Failure**: ==Hepatorenal syndrome (HRS)== or ==prerenal azotemia== impairs nitrogenous waste excretion.
+> 7. **High Dietary Protein Intake**: Excessive ==protein== consumption after hospital discharge increases intestinal ammonia load.
+> 8. **Large-Volume Paracentesis**: Removal of abdominal fluid ==without intravenous albumin replacement== induces hemodynamic collapse and renal impairment.
 > 9. **Exogenous Drugs**: Sedatives, tranquilizers, hypnotics, or alcohol binges.
 > 
 > **THE GOLDEN THERAPEUTIC RULE [IMPORTANT]**: You CANNOT successfully treat hepatic encephalopathy without identifying and correcting the underlying precipitating factor.
@@ -253,7 +253,7 @@ Gastrointestinal Causes                Metabolic & Electrolyte                 I
 
 ### Family & Personal History
 
-- **Family History**: No history of liver disease, jaundice, or early deaths in the family (rules out inherited metabolic liver disorders).
+- **Family History**: No history of liver disease, jaundice, or early deaths in the family (rules out ==inherited metabolic liver disorders==).
 - **Personal History**:
     - Occupation: Daily-wage laborer. Mixed diet; appetite decreased for 1 week.
     - Bowel and bladder habits normal.
@@ -271,7 +271,7 @@ Gastrointestinal Causes                Metabolic & Electrolyte                 I
 
 > [!note] **Student [Mr. Rutwick]**
 > 
-> CAGE stands for Cut down, Annoyed, Guilt, Eye-opener, used to diagnose alcohol dependence.
+> CAGE stands for Cut down, Annoyed, Guilt, Eye-opener, used to diagnose ==alcohol dependence.==
 
 > [!abstract] **Mentor Critical Distinction**
 > 
