@@ -377,12 +377,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Newborn care/Contraindications of Bag and Mask Ventilation.md",
+                "file": "Chapters.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Contraindications of Bag and Mask Ventilation"
+              "title": "Chapters"
             }
           }
         ],
@@ -482,7 +482,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Newborn care/Contraindications of Bag and Mask Ventilation.md",
+            "file": "Chapters.md",
             "collapseAll": true,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -540,8 +540,8 @@
   },
   "active": "64a8a59cf9ae75c1",
   "lastOpenFiles": [
-    "Newborn care/Definitions of Prematurity, Low Birth Weight (LBW), and SGA.md",
     "Newborn care/Contraindications of Bag and Mask Ventilation.md",
+    "Newborn care/Definitions of Prematurity, Low Birth Weight (LBW), and SGA.md",
     "Newborn care/Diaphragmatic Hernia.md",
     "Newborn care/Phototherapy.md",
     "Newborn care/Benefits and Immunological Properties of Human Breast Milk.md",
