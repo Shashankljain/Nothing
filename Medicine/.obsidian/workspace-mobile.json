@@ -4,161 +4,333 @@
     "type": "split",
     "children": [
       {
-        "id": "d3b6b7bea318b79e",
+        "id": "1a8fdc4e881a253b",
         "type": "tabs",
         "children": [
           {
-            "id": "184f0b77497f2493",
+            "id": "9a728473e0c1cd6d",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Psychiatry/Dementia in the Elderly.md",
+                "file": "Nephrology/Renal Osteodystrophy.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Dementia in the Elderly"
+              "title": "Renal Osteodystrophy"
             }
           },
           {
-            "id": "be598b333249c3fa",
+            "id": "dbf9d5f0f58f0caf",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Psychiatry/Lewy Body Dementia.md",
+                "file": "Nephrology/Urinary Casts.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lewy Body Dementia"
+              "title": "Urinary Casts"
             }
           },
           {
-            "id": "8cfa4392623bd194",
+            "id": "6c0e4bb615a16b37",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Acute medicine and critical illness/C10-acute medicine and critical illness.md",
+                "file": "Nephrology/Bence-Jones Proteinuria.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "C10-acute medicine and critical illness"
+              "title": "Bence-Jones Proteinuria"
             }
           },
           {
-            "id": "d065d53b55907b25",
+            "id": "ae69b6a9bb269acb",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Acute medicine and critical illness/Septic Shock.md",
+                "file": "Nephrology/AGN.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Septic Shock"
+              "title": "AGN"
             }
           },
           {
-            "id": "be5f3153a28f43b6",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
-            }
-          },
-          {
-            "id": "8ed391b66a5b77e8",
+            "id": "2f6a1501a530bcd7",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Acute medicine and critical illness/Shock and Anaphylactic Shock.md",
+                "file": "Nephrology/Alport's Syndrome.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Shock and Anaphylactic Shock"
+              "title": "Alport's Syndrome"
             }
           },
           {
-            "id": "100d689f2f59a7e2",
+            "id": "cf2780897c1f97f6",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Acute medicine and critical illness/Cardiac Syncope.md",
+                "file": "Nephrology/Renovascular Hypertension.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Cardiac Syncope"
+              "title": "Renovascular Hypertension"
             }
           },
           {
-            "id": "ab59f12d0c404736",
+            "id": "6efca8dc3a4da91e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Acute medicine and critical illness/Indications for Mechanical Ventilation.md",
+                "file": "Nephrology/Criteria for AKI.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Indications for Mechanical Ventilation"
+              "title": "Criteria for AKI"
             }
           },
           {
-            "id": "d342dffa9132a917",
+            "id": "752f8e52dda6816c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Acute medicine and critical illness/Dopamine.md",
+                "file": "Nephrology/Complications During Dialysis.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Dopamine"
+              "title": "Complications During Dialysis"
             }
           },
           {
-            "id": "30c2a696daf350ca",
+            "id": "ac4cb9db396f91a6",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Acute medicine and critical illness/Oxygen Therapy — Adverse Effects.md",
+                "file": "Respiratory/C17- Respiratory.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Oxygen Therapy — Adverse Effects"
+              "title": "C17- Respiratory"
             }
           },
           {
-            "id": "a9413b3441d6aca8",
+            "id": "fae967b5398eadf1",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Acute medicine and critical illness/Delirium (Acute Confusion).md",
+                "file": "Respiratory/CAP.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Delirium (Acute Confusion)"
+              "title": "CAP"
+            }
+          },
+          {
+            "id": "973100c5fae7d7c3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Respiratory/Bronchial Asthma.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Bronchial Asthma"
+            }
+          },
+          {
+            "id": "eff77871f3ebf46a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Respiratory/Pneumothorax.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Pneumothorax"
+            }
+          },
+          {
+            "id": "14a5c7a83cff8964",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Respiratory/Pulmonary Tuberculosis.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Pulmonary Tuberculosis"
+            }
+          },
+          {
+            "id": "0cce5d9206d56187",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Respiratory/Bronchogenic Carcinoma.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Bronchogenic Carcinoma"
+            }
+          },
+          {
+            "id": "0be4d5e0a0d6f1e9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Respiratory/MDR TB.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "MDR TB"
+            }
+          },
+          {
+            "id": "29a23684d1ee25ac",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Respiratory/Acute Severe Asthma - Mx.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Acute Severe Asthma - Mx"
+            }
+          },
+          {
+            "id": "82ad2381d8d5ef3d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Respiratory/Bronchiectasis.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Bronchiectasis"
+            }
+          },
+          {
+            "id": "ef24190d190594ed",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Respiratory/DOTS.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "DOTS"
+            }
+          },
+          {
+            "id": "d5ad07e89cb315c9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Respiratory/Digital Clubbing.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Digital Clubbing"
+            }
+          },
+          {
+            "id": "6daa38bc62722b80",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Respiratory/Pleural Effusion.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Pleural Effusion"
+            }
+          },
+          {
+            "id": "8254e978206f80e7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Respiratory/TPE.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "TPE"
+            }
+          },
+          {
+            "id": "897b6fd743996334",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Respiratory/Light's Criteria for Pleural Effusion.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Light's Criteria for Pleural Effusion"
+            }
+          },
+          {
+            "id": "30522085fee72813",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Respiratory/Horner's Syndrome-3.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Horner's Syndrome-3"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 22
       }
     ],
     "direction": "vertical"
@@ -254,7 +426,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Neurology/Epilepsy and Seizures.md",
+            "file": "Respiratory/Horner's Syndrome-3.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -310,36 +482,38 @@
       "bases:Create new base": false
     }
   },
-  "active": "be5f3153a28f43b6",
+  "active": "3dac681564b14ac0",
   "lastOpenFiles": [
-    "Acute medicine and critical illness/C10-acute medicine and critical illness.md",
-    "Acute medicine and critical illness/ARDS.md",
-    "Acute medicine and critical illness/Delirium (Acute Confusion).md",
-    "Acute medicine and critical illness/Oxygen Therapy — Adverse Effects.md",
-    "Acute medicine and critical illness/Dopamine.md",
-    "Acute medicine and critical illness/Indications for Mechanical Ventilation.md",
-    "Acute medicine and critical illness/Mechanical Ventilators.md",
-    "Acute medicine and critical illness/Brainstem Reflexes.md",
-    "Acute medicine and critical illness/Cardiac Syncope.md",
-    "Acute medicine and critical illness/Shock and Anaphylactic Shock.md",
-    "Acute medicine and critical illness/SIRS.md",
-    "Acute medicine and critical illness/Septic Shock.md",
-    "Neurology/Tuberculous Meningitis.md",
+    "Respiratory/Horner's Syndrome-3.md",
+    "Respiratory/Light's Criteria for Pleural Effusion.md",
+    "Respiratory/TPE.md",
+    "Respiratory/Pleural Effusion.md",
+    "Respiratory/Digital Clubbing.md",
+    "Respiratory/DOTS.md",
+    "Respiratory/Bronchiectasis.md",
+    "Respiratory/Acute Severe Asthma - Mx.md",
+    "Respiratory/MDR TB.md",
+    "Respiratory/Bronchogenic Carcinoma.md",
+    "Respiratory/Pulmonary Tuberculosis.md",
+    "Respiratory/Pneumothorax.md",
+    "Respiratory/Bronchial Asthma.md",
+    "Respiratory/CAP.md",
+    "Respiratory/C17- Respiratory.md",
+    "Chapters.md",
+    "Respiratory",
+    "Nephrology/Contraindications to Renal Transplantation.md",
+    "Nephrology/Complications During Dialysis.md",
+    "Nephrology/Criteria for AKI.md",
+    "Nephrology/Renovascular Hypertension.md",
+    "Nephrology/Alport's Syndrome.md",
+    "Nephrology/AGN.md",
+    "Nephrology/Bence-Jones Proteinuria.md",
+    "Nephrology/Urinary Casts.md",
+    "Nephrology/Renal Osteodystrophy.md",
+    "Nephrology/Microalbuminuria.md",
+    "Nephrology",
     "Acute medicine and critical illness",
-    "Psychiatry/MMSE.md",
-    "Neurology/Epilepsy and Seizures.md",
-    "Psychiatry/Lewy Body Dementia.md",
-    "Psychiatry/Dementia in the Elderly.md",
-    "Psychiatry/Alzheimer's Disease.md",
-    "Psychiatry/C28-Psychiatry.md",
-    "Neurology/Migraine Headache.md",
     "Psychiatry",
-    "Hepatology/Hepatitis A Viral Infection — Diagnostic Investigations.md",
-    "Neurology/Status Epilepticus.md",
-    "Cardiology/Pulsus Paradoxus.md",
-    "Cardiology/Marfan's Syndrome.md",
-    "Neurology/Anatomy of Optic Nerve and Localization.md",
-    "Neurology/Babinski Sign.md",
     "Neurology",
     "Stroke",
     "Hepatology",

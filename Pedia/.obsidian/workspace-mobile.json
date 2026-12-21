@@ -4,39 +4,67 @@
     "type": "split",
     "children": [
       {
-        "id": "44604253ae5abaa0",
+        "id": "0a92233066d88aae",
         "type": "tabs",
         "children": [
           {
-            "id": "40eb9a4dd884dbd1",
+            "id": "76ca41cb09522129",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Classification of Cyanotic Congenital Heart Diseases & Fallot's Tetralogy.md",
+                "file": "CNS/Status Epilepticus.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Classification of Cyanotic Congenital Heart Diseases & Fallot's Tetralogy"
+              "title": "Status Epilepticus"
             }
           },
           {
-            "id": "59d003a816bffac8",
+            "id": "b7bfae571d87e32e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Classification of Cyanotic Congenital Heart Diseases & Fallot's Tetralogy.md",
+                "file": "CNS/Acute Pyogenic (Bacterial) Meningitis.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Classification of Cyanotic Congenital Heart Diseases & Fallot's Tetralogy"
+              "title": "Acute Pyogenic (Bacterial) Meningitis"
+            }
+          },
+          {
+            "id": "c98516e4f3ead2d9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CNS/Macrocephaly.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Macrocephaly"
+            }
+          },
+          {
+            "id": "d6f642df5b223b2c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Endocrine and Metabolic Disorders/Q03_Juvenile_DKA_5M.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Q03_Juvenile_DKA_5M"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -51,8 +79,8 @@
         "state": {
           "type": "file-explorer",
           "state": {
-            "sortOrder": "alphabetical",
-            "autoReveal": false,
+            "sortOrder": "byModifiedTimeReverse",
+            "autoReveal": true,
             "showSearch": false,
             "searchQuery": ""
           },
@@ -66,10 +94,10 @@
         "state": {
           "type": "search",
           "state": {
-            "query": "",
+            "query": "C3",
             "matchingCase": false,
             "explainSearch": false,
-            "collapseAll": false,
+            "collapseAll": true,
             "extraContext": false,
             "sortOrder": "alphabetical"
           },
@@ -120,7 +148,7 @@
         }
       }
     ],
-    "currentTab": 0
+    "currentTab": 1
   },
   "right": {
     "id": "0dab3f4bdc62cedc",
@@ -132,7 +160,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Classification of Cyanotic Congenital Heart Diseases & Fallot's Tetralogy.md",
+            "file": "Endocrine and Metabolic Disorders/Q03_Juvenile_Diabetic_Ketoacidosis_5M.md",
             "collapseAll": true,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -188,44 +216,44 @@
       "bases:Create new base": false
     }
   },
-  "active": "59d003a816bffac8",
+  "active": "e32e79b6f506f0e5",
   "lastOpenFiles": [
-    "CCF.md",
-    "Classification of Cyanotic Congenital Heart Diseases & Fallot's Tetralogy.md",
-    "Acute Rheumatic Carditis & Rheumatic Fever.md",
-    "Disorders of the CVS/C16- Disorders of the CVS.md",
+    "Endocrine and Metabolic Disorders/Q05_Hypothyroidism_Cretinism_3M.md",
+    "Endocrine and Metabolic Disorders/Q04_Congenital_Hypothyroidism_Neonate_3M.md",
+    "Endocrine and Metabolic Disorders/Q02_Congenital_Hypothyroidism_5M.md",
+    "Endocrine and Metabolic Disorders/Q03_Juvenile_DKA_5M.md",
+    "Endocrine and Metabolic Disorders/Q03_Juvenile_Diabetic_Ketoacidosis_5M.md",
+    "Endocrine and Metabolic Disorders/Q02_Congenital_Hypothyroidism_Cretinism_5M.md",
+    "Endocrine and Metabolic Disorders/Q01_Congenital_Hypothyroidism_10M.md",
+    "Endocrine and Metabolic Disorders/C18 - Endocrine and Metabolic Disorders.md",
+    "CNS/VSAQ8_Pyogenic_Meningitis_Infants_CSF.md",
+    "CNS/VSAQ12_Sydenham_Chorea.md",
+    "CNS/VSAQ11_MacEwen_Crack_Pot_Sign.md",
+    "CNS/VSAQ10_Hydrocephalus_Causes.md",
+    "CNS/VSAQ9_Tuberculous_Meningitis_CSF_Drugs.md",
     "Chapters.md",
+    "Endocrine and Metabolic Disorders/Q04_Congenital_Hypothyroidism_Term_Neonate_3M.md",
+    "Endocrine and Metabolic Disorders",
+    "Diseases of  GIT + Liver/Puddle Sign.md",
+    "CNS/Cerebral Edema.md",
+    "CNS/SAQ13_Hydrocephalus_Etiopathogenesis_Features.md",
+    "CNS/Spina Bifida.md",
+    "CNS/Macrocephaly.md",
+    "CNS/Acute Pyogenic (Bacterial) Meningitis.md",
+    "CNS/Status Epilepticus.md",
+    "CNS/Neonatal Seizures.md",
+    "CNS/Typical & Atypical Febrile Seizures.md",
+    "CNS/Cerebral Palsy (CP).md",
+    "CNS/Raised ICP.md",
+    "CNS",
+    "Rights of Children",
+    "Diseases of  GIT + Liver",
+    "Otolaryngology",
+    "Childhood malignancy",
+    "Disorders of RS",
     "Disorders of the CVS",
-    "Newborn care/Contraindications of Bag and Mask Ventilation.md",
-    "Newborn care/Definitions of Prematurity, Low Birth Weight (LBW), and SGA.md",
-    "Newborn care/Diaphragmatic Hernia.md",
-    "Newborn care/Phototherapy.md",
-    "Newborn care/Benefits and Immunological Properties of Human Breast Milk.md",
-    "Newborn care/Normal Moro's Reflex & Neonatal Reflexes.md",
-    "Newborn care/Cephalhematoma and Caput Succedaneum.md",
-    "Newborn care/APGAR Score.md",
-    "Newborn care/Newborn Resuscitation.md",
-    "Newborn care/Complications of Prematurity and Low-Birth-Weight.md",
-    "Newborn care/Birth Injuries in a Neonate & Cephalhematoma.md",
-    "Newborn care/Lactational Failure.md",
-    "Newborn care/KMC.md",
-    "Newborn care/RDS.md",
-    "Newborn care/Neonatal Hyperbilirubinemia.md",
-    "Newborn care/Neonatal Sepsis.md",
-    "Newborn care/Neonatal Jaundice.md",
-    "Newborn care/Breastfeeding.md",
-    "Newborn care/Physical Examination of Term Neonate.md",
-    "Newborn care/C9- newborn care.md",
     "Newborn care",
-    "Immunisation/Immunization Schedule.md",
     "Micronutrients in Health and Disease",
-    "Nutrition",
-    "Adolescent Health and Development",
-    "Developmental and Behavioral Disorders",
-    "Development",
-    "Untitled.base",
-    "Growth",
-    "Hematological disorder",
     "Kidney disorder/image.jpg"
   ]
 }

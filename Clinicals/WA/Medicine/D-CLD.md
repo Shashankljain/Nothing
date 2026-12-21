@@ -286,7 +286,7 @@ Gastrointestinal Causes                Metabolic & Electrolyte                 I
 > [!abstract] **Mentor Alcohol Units & Pharmacogenomics Breakdown**
 > 
 > - **Quantification**: Alcohol MUST be quantified in **Grams or Units per day**, NOT in mL.
-> - **Standard Unit Definition**: **1 Unit of Alcohol = 10 grams of pure ethanol**.
+> - **Standard Unit Definition**: **==1 Unit of Alcohol = 10 grams of pure ethanol==**.
 >     - _Formula_: `Units = Volume (mL) × ABV (%) ÷ 1000`
 >     - Spirits (Vodka/Whiskey): **40% to 45%** alcohol by volume.
 > - **Threshold for Cirrhosis Risk**: Consumption of **>3 units/day (>30 g/day)** in males (or >2 units/day in females) consistently over a period of **10 years**.
@@ -300,11 +300,11 @@ Gastrointestinal Causes                Metabolic & Electrolyte                 I
 
 > [!abstract] **Mentor Epidemiology & Serology Rule**
 > 
-> - **Most Common Cause**: **Post-Hepatitis Viral Infection (Hepatitis B & C)** is the leading cause of cirrhosis worldwide and in India (accounting for 30–50% of cases), NOT alcohol!
+> - **Most Common Cause**: **Post-Hepatitis Viral Infection (Hepatitis B & C)** is the leading cause of cirrhosis worldwide and in India (accounting for 30–50% of cases), ==NOT alcohol==!
 > - **Why Test Hepatitis Serology in ALL Cirrhosis Patients?**:
 >     1. **Curative / Effective Therapy Exists**: Directly Acting Antivirals (DAAs like Sofosbuvir + Velpatasvir) produce a **100% cure rate for Hepatitis C**. Antivirals (Tenofovir/Entecavir) suppress Hepatitis B replication.
 >     2. **Prevention of Transmission**: Prevents sexual and vertical transmission to partners and children.
->     3. **High Risk of Malignancy**: Hepatitis B and C carry a significantly higher risk of transformation into **Hepatocellular Carcinoma (HCC)** compared to alcoholic cirrhosis.
+>     3. **High Risk of Malignancy**: Hepatitis B and C carry a significantly higher risk of transformation into **==Hepatocellular Carcinoma (HCC)==** compared to alcoholic cirrhosis.
 
 ---
 
@@ -350,6 +350,69 @@ Gastrointestinal Causes                Metabolic & Electrolyte                 I
 - **Edema**: **Pitting Pedal Edema PRESENT** bilaterally, ascending up to the knees.
 - **Cyanosis, Clubbing & Lymphadenopathy**: **ABSENT**.
 
+
+## **Causes of Anemia in Decompensated Chronic Liver Disease & Alcoholism**
+
+```
+                       CAUSES OF ANEMIA IN CHRONIC LIVER DISEASE
+                                          │
+     ┌────────────────────────────────────┼────────────────────────────────────┐
+     ▼                                    ▼                                    ▼
+Gastrointestinal Bleeding            Nutritional &amp; Metabolic                 Hypersplenism &amp; Structural
+  ├─ 1. Acute Variceal Hemorrhage      ├─ 1. Vitamin B₁₂ Deficiency            └─ 1. Splenomegaly &amp; Splenic
+  └─ 2. Chronic Micro-hemorrhage       ├─ 2. Folate (Folic Acid) Deficiency         Sequestration of RBCs
+                                       └─ 3. Congestive Gastropathy
+                                            (Impaired Absorption)
+
+```
+
+### **1. Upper Gastrointestinal (GI) Bleeding**
+
+- **Mechanism**: Acute or chronic blood loss resulting from rupture of esophageal or gastric varices, mucosal ulcerations, or acute hemorrhagic gastropathy[1][2].
+- **Clinical Significance**: Upper GI bleeding is the most common cause of acute anemia and is also the leading precipitating factor for hepatic encephalopathy[1].
+
+### **2. Nutritional Deficiencies (Megaloblastic Anemia)**
+
+- **Vitamin B₁₂ Deficiency**: Common in chronic alcoholics due to poor dietary intake, nutritional neglect, and impaired hepatic storage capacity[1].
+- **Folate / Folic Acid Deficiency**: Chronic alcohol consumption interferes with folate absorption, enterohepatic circulation, and tissue utilization, producing megaloblastic erythropoiesis[1].
+
+### **3. Hypersplenism (Portal Hypertension)**
+
+- **Mechanism**: Portal hypertension leads to passive venous congestion of the spleen, causing splenomegaly[1].
+- **Hematological Effect**: The enlarged spleen sequesters and prematurely destroys circulating red blood cells (RBCs), leading to hemolytic/sequestration anemia, often accompanied by thrombocytopenia and leukopenia (pancytopenia)[1].
+
+### **4. Portal Hypertensive Congestive Gastropathy**
+
+- **Mechanism**: Severe mucosal venous congestion in the stomach (portal hypertensive gastropathy) leads to chronic occult mucosal blood loss and impaired nutrient/vitamin absorption[1].
+
+### **5. Direct Ethanol Toxicity (Alcoholic Marrow Suppression)**
+
+- **Mechanism**: Chronic harmful alcohol use exerts a direct toxic effect on bone marrow erythroid progenitor cells, impairing red cell maturation and vacuolating erythroid precursors[1][7].
+
+### **6. Autoimmune Etiologies (Differential Consideration)**
+
+- **Context**: In young female patients presenting with chronic liver disease and anemia, autoimmune hepatitis or co-existing systemic autoimmune disorders (e.g., Systemic Lupus Erythematosus - SLE) must be evaluated[3].
+
+---
+
+## **Chronological Viva Section: Pallor & Anemia Breakdown**
+
+> [!question] **Mentor [Prof. Archith Sir]**
+
+> What is the cause of pallor in this patient? Why does a patient with chronic liver disease and chronic alcohol consumption develop anemia?[1]
+
+> [!note] **Student [Mr. Rutwick]**
+
+> Pallor can be due to anemia secondary to an upper GI bleed or hypersplenism[1].
+
+> [!abstract] **Mentor Detailed Pathophysiological Breakdown**
+
+> Upper GI bleeding is one important cause, but in a patient consuming alcohol on a regular basis, several other major mechanisms must be evaluated[1]:
+
+1. **Nutritional Deficiencies**: Anemia due to **Vitamin B₁₂ deficiency** and **Folate (Folic acid) deficiency**secondary to poor diet and alcohol abuse[1].
+2. **Portal Hypertensive Congestive Gastropathy**: Causes poor mucosal absorption of essential hematinics along with chronic low-grade blood loss[1].
+3. **Hypersplenism**: Splenic enlargement secondary to portal hypertension leads to increased destruction and sequestration of red blood cells[1].
+4. **Acute/Chronic GI Hemorrhage**: Bleeding from esophageal or gastric varices[1][2].
 ---
 
 ### Comprehensive Stigmata of Chronic Liver Disease
@@ -367,9 +430,9 @@ Hyperestrogenemia Signs               Alcoholism Specific Signs               Li
 ```
 
 - **Cutaneous & Facial Markers**:
-    - **Sparse Body Hair**: Loss of secondary sexual hair (beard, axillary, pubic hair).
+    - **Sparse Body Hair**: Loss of secondary ==sexual hair== (beard, axillary, pubic hair).
     - **Bilateral Parotid Gland Swelling**: Soft, non-tender enlargement of both parotid glands.
-    - **Palmar Erythema**: Bright red flushing over the thenar and hypothenar eminences with **central palmar sparing**.
+    - **Palmar Erythema**: Bright red flushing over the thenar and hypothenar eminences with **==central palmar sparing==**.
     - **Spider Nevi (Arachnid Telangiectasia)**: **3 Spider Nevi PRESENT** (2 over upper anterior chest, 1 over upper back).
 - **Nails**: **Terry's Nails PRESENT** (proximal 2/3 white, distal 1/3 narrow pink zone).
 - **Chest & Endocrine**: **Gynecomastia PRESENT** (palpable subareolar glandular nodule).
@@ -386,10 +449,10 @@ Hyperestrogenemia Signs               Alcoholism Specific Signs               Li
 
 > [!abstract] **Mentor Pathophysiological Breakdown**
 > 
-> - **Jaundice Mechanism in Cirrhosis**: Compensated cirrhosis per se with active regenerative nodules maintains adequate bilirubin excretion. Jaundice develops ONLY when there is superadded inflammation (**Acute Alcoholic/Viral Hepatitis**) or malignant transformation into **Hepatocellular Carcinoma (HCC)**.
-> - **Pedal Edema Mechanism**: Splanchnic vasodilation causes intravascular hypovolemia → perceived renal hypoperfusion → activation of RAAS → **Secondary Hyperaldosteronism** causing avid renal sodium and water retention.
-> - **Cyanosis & Platypnea in Liver Disease**: Caused by **Hepatopulmonary Syndrome (HPS)**(intrapulmonary vascular dilations creating right-to-left shunts).
->     - _Platypnea_: Dyspnea/breathlessness provoked by sitting up, relieved by recumbency.
+> - **Jaundice Mechanism in Cirrhosis**: Compensated cirrhosis per se with active regenerative nodules maintains adequate bilirubin excretion. Jaundice develops ==ONLY== when there is ==superadded inflammation== (**Acute Alcoholic/Viral Hepatitis**) or malignant transformation into **==Hepatocellular Carcinoma (HCC)**==.
+> - **Pedal Edema Mechanism**: Splanchnic vasodilation causes intravascular hypovolemia → perceived renal hypoperfusion → activation of RAAS → **==Secondary Hyperaldosteronism==** causing avid renal sodium and water retention.
+> - **Cyanosis & Platypnea in Liver Disease**: Caused by **==Hepatopulmonary Syndrome (HPS)==**(intrapulmonary vascular dilations creating right-to-left shunts).
+>     - _Platypnea_: Dyspnea/breathlessness ==provoked by sitting up, relieved by recumbency.==
 >     - _Orthodeoxia_: Arterial deoxygenation (SpO₂ drop) occurring upon sitting up.
 
 ---
@@ -401,7 +464,7 @@ Hyperestrogenemia Signs               Alcoholism Specific Signs               Li
 > [!abstract] **Mentor Specificity Rule [IMPORTANT]**
 > 
 > - **Alcohol-Specific Markers**: **Bilateral Parotid Gland Enlargement** and **Dupuytren's Contracture**are specifically associated with chronic alcohol abuse.
->     - _Parotid Mechanism_: Autonomic neuropathy/dysfunction impairs salivary gland secretion, leading to ductal stagnation and fibro-fatty infiltration.
+>     - _Parotid Mechanism_: ==Autonomic neuropathy/dysfunction== impairs salivary gland secretion, leading to ==ductal stagnation and fibro-fatty infiltration.==
 > - **Liver Cell Failure Markers (Hyperestrogenemia)**: Spider nevi, palmar erythema, gynecomastia, loss of secondary body hair, and testicular atrophy occur in liver cell failure of ANY etiology.
 
 ---
@@ -423,8 +486,49 @@ Hyperestrogenemia Signs               Alcoholism Specific Signs               Li
 > [!abstract] **Mentor Demonstration Technique**
 > 
 > - **Pathological Threshold**: Presence of **>5 Spider Nevi** in the distribution of the Superior Vena Cava (above the line joining the nipples: chest, neck, face, arms).
-> - **Bedside Demonstration**: Compress the central body of the lesion using a **pinhead or blunt point**. Compressing the central feeder arteriole causes immediate blanching of all radiating daughter capillaries. Upon release, refilling occurs from the center outward. (A glass slide compresses the entire lesion uniformly, causing global blanching).
+> - **Bedside Demonstration**: Compress the central body of the lesion using a **pinhead or blunt point**. Compressing the central feeder arteriole causes immediate blanching of all radiating daughter capillaries. Upon release, refilling occurs from the ==center outward==. (A glass slide compresses the entire lesion uniformly, causing ==global blanching==).
+## **Exhaustive Clinical Performa of Nail Stigmata in Liver Cirrhosis**
 
+| Nail Finding                            | Clinical Appearance                                                                                                                 | Underlying Pathophysiological Mechanism                                                                  | Diagnostic Significance                                                                                                        |
+| --------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| **Terry's Nails**                       | Pale / ground-glass white appearance of the proximal 2/3 of the nail bed with a narrow distal pink/==brown transverse zone==[1][2]. | Hypoalbuminemia, systemic vasodilation, and overgrowth of subungual connective tissue.                   | Classic leukonychia stigmata of chronic liver cell failure / cirrhosis[1][2].                                                  |
+| **Muehrcke's Lines (Muehrcke's Nails)** | Multiple paired horizontal (transverse) white bands running parallel to the lunula across the nail bed[2].                          | Chronic severe ==hypoalbuminemia== leading to localized subungual vascular bed edema[2].                 | Indicates severe chronic hepatic synthetic dysfunction; lines reside in the vascular bed and do not move as the nail grows[2]. |
+| **Horizontal Ridging**                  | Multiple horizontal ridges / transverse grooves across the nail plate[2].                                                           | Intermittent arrest or disruption of nail matrix protein synthesis during systemic disease flare-ups[2]. | Reflects chronic, recurrent metabolic stress in liver failure[2].                                                              |
+
+---
+
+## **2. Chronological Viva Q&A: Nail Stigmata in Liver Cirrhosis**
+
+> [!question] **Mentor [Prof. Archith Sir]**
+
+> What are the pale-colored nails seen in this patient called[2]?
+
+> [!note] **Student [Mr. Rutwick]**
+
+> Pale-colored nails are called Terry's nails[2].
+
+> [!abstract] **Mentor Pathophysiological Breakdown**
+
+> **Terry's Nails**: Characterized by apparent leukonychia (white appearance of the proximal 2/3 of the nail bed) with loss of the lunula and a narrow distal pink/brown zone[1][2]. It is primarily caused by **hypoalbuminemia** and subungual microvascular alterations secondary to chronic liver disease[1][2].
+
+---
+
+> [!question] **Mentor [Prof. Archith Sir]**
+
+> What other nail changes can you get in a patient with cirrhosis of the liver[2]? What are the multiple horizontal ridges seen across the nails called[2]?
+
+> [!note] **Student [Mr. Rutwick]**
+
+> Len nails[2].
+
+> [!abstract] **Mentor Correction & Specificity Rule [IMPORTANT]**
+
+> **IMPORTANT**: They are NOT called "len nails"[2]. Multiple horizontal white lines/ridges running parallel to the lunula are called **Muehrcke's Lines (Muehrcke's Nails)**[2].
+
+- **Mechanism**: Muehrcke's lines represent localized subungual vascular bed edema resulting from **severe chronic hypoalbuminemia**[2].
+- **Key Bedside Differentiating Feature**: Unlike Beau's lines (which are physical structural ridges in the nail plate that migrate forward as the nail grows), Muehrcke's lines reside in the vascular nail bed, so they **do NOT move with nail growth** and temporarily disappear when the nail is compressed[2].
+
+---
 ---
 
 > [!question] **Mentor [Prof. Archith Sir]**
@@ -433,12 +537,12 @@ Hyperestrogenemia Signs               Alcoholism Specific Signs               Li
 
 > [!abstract] **Mentor Neuro-Pathology Breakdown**
 > 
-> - **Nature**: Asterixis is **NOT a true tremor** (it is not a two-and-fro rhythmic movement). It is a **Negative Myoclonus**.
-> - **Pathophysiology**: Neurotoxin (ammonia) accumulation suppresses the Reticular Activating System (RAS), causing a momentary collapse of tonic postural muscle tone during sustained wrist extension, causing the hand to drop forward briefly.
+> - **Nature**: Asterixis is **NOT a true tremor** (it is not a two-and-fro rhythmic movement). It is a **==Negative Myoclonus*==*.
+> - **Pathophysiology**: Neurotoxin (ammonia) accumulation suppresses the ==Reticular Activating System (RAS)==, causing a momentary collapse of tonic postural muscle tone during sustained wrist extension, causing the hand to drop forward briefly.
 > - **Other Causes of Flapping Tremors**:
->     1. **Uremia** (Severe Renal Failure).
->     2. **Type 2 Respiratory Failure** (CO₂ Narcosis / Severe Hypercapnia).
->     3. Anticonvulsant drug toxicity (e.g., Phenytoin).
+>     1. **==Uremia==** (Severe Renal Failure).
+>     2. **==Type 2 Respiratory Failure==** (CO₂ Narcosis / Severe Hypercapnia).
+>     3. Anticonvulsant drug toxicity (e.g., ==Phenytoin==).
 
 ---
 
@@ -448,7 +552,7 @@ Hyperestrogenemia Signs               Alcoholism Specific Signs               Li
 
 > [!note] **Student [Mr. Rutwick]**
 > 
-> Evaluated using **Prader's Orchidometer** (comparing testicular volume with calibrated beads). Alternatively, by evaluating **Loss of Testicular Sensation** (squeezing a normal testis produces a sickening visceral feeling in the epigastrium due to its T10 intra-abdominal origin; lost in testicular atrophy). (Note: Associated hydrocele can complicate volume assessment).
+> Evaluated using **==Prader's Orchidometer==** (comparing testicular volume with calibrated beads). Alternatively, by evaluating **==Loss of Testicular Sensation==** (squeezing a normal testis produces a ==sickening visceral feeling in the epigastrium due to its T10 intra-abdominal== origin; lost in testicular atrophy). (Note: Associated hydrocele can complicate volume assessment).
 
 ---
 
@@ -472,10 +576,54 @@ Hyperestrogenemia Signs               Alcoholism Specific Signs               Li
 
 > [!abstract] **Mentor Emergency Rule [IMPORTANT]**
 > 
-> **IMPORTANT**: Fever combined with hypotension in cirrhosis equals **SEPSIS** until proven otherwise! The physician must immediately investigate for **Spontaneous Bacterial Peritonitis (SBP)** or systemic bacteremia and initiate empiric broad-spectrum antibiotic coverage.
+> **IMPORTANT**: Fever combined with hypotension in cirrhosis equals **==SEPSIS==** until proven otherwise! The physician must immediately investigate for **==Spontaneous Bacterial Peritonitis (SBP)==** or systemic bacteremia and initiate empiric broad-spectrum antibiotic coverage.
+
+---
+## **Physical Examination Performa: Oral Cavity & Mucosal Findings**
+
+|Examination Domain|Bedside Physical Findings|Clinical & Diagnostic Significance|
+|---|---|---|
+|**Lips & Mucocutaneous Junctions**|Lips normal in contour; **NO evidence of cracks, fissures, or angular scars**.|Excludes severe acute riboflavin (Vitamin B₂) or iron deficiency cheilitis.|
+|**Teeth & Dentition**|**Multiple Dental Caries PRESENT**.|Indicates poor oral hygiene; carious teeth act as a potential mechanical source for traumatic tongue mucosal ulceration.|
+|**Tongue**|Tongue normal in size and color; **NO angular stomatitis, NO cheilitis**, no atrophic glossitis (no depapillated magenta/red tongue).|Excludes severe overt pellagrous glossitis or advanced B-complex vitamin deficiency.|
+|**Palate & Buccal Mucosa**|**NO ulcers, NO leukoplakia**, and **NO pseudomembranous white patches** on the hard/soft palate or buccal mucosa.|Rules out oral candidiasis (oral thrush) and stomatitis.|
+|**Breath Odor**|Evaluated for **Fetor Hepaticus** (musty, sweetish, fecal breath odor).|Sign of advanced liver cell failure / extensive portosystemic shunting (volatile dimethyl sulfide and mercaptans).|
 
 ---
 
+## **2. Chronological Viva Q&A: Oral Examination & Differential Diagnosis of Oral Ulcers**
+
+> [!question] **Mentor [Prof. Archith Sir]**
+
+> You have documented in your performa that there are no ulcers or patches on the palate or mucosa. What are the common causes of oral mucosal ulcers in clinical practice?
+
+> [!note] **Student [Mr. Rutwick]**
+
+> Oral ulcers can be caused by fetor hepaticus, aphthous ulcers, stress, dental caries, or infections.
+
+---
+
+> [!question] **Mentor [Prof. Archith Sir]**
+
+> Can dental caries per se cause an oral mucosal ulcer? What are the common infectious, traumatic, and systemic etiologies of mouth ulcers that an undergraduate student MUST know when documenting _"no oral ulcers"_?
+
+> [!abstract] **Mentor Detailed Breakdown & Clinical Rule [IMPORTANT]**
+
+- **Clinical Practice Rule [IMPORTANT]**: Whenever an undergraduate student writes _"no oral ulcers"_ in their GPE/systemic performa, examiners will inevitably ask for the differential diagnosis of oral mucosal ulcers. You must never document a negative clinical sign unless you are prepared to outline its clinical differential.
+- **Correction on Dental Caries**: Dental caries affects the tooth enamel and dentin directly, but sharp, broken carious teeth can cause **==traumatic mechanical mucosal ulceration==** of the adjacent tongue or buccal mucosa.
+- **Commonest Overall Cause**: **==Aphthous Ulcers==** (canker sores).
+- **Exhaustive Differential Diagnosis of Oral Mucosal Ulcers**:
+    
+    1. **Infectious Etiologies**:
+    
+    - _Viral_: **==Herpes Simplex Virus (HSV)==** (Primary herpetic gingivostomatitis / recurrent herpes labialis), **==HIV Infection==** (severe aphthous-like stomatitis, cytomegalovirus ulcers, deep fungal ulcers).
+    - _Bacterial / Spirochetal_: **==Syphilis==** (primary chancre, secondary mucous patches, tertiary gumma).
+    
+    2. **Traumatic Etiologies**: Mechanical irritation from sharp carious teeth fragments, ill-fitting dental dentures, or accidental cheek biting.
+    3. **Malignant Etiologies**: **Oral Squamous Cell Carcinoma (SCC)** (presents as a chronic, non-healing ulcer with indurated margins).
+    4. **Systemic & Autoimmune Etiologies**: Stress-induced aphthosis, Inflammatory Bowel Disease (Crohn's disease with linear mucosal ulcers), Behcet's syndrome, Systemic Lupus Erythematosus (SLE).
+
+---
 ## 11. Comprehensive Abdominal Examination & Viva Mechanics
 
 ### A. Inspection
@@ -510,7 +658,7 @@ Portal Hypertension Collaterals                                  Inferior Vena C
 
 ### C. Percussion
 
-- **Liver Span**: Upper border of liver dullness percussed at the **right 5th intercostal space** in the midclavicular line. Lower border not percussed due to massive ascites. (Normal liver span = 8–12 cm; shrunken in cirrhosis).
+- **Liver Span**: Upper border of liver dullness percussed at the **==right 5th intercostal space==** in the midclavicular line. Lower border not percussed due to ==massive ascites==. (==Normal liver span = 8–12 cm==; ==shrunken== in cirrhosis).
 - **Traube's Space**: **Dull to percussion** (due to fluid in flanks/stomach).
 - **Fluid Mechanics (Shifting Dullness vs. Fluid Thrill)**:
     - **Shifting Dullness**: PRESENT (indicates ascites `≥1.5 L`).
@@ -527,7 +675,7 @@ Portal Hypertension Collaterals                                  Inferior Vena C
 > [!abstract] **Mentor Anatomical Rule**
 > 
 > - In male medical patients, measuring xiphi-umbilical and umbilico-pubic distances is **clinically irrelevant**. It is useful in gynecological/obstetric cases to distinguish pelvic tumors from ascites.
-> - The umbilicus is **NOT centrally located**; the distance from the xiphoid process to the umbilicus is naturally greater than from the umbilicus to the pubic symphysis.
+> - The umbilicus is **==NOT centrally located==**; the distance from the xiphoid process to the umbilicus is naturally greater than from the umbilicus to the pubic symphysis.
 
 ---
 
@@ -551,14 +699,14 @@ Portal Hypertension Collaterals                                  Inferior Vena C
 
 > [!abstract] **Mentor Fluid Dynamics Mechanics**
 > 
-> In mild-to-moderate ascites (1.5–3 L), air-filled mesentery-tethered bowel loops float to the top of the fluid pool in the center of the abdomen. Turning the patient causes fluid to shift to the dependent flank, producing shifting dullness. However, in **Massive Ascites (10–50+ Liters)**, extreme fluid volume completely submerges the bowel loops, overcoming mesentery floating capacity. Fluid surrounds the entire abdominal cavity, eliminating central resonance; thus **shifting dullness disappears and ONLY a Fluid Thrill remains**.
+> In mild-to-moderate ascites (1.5–3 L), air-filled mesentery-tethered bowel loops float to the top of the fluid pool in the center of the abdomen. Turning the patient causes fluid to shift to the dependent flank, producing shifting dullness. However, in **==Massive Ascites== (10–50+ Liters)**, extreme fluid volume completely submerges the bowel loops, overcoming mesentery floating capacity. Fluid surrounds the entire abdominal cavity, eliminating central resonance; thus **==shifting dullness disappears and ONLY a Fluid Thrill remains==**.
 
 ---
 
 ### D. Auscultation
 
 - **Bowel Sounds**: Normal bowel sounds heard in all quadrants.
-- **Venous Hum (Cruveilhier-Baumgarten Syndrome)**: Oscultated over the epigastrium/falciform ligament in patent recanalized umbilical vein collaterals.
+- **Venous Hum (==Cruveilhier-Baumgarten Syndrome==)**: Oscultated over the epigastrium/falciform ligament in patent recanalized umbilical vein collaterals.
 
 ---
 
@@ -586,13 +734,13 @@ Portal Hypertension Collaterals                                  Inferior Vena C
 1. **Liver Function Tests (LFT)**: Serum Albumin `<3.5 g/dL` with reversed A:G ratio confirms **chronicity**. Elevated bilirubin and AST/ALT reflect acute hepatitis.
 2. **Ultrasound Abdomen**:
     - Assesses liver size, coarse nodular echotexture, and surface nodularity.
-    - **Caudate Lobe Hypertrophy**: Caudate:Right lobe ratio `>0.65` (Caudate lobe is spared in cirrhosis because its venous drainage enters directly into the IVC; classically hypertrophied in Budd-Chiari).
+    - **Caudate Lobe Hypertrophy**: Caudate:Right lobe ratio `>0.65` (Caudate lobe is spared in cirrhosis because its venous drainage enters directly into the IVC; classically hypertrophied in ==Budd-Chiari==).
     - Portal vein diameter `>13 mm` confirms portal hypertension; documents splenomegaly and ascites volume.
 3. **Upper Gastrointestinal Endoscopy**: Identifies grade of esophageal and gastric varices and portal hypertensive gastropathy.
 4. **Ascitic Fluid Analysis & SAAG Concept**: \[\text{SAAG} = \text{Serum Albumin} - \text{Ascitic Fluid Albumin}\]
     - **SAAG ≥ 1.1 g/dL**: High SAAG / Portal Hypertension (Cirrhosis, Cardiac ascites, Budd-Chiari).
     - **SAAG < 1.1 g/dL**: Low SAAG / Non-Portal HTN (Tuberculous peritonitis, Peritoneal carcinomatosis, Nephrotic syndrome).
-    - **SBP Diagnostic Cut-off**: Ascitic fluid Polymorphonuclear (PMN) count **>250 cells/mm³**.
+    - **SBP Diagnostic Cut-off**: Ascitic fluid Polymorphonuclear (==PMN) count **>250 cells/mm³**.==
 5. **Renal Function Tests & Electrolytes**: Serum Creatinine, Blood Urea, Na⁺, K⁺ (screens for Hepatorenal Syndrome and electrolyte triggers).
 
 ---

@@ -13,6 +13,20 @@
             "state": {
               "type": "markdown",
               "state": {
+                "file": "Placenta and the Membranes/Q1_Functions_of_Placenta_5Marks.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Q1_Functions_of_Placenta_5Marks"
+            }
+          },
+          {
+            "id": "5ab8ed3b2d494efd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
                 "file": "Chapters - OBS.md",
                 "mode": "source",
                 "source": false
@@ -51,10 +65,10 @@
         "state": {
           "type": "search",
           "state": {
-            "query": "",
+            "query": "C3",
             "matchingCase": false,
             "explainSearch": false,
-            "collapseAll": false,
+            "collapseAll": true,
             "extraContext": false,
             "sortOrder": "alphabetical"
           },
@@ -105,7 +119,7 @@
         }
       }
     ],
-    "currentTab": 1
+    "currentTab": 0
   },
   "right": {
     "id": "737e9822d8959ed8",
@@ -117,9 +131,9 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Term newborn infant/Importance of Breastfeeding.md",
-            "collapseAll": true,
-            "extraContext": true,
+            "file": "Antenatal Assessment of Fetal Wellbeing/Q2_Diagnosis_of_Fetal_Distress.md",
+            "collapseAll": false,
+            "extraContext": false,
             "sortOrder": "alphabetical",
             "showSearch": false,
             "searchQuery": "",
@@ -136,6 +150,7 @@
         "state": {
           "type": "outgoing-link",
           "state": {
+            "file": "Chapters - OBS.md",
             "linksCollapsed": false,
             "unlinkedCollapsed": true
           },
@@ -149,6 +164,7 @@
         "state": {
           "type": "outline",
           "state": {
+            "file": "Chapters - OBS.md",
             "followCursor": false,
             "showSearch": false,
             "searchQuery": ""
@@ -173,41 +189,41 @@
   },
   "active": "50aacaf5dacef9d9",
   "lastOpenFiles": [
-    "Abnormalities of the Puerperium/Complications of Puerperal Sepsis.md",
-    "Abnormalities of the Puerperium/Puerperal Pyrexia.md",
-    "Abnormalities of the Puerperium/Subinvolution of Uterus.md",
-    "Abnormalities of the Puerperium/Puerperal Sepsis.md",
-    "Abnormalities of the Puerperium/Normal Puerperium and Puerperal Complications.md",
-    "Abnormalities of the Puerperium/C30- Abnormalities of the Puerperium.md",
-    "Abnormalities of the Puerperium",
+    "Placenta and the Membranes/C3 - The Placenta and the Membranes.md",
+    "Placenta and the Membranes/Q1_Functions_of_Placenta_5Marks.md",
     "Chapters - OBS.md",
-    "Term newborn infant/Importance of Breastfeeding.md",
-    "Term newborn infant/Advantages of Breastfeeding over Top Feeding.md",
-    "Term newborn infant/BFHI.md",
-    "Term newborn infant/Counseling Regarding Breastfeeding.md",
-    "Complicated labour/ECV.md",
-    "Term newborn infant/C31- term newborn infant.md",
-    "LBW Baby/IUGR.md",
-    "LBW Baby/IUGR + 3rd stage Mx.md",
-    "Complicated labour/Face-to-Pubis Delivery.md",
-    "Complicated labour/Cord prolapse.md",
+    "Placenta and the Membranes/Q5_Velamentous_Insertion_of_Cord_3Marks.md",
+    "Placenta and the Membranes/Q4_Amniotic_Fluid_Index_3Marks.md",
+    "Placenta and the Membranes/Q3_Placenta_Functions_3Marks.md",
+    "Placenta and the Membranes/Q2_Structure_of_Chorionic_Villus_3Marks.md",
+    "Placenta and the Membranes",
+    "Antenatal Assessment of Fetal Wellbeing/Q2_Diagnosis_of_Fetal_Distress.md",
+    "Antenatal Assessment of Fetal Wellbeing/Q10_Nonstress_Test_NST_3Marks.md",
+    "Antenatal Assessment of Fetal Wellbeing/Q9_Biophysical_Profile_3Marks.md",
+    "Prenatal Genetic Counseling, Screening and Diagnosis/Q3_Triple_Test_3Marks.md",
+    "Prenatal Genetic Counseling, Screening and Diagnosis/Q2_Chorionic_Villus_Sampling_Define_Indications.md",
+    "Prenatal Genetic Counseling, Screening and Diagnosis/Q1_Triple_Test_5Marks.md",
+    "Prenatal Genetic Counseling, Screening and Diagnosis",
+    "Antenatal Assessment of Fetal Wellbeing/Q4_Fetal_Biophysical_Profile_BPP.md",
+    "Antenatal Assessment of Fetal Wellbeing/Q6_Three_Tests_of_Fetal_Wellbeing.md",
+    "Antenatal Assessment of Fetal Wellbeing/Q3_Nonstress_Test_Indications_and_Interpretation.md",
+    "Antenatal Assessment of Fetal Wellbeing/Q5_Cardiotocography.md",
+    "Antenatal Assessment of Fetal Wellbeing/Q1_Methods_of_Antenatal_Assessment_of_Fetal_Wellbeing.md",
+    "Antenatal Assessment of Fetal Wellbeing/Q7_Investigations_in_the_Second_Trimester_of_Pregnancy.md",
+    "Antenatal Assessment of Fetal Wellbeing/Q8_Daily_Fetal_Movement_Count_DFMC.md",
+    "Abnormalities of the Puerperium/Q10_Nonstress_Test_NST_3Marks.md",
+    "Abnormalities of the Puerperium/Q9_Biophysical_Profile_3Marks.md",
+    "Abnormalities of the Puerperium/Q8_Daily_Fetal_Movement_Count_DFMC.md",
+    "Abnormalities of the Puerperium/Q7_Investigations_in_the_Second_Trimester_of_Pregnancy.md",
+    "Abnormalities of the Puerperium/Q6_Three_Tests_of_Fetal_Wellbeing.md",
+    "Abnormalities of the Puerperium/Q5_Cardiotocography.md",
+    "Antenatal Assessment of Fetal Wellbeing",
+    "Antenatal Care, Preconceptional Counseling and Care",
+    "OBGYN_Chapter10_All_Questions_Obsidian 2.zip",
+    "OBGYN_Chapter10_All_Questions_Obsidian 1.zip",
+    "OBGYN_Chapter10_All_Questions_Obsidian.zip",
+    "Abnormalities of the Puerperium",
     "Term newborn infant",
-    "LBW Baby/Preterm Baby.md",
-    "Complicated labour/Breech presentation.md",
-    "LBW Baby/C32-LBW Baby.md",
-    "LBW Baby",
-    "Anemia in Pregnancy.md",
-    "Medical and surgical illness/Physiological Anemia in Pregnancy.md",
-    "Complicated labour/Transverse Lie.md",
-    "Complicated labour/Lovset's Maneuver.md",
-    "Untitled.base",
-    "Complicated labour/Burns-Marshall Method in Breech Presentation.md",
-    "Complicated labour/Internal Rotation of the Fetal Head.md",
-    "Complicated labour",
-    "COMPLICATIONS OF TSL",
-    "Fetal Skull and Maternal Pelvis",
-    "HTN in preg",
-    "DISEASES OF THE FETUS AND THE NEWBORN",
-    "Term pregnancy"
+    "LBW Baby"
   ]
 }

@@ -41,16 +41,86 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DMPA.md",
+                "file": "Normal Histology of Ovary and Endometrium/C3- Normal Histology of Ovary and Endometrium.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "DMPA"
+              "title": "C3- Normal Histology of Ovary and Endometrium"
+            }
+          },
+          {
+            "id": "615a7357147df759",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Normal Histology of Ovary and Endometrium/Physiology of Ovulation.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Physiology of Ovulation"
+            }
+          },
+          {
+            "id": "38c998eba4dcdd8a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Normal Histology of Ovary and Endometrium/Luteal Phase Defect.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Luteal Phase Defect"
+            }
+          },
+          {
+            "id": "0ab8319f7985818c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Normal Histology of Ovary and Endometrium/Cervical Mucus.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Cervical Mucus"
+            }
+          },
+          {
+            "id": "7a677466d3c3011a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Normal Histology of Ovary and Endometrium/Corpus Luteum.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Corpus Luteum"
+            }
+          },
+          {
+            "id": "c44adbb3fbc6cb9f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Normal Histology of Ovary and Endometrium/Structure of Graafian Follicle.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Structure of Graafian Follicle"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 7
       }
     ],
     "direction": "vertical"
@@ -146,7 +216,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "DMPA.md",
+            "file": "Normal Histology of Ovary and Endometrium/Structure of Graafian Follicle.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -200,16 +270,23 @@
       "bases:Create new base": false
     }
   },
-  "active": "9cf16da099e3da9d",
+  "active": "a8ce41fab51959e8",
   "lastOpenFiles": [
+    "Normal Histology of Ovary and Endometrium/Structure of Graafian Follicle.md",
+    "Normal Histology of Ovary and Endometrium/Corpus Luteum.md",
+    "Normal Histology of Ovary and Endometrium/Cervical Mucus.md",
+    "Normal Histology of Ovary and Endometrium/Luteal Phase Defect.md",
+    "Normal Histology of Ovary and Endometrium/Physiology of Ovulation.md",
+    "Normal Histology of Ovary and Endometrium/C3- Normal Histology of Ovary and Endometrium.md",
+    "Chapter -GYN.md",
+    "Normal Histology of Ovary and Endometrium",
+    "Normal Histology of Ovary and Endometrium/DMPA.md",
     "Birth Control and MTP/Non-Contraceptive Beneficial Effects of  OCP.md",
     "Birth Control and MTP/C19- Birth control and MTP.md",
     "Birth Control and MTP/Complications Of Cu-IUCD.md",
     "Birth Control and MTP/C19- Birth Control and MTP.md",
     "Birth Control and MTP/Barrier and Conventional Contraception.md",
-    "DMPA.md",
     "Birth Control and MTP/Cu-T.md",
-    "Chapter -GYN.md",
     "Birth Control and MTP",
     "Birth Control and MTP/Hormone-Releasing IUD.md",
     "Birth Control and MTP/Laparoscopic Sterilization.md",
@@ -223,12 +300,6 @@
     "Birth Control and MTP/IUCD.md",
     "Birth Control and MTP/Postcoital Contraception.md",
     "Birth Control and MTP/Female Sterilization.md",
-    "Infertility and Sterility/Primary Infertility -10.md",
-    "Infertility and Sterility/Surrogate Motherhood.md",
-    "Infertility and Sterility/Secondary Infertility.md",
-    "Infertility and Sterility/IUI.md",
-    "Infertility and Sterility/Causes of Dyspareunia.md",
-    "Infertility and Sterility/ART.md",
     "Infertility and Sterility"
   ]
 }

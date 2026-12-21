@@ -34,7 +34,7 @@ Sigmoid volvulus is classified based on clinical presentation and anatomical con
 
 #### 1. By Clinical Presentation [⭐ High-Yield]
 
-- **Indolent / Subacute Type (Most Common in Elderly)**: Insidious onset, progressive massive abdominal distension, mild or dull abdominal pain, and late vomiting.
+- **Indolent / Subacute Type (Most Common in Elderly-60-70 yrs)**: Insidious onset, progressive massive abdominal distension, mild or dull abdominal pain, and late vomiting.
 - **Fulminant Type (Most Common in Younger Patients)**: Sudden onset, severe colicky abdominal pain, early bilious or feculent vomiting, rapid hemodynamic deterioration, and early gangrene.
 
 #### 2. By Anatomical Configuration
@@ -46,7 +46,7 @@ Sigmoid volvulus is classified based on clinical presentation and anatomical con
 
 ### Pathophysiology & Etiopathogenesis [⭐ High-Yield]
 
-```
+```mermaid 
 flowchart TD
 
 classDef primary fill:#e3f2fd,stroke:#1565c0,stroke-width:2px
@@ -81,7 +81,7 @@ I --> K[Elective Sigmoidectomy during Same Admission to Prevent Recurrence]:::su
 #### Symptoms
 
 - **Massive Abdominal Distension** [⭐ High-Yield]: The single most striking clinical feature; the abdomen balloons out enormously, often reaching the costal margins.
-- **Obstipation (Absolute Constipation)**: Total inability to pass flatus or motion.
+- **Obstipation (Absolute Constipation)**: Total inability to pass flatus or motion(fecus).
 - **Abdominal Pain**: Continuous, dull lower abdominal pain in indolent cases; severe, continuous pain with superimposed spasms in fulminant or gangrenous cases.
 - **Vomiting & Hiccoughs**: Vomiting is a late feature in sigmoid volvulus compared to small bowel obstruction; feculent vomiting occurs in late, advanced obstruction.
 
@@ -98,7 +98,7 @@ I --> K[Elective Sigmoidectomy during Same Admission to Prevent Recurrence]:::su
 
 #### 1. Plain Abdominal Radiography (Supine X-ray) [⭐ High-Yield]
 
-- **"Coffee Bean Sign" / "Bent Inner Tube Sign" / "Omega Sign"** [⭐ High-Yield]: A massively distended, inverted U-shaped colonic loop arising from the pelvis and extending upward towards the right upper quadrant.
+- **"==Coffee Bean Sign" / "Bent Inner Tube Sign" / "Omega Sign=="** [⭐ High-Yield]: A massively distended, inverted U-shaped colonic loop arising from the pelvis and extending upward towards the right upper quadrant.
 - **Two Air-Fluid Levels**: Seen on erect films, one within each limb of the loop.
 - **Absence of Rectal Gas**: Complete lack of distal rectal air.
 

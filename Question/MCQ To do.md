@@ -5,6 +5,14 @@
 - [ ] 
 - [ ] surgery - gi
 - [ ] sx vasucular
-- [ ] stomach 1,2,3
+- [ ] stomach 3
+- [ ] Bariatric sx
+- [ ] Bowel obst. - 1,2
+- [ ] Benign conditions of si, li
+- [ ] Appendix
+- [ ] Colorectal polyp 1,2
+- [ ] Rectal, anal canal
+- [ ] Liver 
+- [ ] Spleen
 - [ ] 
 - [ ] 
