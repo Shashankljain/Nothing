@@ -29,9 +29,9 @@
 
 - [ ] **Chapter 34: Liver**
 - [ ] **Chapter 35: Gallbladder**
-- [ ] **Chapter 43: Stomach**
+- [x] **Chapter 43: Stomach** ✅ 2026-12-22
 - [ ] **Chapter 44: Small Intestine** _(including_ **Chapter 33: Abdominal Tuberculosis** _)_
 - [ ] **Chapter 45: Large Intestine**
-- [ ] **Chapter 46: Intestinal Obstruction**
-- [ ] **Chapter 47: Appendix**
-- [ ] **Chapter 48: Rectum and Anal Canal**
+- [x] **Chapter 46: Intestinal Obstruction** ✅ 2026-12-22
+- [x] **Chapter 47: Appendix** ✅ 2026-12-22
+- [x] **Chapter 48: Rectum and Anal Canal** ✅ 2026-12-22
