@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Surgery/Chapters.md",
+                "file": "Surgery/Trauma/Triage.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Chapters"
+              "title": "Triage"
             }
           },
           {
@@ -216,8 +216,10 @@
   },
   "active": "649cdee7b5d72e0b",
   "lastOpenFiles": [
+    "C33 - Disaster Surgery.md",
+    "Surgery/Trauma/Triage.md",
+    "Surgery/Chapters.md",
     "Surgery/Syllabus.md",
-    "Surgery/Trauma/Untitled.md",
     "Surgery/Trauma/C3-Trauma.md",
     "Surgery/Trauma",
     "OBSTETRICS /Chapters - OBS.md",
@@ -250,8 +252,6 @@
     "Pedia/Otolaryngology",
     "Pedia/Endocrine and Metabolic Disorders/Q05_Hypothyroidism_Cretinism_3M.md",
     "Pedia/Endocrine and Metabolic Disorders/Q04_Congenital_Hypothyroidism_Neonate_3M.md",
-    "Pedia/Endocrine and Metabolic Disorders/Q03_Juvenile_DKA_5M.md",
-    "Pedia/Endocrine and Metabolic Disorders/Q02_Congenital_Hypothyroidism_5M.md",
     "Clinicals/Performa/Med/IMG_20261205_110128170.jpg",
     "Clinicals/Performa/Med/IMG_20261205_110118190.jpg",
     "Clinicals/WA/Medicine/Pasted image 20261202184135.png",
