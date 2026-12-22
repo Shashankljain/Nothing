@@ -7,7 +7,7 @@ _(Mark Weightage: 5 Marks)_
 
 ### Definition [⭐ High-Yield]
 
-**Acute intussusception** is defined as the invagination or telescoping of one segment of the intestine (**intussusceptum**) into an immediately adjacent, usually distal, segment of the bowel (**intussuscipiens**). It is the single most common cause of intestinal obstruction in infants and young children aged between **2 months and 2 years** (peak incidence: **5–10 months**).
+**Acute intussusception** is defined as the invagination or telescoping of one segment of the intestine (**intussusceptum**) into an immediately adjacent, usually distal, segment of the bowel (**intussuscipiens**). It is the single most common cause of intestinal obstruction in infants and young children aged between **2 months and 2 years** (peak incidence: **==5–10 months==**).
 
 ---
 
@@ -28,7 +28,7 @@ An intussusception consists of three concentric layers:
 
 - Occurs primarily in infants aged **2 months to 2 years**.
 - No identifiable mechanical lead point is present in >90% of pediatric cases.
-- **Initiating Trigger**: Viral infections (adenovirus, rotavirus) or weaning provoke lymphoid hyperplasia of **Peyer's patches** in the terminal ileum, which acts as a physiological lead point dragged forward by peristalsis.
+- **Initiating Trigger**: Viral infections (adenovirus, rotavirus) or weaning provoke lymphoid ==hyperplasia== of **==Peyer's patches==** in the terminal ileum, which acts as a physiological lead point dragged forward by peristalsis.
 
 #### 2. Pathological Lead Point Intussusception (~10% Pediatric; >90% Adult) [⭐ High-Yield]
 
@@ -38,7 +38,7 @@ A discrete structural abnormality functions as the lead point; common in childre
 - **Intestinal Polyps** (e.g., Peutz-Jeghers syndrome, juvenile polyps).
 - **Submucosal Lipoma / Benign Neoplasms** (most common lead point in adult colocolic intussusception).
 - **Malignancy**: Primary adenocarcinoma or lymphoma (common in adult cases).
-- **Miscellaneous**: Intramural hematoma (Henoch-Schönlein Purpura), duplication cysts, or inverted appendiceal stump.
+- **Miscellaneous**: Intramural hematoma (==Henoch-Schönlein Purpura==), duplication cysts, or inverted appendiceal stump.
 
 ---
 
@@ -46,7 +46,7 @@ A discrete structural abnormality functions as the lead point; common in childre
 
 Classified according to the anatomical site of invagination:
 
-- **Ileocolic (Most Common ~77–80%)** [⭐ High-Yield]: The ileocecal valve invaginates into the ascending colon, advancing towards the transverse colon.
+- **Ileocolic (==Most Common== ~77–80%)** [⭐ High-Yield]: The ileocecal valve invaginates into the ascending colon, advancing towards the transverse colon.
 - **Ileoileocolic (~12%)**: Ileum invaginates into ileum, which subsequently invaginates through the ileocecal valve into the colon.
 - **Ileoileal (~5%)**: Confined entirely to the small intestine.
 - **Colocolic (~2%)**: Confined entirely to the large bowel (more common in adults).
@@ -88,13 +88,13 @@ H -->|Peritonitis / Perforation / Gangrene| J[Operative Reduction by Gentle Milk
 
 #### Symptoms
 
-- **Episodic Colicky Abdominal Pain** [⭐ High-Yield]: Classic presentation of a previously healthy, well-nourished infant presenting with sudden episodes of severe colicky pain, screaming, and drawing up of the knees. Attacks last a few minutes, recur every 15–30 minutes, and leave the child pale and quiet between episodes.
+- **Episodic Colicky Abdominal Pain** [⭐ High-Yield]: Classic presentation of a previously healthy, well-nourished infant presenting with ==sudden episodes of severe colicky pain==, screaming, and drawing up of the knees. Attacks last a few minutes, recur ==every 15–30 minutes==, and leave the child pale and quiet between episodes.
 - **Vomiting**: Initially reflex and non-bilious; becomes early bilious and profuse as mechanical small bowel obstruction sets in.
-- **"Redcurrant Jelly" Stool** [⭐ High-Yield]: Passage of a stool mixture containing dark blood and clear mucus (seen in ~50–60% of cases within 12–24 hours).
+- **"==Redcurrant Jelly" Stool==** [⭐ High-Yield]: Passage of a stool mixture containing dark blood and clear mucus (seen in ~50–60% of cases within 12–24 hours).
 
 #### Signs
 
-- **Palpable Abdominal Mass** [⭐ High-Yield]: A smooth, firm, sausage-shaped mass with its concavity directed towards the umbilicus, felt in the right upper quadrant or epigastrium (present in ~60% of cases).
+- **Palpable Abdominal Mass** [⭐ High-Yield]: A smooth, firm, ==sausage-shaped mass== with its concavity directed towards the umbilicus, felt in the right upper quadrant or epigastrium (present in ~60% of cases).
 - **Sign of Dance (Dance's Sign)** [⭐ High-Yield]: A feeling of emptiness or depression in the Right Iliac Fossa (RIF) due to migration of the caecum into the upper abdomen.
 - **Digital Rectal Examination (DRE)**: Demonstrates blood-stained mucus ("redcurrant jelly") on the examining finger; in severe cases, the apex of the intussusceptum may be felt as a cervix-like mass in the rectal lumen.
 
@@ -104,8 +104,8 @@ H -->|Peritonitis / Perforation / Gangrene| J[Operative Reduction by Gentle Milk
 
 - **Ultrasonography (USG) Abdomen [Modality of Choice in Children]** [⭐ High-Yield]:
     - Diagnostic sensitivity and specificity approach 98–100%.
-    - **"Target Sign" / "Doughnut Sign" / "Bull's-Eye Sign"** [⭐ High-Yield]: Seen in transverse section as concentric hyperechoic and hypoechoic rings formed by the invaginated bowel wall and mesentery.
-    - **"Pseudokidney Sign" / "Sandwich Sign"**: Seen in longitudinal section as alternating parallel light and dark bands.
+    - **"==Target Sign" / "Doughnut Sign" / "Bull's-Eye Sign=="** [⭐ High-Yield]: Seen in transverse section as concentric hyperechoic and hypoechoic rings formed by the invaginated bowel wall and mesentery.
+    - **"==Pseudokidney Sign" / "Sandwich Sign=="**: Seen in longitudinal section as alternating parallel light and dark bands.
 - **Plain Abdominal Radiography**: Demonstrates a soft tissue density mass in the RUQ, small bowel obstruction features, and a paucity of gas in the right iliac fossa.
 - **Contrast CT Abdomen [Gold Standard in Adults]** [⭐ High-Yield]: Confirms a target-shaped soft tissue mass with mesenteric fat and vessels trapped inside the bowel lumen; identifies underlying adult neoplastic lead points.
 
@@ -162,7 +162,7 @@ Phase 1: Resuscitation & Preparation                 Clinical Risk Assessment
 
 - **Methods**:
     - **Pneumatic (Air Enema) Reduction** [⭐ High-Yield]: Air is insufflated via a rectal catheter under continuous fluoroscopic or USG guidance (maximum pressure safe limit: **100–120 mmHg**). Preferred due to lower radiation, higher speed, and cleaner outcome if perforation occurs.
-    - **Hydrostatic (Barium / Saline) Reduction**: Normal saline or barium is infused via gravity (reservoir height maintained **3 feet / 1 meter** above table level).
+    - **==Hydrostatic (Barium / Saline) Reduction==**: Normal saline or barium is infused via gravity (reservoir height maintained **3 feet / 1 meter** above table level).
 - **Criteria for Successful Reduction**: Free reflux of air/contrast into multiple loops of terminal ileum, disappearance of the abdominal mass, and complete resolution of symptoms.
 - **Contraindications to Non-Operative Reduction** [⭐ High-Yield]: Clinical peritonitis, intestinal perforation, pneumoperitoneum on X-ray, hemodynamic shock, or known pathological lead points.
 
