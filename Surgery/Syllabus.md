@@ -20,9 +20,9 @@
 - [x] **Chapter 13: Arterial Diseases** *(Occlusive arterial disease, vasospastic disorders, gangrene & amputations)*[2] ✅ 2026-12-22
 - [x] **Chapter 15: Venous Diseases** *(Applied anatomy, DVT & varicose veins)*[2] ✅ 2026-12-22
 - [ ] **Chapter 16: Lymphatics** *(Lymphedema, lymphangitis & lymphomas)*[2]
-- [ ] **Chapter 32: Peritoneum** *(Peritonitis, intra-abdominal abscess & mesenteric cyst)*[2]
+- [x] **Chapter 32: Peritoneum** *(Peritonitis, intra-abdominal abscess & mesenteric cyst)*[2] ✅ 2026-12-22
 - [ ] **Chapter 38: Retroperitoneal Spaces** *(Retroperitoneal tumors)*[2]
-- [ ] **Chapter 41: Hernia** *(Abdominal wall hernias)*[2]
+- [x] **Chapter 41: Hernia** *(Abdominal wall hernias)*[2] ✅ 2026-12-22
 - [ ] **Chapter 42: Esophagus** *(Benign & malignant esophageal disorders)*[2]
 
 - [ ] #### **4. Gastrointestinal Surgery Postings**
