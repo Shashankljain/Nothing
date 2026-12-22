@@ -13,13 +13,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Medicine/Renal/Hypokalemia.md",
+                "file": "Medicine/Renal/Hyper kalemia.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Hypokalemia"
+              "title": "Hyper kalemia"
             }
           }
         ]
@@ -118,7 +118,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Medicine/Renal/Hypokalemia.md",
+            "file": "Medicine/Renal/Hyper kalemia.md",
             "collapseAll": true,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -175,9 +175,11 @@
   },
   "active": "f06fee45c8ac4408",
   "lastOpenFiles": [
+    "Hyperkalemia_Notes_Highlighted.pdf",
+    "Medicine/Renal/Hypokalemia.md",
+    "Medicine/Renal/Hyper kalemia.md",
     "Medicine/Renal/Hypokalemia_Notes_Highlighted.pdf",
     "Medicine/Renal/Renal.md",
-    "Medicine/Renal/Hypokalemia.md",
     "Obstetrics/Examination/Fetal heart tracing.md",
     "Medicine/Renal",
     "Obstetrics/Examination/Antenatal testing.md",
@@ -198,7 +200,6 @@
     "Medicine/Neurology/Migraine.md",
     "Medicine/Neurology/Migraine.pdf",
     "Medicine/Neurology/Vertebral pathology.md",
-    "Medicine/Neurology/Vertebral pathology.pdf",
     "Surgery/GIT/Colon CA +Mx.md",
     "Medicine/Neurology/Multiple sclerosis.md",
     "Surgery/GIT/IBD(Chrons + Ulcerative colitis).md",
@@ -211,7 +212,6 @@
     "Surgery/GIT/PUD.md",
     "Surgery/GIT/Non variceal upper gi bleed.md",
     "Surgery/GIT/gastropathy, itis, cancer.md",
-    "Surgery/GIT/Esophageal varices.md",
     "Medicine/Cardiology/Ecg interpretation.jpeg",
     "Medicine/Cardiology/Ecg.png",
     "Medicine/Cardiology/IMG_20261008_192252248.jpg",
