@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Surgery/Trauma/Triage.md",
+                "file": "Surgery/Syllabus.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Triage"
+              "title": "Syllabus"
             }
           },
           {
@@ -216,8 +216,8 @@
   },
   "active": "649cdee7b5d72e0b",
   "lastOpenFiles": [
-    "C33 - Disaster Surgery.md",
     "Surgery/Trauma/Triage.md",
+    "C33 - Disaster Surgery.md",
     "Surgery/Chapters.md",
     "Surgery/Syllabus.md",
     "Surgery/Trauma/C3-Trauma.md",
