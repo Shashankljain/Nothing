@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "OBSTETRICS /Chapters - OBS.md",
+                "file": "Surgery/Syllabus.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Chapters - OBS"
+              "title": "Syllabus"
             }
           },
           {
@@ -93,10 +93,10 @@
         "state": {
           "type": "search",
           "state": {
-            "query": "Masque",
+            "query": "C",
             "matchingCase": false,
             "explainSearch": false,
-            "collapseAll": false,
+            "collapseAll": true,
             "extraContext": false,
             "sortOrder": "alphabetical"
           },
@@ -144,7 +144,7 @@
         }
       }
     ],
-    "currentTab": 0
+    "currentTab": 1
   },
   "right": {
     "id": "ce99aef3140d3453",
@@ -214,8 +214,9 @@
       "study-flow-planner:Study Flow Planner": false
     }
   },
-  "active": "649cdee7b5d72e0b",
+  "active": "d4956e83b84f3118",
   "lastOpenFiles": [
+    "OBSTETRICS /Chapters - OBS.md",
     "Surgery/Peritonium/Subphrenic Abscess.md",
     "Surgery/Peritonium/Pseudomyxoma Peritonei.md",
     "Surgery/Peritonium/Peritonitis.md",
@@ -251,7 +252,6 @@
     "Pedia/Endocrine and Metabolic Disorders/C18 - Endocrine and Metabolic Disorders.md",
     "Pedia/Endocrine and Metabolic Disorders",
     "Pedia/Disorders of the CVS/VSD.md",
-    "Pedia/Disorders of the CVS/TOF.md",
     "Clinicals/Performa/Med/IMG_20261205_110128170.jpg",
     "Clinicals/Performa/Med/IMG_20261205_110118190.jpg",
     "Clinicals/WA/Medicine/Pasted image 20261202184135.png",
