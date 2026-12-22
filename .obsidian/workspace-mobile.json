@@ -144,7 +144,7 @@
         }
       }
     ],
-    "currentTab": 1
+    "currentTab": 0
   },
   "right": {
     "id": "ce99aef3140d3453",
@@ -214,8 +214,9 @@
       "study-flow-planner:Study Flow Planner": false
     }
   },
-  "active": "649cdee7b5d72e0b",
+  "active": "fa50dfcbbd81332b",
   "lastOpenFiles": [
+    "Surgery/Untitled",
     "Surgery/Operative Surgery/Q01_Gas_Sterilization_5M.md",
     "Surgery/Operative Surgery/Q04_Laparoscopy_Principles_Complications_5M.md",
     "Surgery/Operative Surgery/C55 - Operative Surgery.md",
@@ -242,7 +243,6 @@
     "Surgery/Untitled.md",
     "Surgery/Syllabus.md",
     "Surgery/Burns/Q07_Wallaces_Rule_of_Nine_3M.md",
-    "Surgery/Burns/Q06_Assessing_Surface_Area_of_Burn_3M.md",
     "Surgery/Burns",
     "Surgery/Infectious disease/C4_-_Infectious_Diseases.zip",
     "Surgery/Infectious disease",
