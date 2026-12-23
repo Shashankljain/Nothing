@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Medicine/Chapters.md",
+                "file": "Surgery/Syllabus.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Chapters"
+              "title": "Syllabus"
             }
           },
           {
@@ -216,6 +216,7 @@
   },
   "active": "649cdee7b5d72e0b",
   "lastOpenFiles": [
+    "Medicine/Chapters.md",
     "Surgery/Syllabus.md",
     "Surgery/Esophagus/Q16_Schatzkis_Ring_3M.md",
     "Surgery/Esophagus/Q15_Achalasia_Cardia_Radiological_Features_3M.md",
@@ -235,7 +236,6 @@
     "Surgery/Esophagus/C42 - Esophagus.md",
     "Surgery/Esophagus/Q01_GERD_Etiopathogenesis_Features_Management_10M.md",
     "Surgery/Esophagus",
-    "Medicine/Chapters.md",
     "Surgery/Shock/Q01_Define_Shock_Clinical_Features_Management_Types_10M.md",
     "Surgery/Shock/Q02_Hypovolemic_Hemorrhagic_Shock_5M.md",
     "Surgery/Shock/Q03_Septic_Shock_Classification_Management_5M.md",
