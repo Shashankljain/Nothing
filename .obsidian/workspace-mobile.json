@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Surgery/Gall bladder/Q21_Courvoisiers_Rule_and_Exceptions_5M.md",
+                "file": "Surgery/Gall bladder/Q01_Gallstones_Classification_Acute_Cholecystitis_Complications_10M.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Q21_Courvoisiers_Rule_and_Exceptions_5M"
+              "title": "Q01_Gallstones_Classification_Acute_Cholecystitis_Complications_10M"
             }
           },
           {
@@ -214,15 +214,17 @@
       "study-flow-planner:Study Flow Planner": false
     }
   },
-  "active": "649cdee7b5d72e0b",
+  "active": "fa50dfcbbd81332b",
   "lastOpenFiles": [
+    "Surgery/Untitled",
+    "Surgery/SI",
+    "Surgery/Gall bladder/Q21_Courvoisiers_Rule_and_Exceptions_5M.md",
     "Surgery/Gall bladder/Q01_Gallstones_Classification_Acute_Cholecystitis_Complications_10M.md",
     "Surgery/Syllabus.md",
     "Surgery/Gall bladder/Q25_Oral_Cholecystography_3M.md",
     "Surgery/Gall bladder/Q24_Calots_Triangle_3M.md",
     "Surgery/Gall bladder/Q23_Laparoscopic_Cholecystectomy_5M.md",
     "Surgery/Gall bladder/Q22_Indications_Cholecystectomy_Asymptomatic_Gallstone_5M.md",
-    "Surgery/Gall bladder/Q21_Courvoisiers_Rule_and_Exceptions_5M.md",
     "Surgery/Gall bladder/Q20_Gallstone_Ileus_5M.md",
     "Surgery/Gall bladder/Q19_Charcots_Triad_Murphys_Triad_5M.md",
     "Surgery/Gall bladder/Q18_Murphys_Sign_5M.md",
@@ -241,7 +243,6 @@
     "Surgery/Gall bladder/Q05_Anatomical_Variations_Cystic_Duct_5M.md",
     "Surgery/Gall bladder/Q04_Calots_Triangle_5M.md",
     "Surgery/Gall bladder/Q03_Obstructive_Jaundice_Etiology_Features_Management_10M.md",
-    "Surgery/Gall bladder/C35 - Gallbladder.md",
     "Surgery/Gall bladder",
     "Surgery/Liver",
     "Surgery/Abdominal TB",
@@ -251,7 +252,6 @@
     "Surgery/Operative Surgery",
     "Surgery/Burns",
     "Surgery/Infectious disease/C4_-_Infectious_Diseases.zip",
-    "Surgery/Infectious disease",
     "Clinicals/Performa/Med/IMG_20261205_110128170.jpg",
     "Clinicals/Performa/Med/IMG_20261205_110118190.jpg",
     "Clinicals/WA/Medicine/Pasted image 20261202184135.png",
