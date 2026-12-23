@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Surgery/Syllabus.md",
+                "file": "Medicine/Chapters.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Syllabus"
+              "title": "Chapters"
             }
           },
           {
@@ -214,8 +214,9 @@
       "study-flow-planner:Study Flow Planner": false
     }
   },
-  "active": "fa50dfcbbd81332b",
+  "active": "649cdee7b5d72e0b",
   "lastOpenFiles": [
+    "Surgery/Syllabus.md",
     "Surgery/Shock/Q01_Define_Shock_Clinical_Features_Management_Types_10M.md",
     "Surgery/Shock/Q02_Hypovolemic_Hemorrhagic_Shock_5M.md",
     "Surgery/Shock/Q03_Septic_Shock_Classification_Management_5M.md",
@@ -243,7 +244,6 @@
     "Surgery/Operative Surgery/Q10_Abdominal_Incisions_Types_3M.md",
     "Surgery/Operative Surgery/Q09_Nasogastric_Ryles_Tube_3M.md",
     "Surgery/Operative Surgery/Q08_Diffuse_Axonal_Injury_5M.md",
-    "Surgery/Operative Surgery/Q07_Abdominal_Paracentesis_5M.md",
     "Surgery/Operative Surgery",
     "Surgery/Burns",
     "Surgery/Infectious disease/C4_-_Infectious_Diseases.zip",
