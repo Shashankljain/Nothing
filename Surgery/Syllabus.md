@@ -27,11 +27,11 @@
 
 - [ ] #### **4. Gastrointestinal Surgery Postings**
 
-- [ ] **Chapter 34: Liver**
-- [ ] **Chapter 35: Gallbladder**
+- [x] **Chapter 34: Liver** ✅ 2026-12-23
+- [x] **Chapter 35: Gallbladder** ✅ 2026-12-23
 - [x] **Chapter 43: Stomach** ✅ 2026-12-22
-- [ ] **Chapter 44: Small Intestine** _(including_ **Chapter 33: Abdominal Tuberculosis** _)_
-- [ ] **Chapter 45: Large Intestine**
+- [x] **Chapter 44: Small Intestine** _(including_ **Chapter 33: Abdominal Tuberculosis** _)_ ✅ 2026-12-23
+- [x] **Chapter 45: Large Intestine** ✅ 2026-12-23
 - [x] **Chapter 46: Intestinal Obstruction** ✅ 2026-12-22
 - [x] **Chapter 47: Appendix** ✅ 2026-12-22
 - [x] **Chapter 48: Rectum and Anal Canal** ✅ 2026-12-22
