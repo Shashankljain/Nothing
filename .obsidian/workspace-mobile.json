@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Surgery/Gall bladder/Q01_Gallstones_Classification_Acute_Cholecystitis_Complications_10M.md",
+                "file": "Surgery/Syllabus.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Q01_Gallstones_Classification_Acute_Cholecystitis_Complications_10M"
+              "title": "Syllabus"
             }
           },
           {
@@ -214,8 +214,9 @@
       "study-flow-planner:Study Flow Planner": false
     }
   },
-  "active": "fa50dfcbbd81332b",
+  "active": "649cdee7b5d72e0b",
   "lastOpenFiles": [
+    "Surgery/Gall bladder/Q01_Gallstones_Classification_Acute_Cholecystitis_Complications_10M.md",
     "Surgery/LI/Q13_Ulcerative_Colitis_Complications_Surgery_Indications_3M.md",
     "Surgery/LI/Q12_Hirschsprungs_Disease_Pathology_3M.md",
     "Surgery/LI/Q11_Colostomy_Indications_Types_5M.md",
@@ -241,7 +242,6 @@
     "Surgery/SI/C44 - Small Intestine.md",
     "Surgery/SI/Q02_Blind_Loop_Syndrome_5M.md",
     "Surgery/SI/Q01_Meckels_Diverticulum_Etiology_Features_Management_10M.md",
-    "Surgery/SI/Q03_Meckels_Diverticulum_5M.md",
     "Surgery/LI",
     "Surgery/SI",
     "Surgery/Gall bladder",
