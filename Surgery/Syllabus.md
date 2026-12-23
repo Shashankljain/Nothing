@@ -3,7 +3,7 @@
 - [x] **Chapter 1: Basic Principles of Surgery** *(Metabolic response to injury, preoperative care, surgical audit, clinical research & ethics)*[1] ✅ 2026-12-22
 - [x] **Chapter 2: Wounds and Wound Healing**[1] ✅ 2026-12-22
 - [x] **Chapter 4: Infectious Diseases** *(Surgical infections & prophylactic antibiotics)*[1] ✅ 2026-12-22
-- [ ] **Chapter 5: Shock**[1]
+- [x] **Chapter 5: Shock**[1] ✅ 2026-12-23
 - [x] **Chapter 6: Hemorrhage and Blood Transfusion**[1] ✅ 2026-12-22
 - [x] **Chapter 8: Burns**[1] ✅ 2026-12-22
 - [x] **Chapter 55: Operative Surgery** *(Common surgical procedures)*[1] ✅ 2026-12-22
