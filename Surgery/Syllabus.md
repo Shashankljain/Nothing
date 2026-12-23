@@ -23,7 +23,7 @@
 - [x] **Chapter 32: Peritoneum** *(Peritonitis, intra-abdominal abscess & mesenteric cyst)*[2] ✅ 2026-12-22
 - [ ] **Chapter 38: Retroperitoneal Spaces** *(Retroperitoneal tumors)*[2]
 - [x] **Chapter 41: Hernia** *(Abdominal wall hernias)*[2] ✅ 2026-12-22
-- [ ] **Chapter 42: Esophagus** *(Benign & malignant esophageal disorders)*[2]
+- [x] **Chapter 42: Esophagus** *(Benign & malignant esophageal disorders)*[2] ✅ 2026-12-23
 
 - [ ] #### **4. Gastrointestinal Surgery Postings**
 
