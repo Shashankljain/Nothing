@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Surgery/Syllabus.md",
+                "file": "GYNACOLOGY/Syllabus.md",
                 "mode": "source",
                 "source": false
               },
@@ -216,6 +216,8 @@
   },
   "active": "649cdee7b5d72e0b",
   "lastOpenFiles": [
+    "Surgery/Syllabus.md",
+    "GYNACOLOGY/Syllabus.md",
     "Surgery/Gall bladder/Q01_Gallstones_Classification_Acute_Cholecystitis_Complications_10M.md",
     "Surgery/LI/Q13_Ulcerative_Colitis_Complications_Surgery_Indications_3M.md",
     "Surgery/LI/Q12_Hirschsprungs_Disease_Pathology_3M.md",
@@ -240,8 +242,6 @@
     "Surgery/SI/Q06_Peutz_Jeghers_Syndrome_5M.md",
     "Surgery/SI/Q04_Crohns_Disease_5M.md",
     "Surgery/SI/C44 - Small Intestine.md",
-    "Surgery/SI/Q02_Blind_Loop_Syndrome_5M.md",
-    "Surgery/SI/Q01_Meckels_Diverticulum_Etiology_Features_Management_10M.md",
     "Surgery/LI",
     "Surgery/SI",
     "Surgery/Gall bladder",
